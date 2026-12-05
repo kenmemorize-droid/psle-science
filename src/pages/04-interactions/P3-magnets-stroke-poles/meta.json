@@ -1,0 +1,15 @@
+{
+  "id": "P3-magnets-stroke-poles",
+  "type": "focus",
+  "theme": "interactions",
+  "topic": "MAG",
+  "level": "P3",
+  "title": "Stroking with the opposite pole",
+  "purpose": "Stroke a steel bar yourself with the N pole, then the S pole, and see which pole each end of the bar gets. Then use what you found to pick the pair of set-ups that tests Guoling's conclusion.",
+  "lo": ["P3.MAG.C2", "P3.MAG.P2"],
+  "fixes": "Choosing a pair of stroke set-ups without checking that only the magnet pole changes, and thinking the opposite pole gives the same poles, or that the finishing end takes the same pole as the magnet.",
+  "origin": "mistake",
+  "built": "2026-12-05",
+  "order": 7,
+  "uses": []
+}

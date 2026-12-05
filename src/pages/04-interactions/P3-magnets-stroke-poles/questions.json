@@ -1,0 +1,342 @@
+[
+  {
+    "id": "P3-magnets-stroke-poles.q1",
+    "title": "Guoling's four set-ups",
+    "kind": "exam",
+    "pool": "page",
+    "lo": [
+      "P3.MAG.C2",
+      "P3.MAG.P2"
+    ],
+    "source": "School paper question (Guoling's conclusion, set-ups A to D)",
+    "stem": "<p>Guoling conducted an experiment using a bar magnet to magnetise a steel bar and made the following conclusion, “The poles of magnetised steel bar will change if I use the opposite pole of the magnet to stroke steel bar.”</p><p>In each set-up the steel bar is stroked many times in the same direction, from right to left.</p><p class='q-ask'>Which pairs of diagrams support her conclusion?</p>",
+    "figure": "<table class='data'><thead><tr><th scope='col'>Set-up</th><th scope='col'>Magnet and stroke</th><th scope='col'>Outcome</th></tr></thead><tbody><tr><th scope='row'>A</th><td><svg viewBox='0 0 260 124' width='200' role='img' aria-label='A magnet with its S pole on a steel bar, stroking from right to left'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='176' y='6' width='28' height='26' style='fill:var(--npole)'/><rect x='176' y='32' width='28' height='28' style='fill:var(--spole)'/><rect x='176' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='190' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><text x='190' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><line x1='200' y1='100' x2='60' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='60,100 71,93 71,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg></td><td><svg viewBox='0 0 220 80' width='170' role='img' aria-label='Steel bar with S at the left end and N at the right end'><rect x='20' y='20' width='180' height='34' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><text x='42' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--spole);font:700 18px sans-serif'>S</text><text x='178' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--npole);font:700 18px sans-serif'>N</text><text x='110' y='70' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>steel bar afterwards</text></svg></td></tr><tr><th scope='row'>B</th><td><svg viewBox='0 0 260 124' width='200' role='img' aria-label='A magnet with its S pole on a steel bar, stroking from right to left'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='176' y='6' width='28' height='26' style='fill:var(--npole)'/><rect x='176' y='32' width='28' height='28' style='fill:var(--spole)'/><rect x='176' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='190' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><text x='190' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><line x1='200' y1='100' x2='60' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='60,100 71,93 71,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg></td><td><svg viewBox='0 0 220 80' width='170' role='img' aria-label='Steel bar with N at the left end and S at the right end'><rect x='20' y='20' width='180' height='34' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><text x='42' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--npole);font:700 18px sans-serif'>N</text><text x='178' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--spole);font:700 18px sans-serif'>S</text><text x='110' y='70' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>steel bar afterwards</text></svg></td></tr><tr><th scope='row'>C</th><td><svg viewBox='0 0 260 124' width='200' role='img' aria-label='A magnet with its N pole on a steel bar, stroking from right to left'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='176' y='6' width='28' height='26' style='fill:var(--spole)'/><rect x='176' y='32' width='28' height='28' style='fill:var(--npole)'/><rect x='176' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='190' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><text x='190' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><line x1='200' y1='100' x2='60' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='60,100 71,93 71,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg></td><td><svg viewBox='0 0 220 80' width='170' role='img' aria-label='Steel bar with S at the left end and N at the right end'><rect x='20' y='20' width='180' height='34' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><text x='42' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--spole);font:700 18px sans-serif'>S</text><text x='178' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--npole);font:700 18px sans-serif'>N</text><text x='110' y='70' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>steel bar afterwards</text></svg></td></tr><tr><th scope='row'>D</th><td><svg viewBox='0 0 260 124' width='200' role='img' aria-label='A magnet with its N pole on a steel bar, stroking from right to left'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='176' y='6' width='28' height='26' style='fill:var(--spole)'/><rect x='176' y='32' width='28' height='28' style='fill:var(--npole)'/><rect x='176' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='190' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><text x='190' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><line x1='200' y1='100' x2='60' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='60,100 71,93 71,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg></td><td><svg viewBox='0 0 220 80' width='170' role='img' aria-label='Steel bar with N at the left end and S at the right end'><rect x='20' y='20' width='180' height='34' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><text x='42' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--npole);font:700 18px sans-serif'>N</text><text x='178' y='38' text-anchor='middle' dominant-baseline='middle' style='fill:var(--spole);font:700 18px sans-serif'>S</text><text x='110' y='70' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>steel bar afterwards</text></svg></td></tr></tbody></table>",
+    "key": "Pick the two set-ups where only the magnet pole is different, then check that the poles of the bar swap.",
+    "options": [
+      {
+        "text": "A and B",
+        "mis": "MAG-23",
+        "pick": "Their outcomes are opposite, N–S against S–N, so it looks as if the poles changed.",
+        "why": "A and B use the same pole, S, stroked the same way. Nothing was changed, so they cannot show what the opposite pole does."
+      },
+      {
+        "text": "A and C",
+        "mis": "MAG-22",
+        "pick": "A uses S and C uses N, so the pole of the magnet changes, which is what the conclusion talks about.",
+        "why": "The opposite poles are used, but both bars end up with S at the left end. The poles did not swap, so this pair does not support her conclusion."
+      },
+      {
+        "text": "B and C",
+        "correct": true,
+        "pick": "Look for two set-ups where only the pole of the magnet is different, then check that the bar's poles are swapped.",
+        "why": "S pole gives N at the left end (B). N pole gives S at the left end (C). Same stroke, opposite pole, poles swapped. This supports her conclusion."
+      },
+      {
+        "text": "B and D",
+        "mis": "MAG-22",
+        "pick": "B uses S and D uses N, so the pole of the magnet changes.",
+        "why": "B uses S and D uses N, but both bars end up with N at the left end. The poles did not swap, so this pair does not support her conclusion."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.q2",
+    "title": "Stroking with the N pole",
+    "kind": "diag",
+    "pool": "page",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>A steel bar is stroked many times with the N pole of a magnet. Each stroke goes from right to left, and the magnet is lifted away after each stroke.</p><p class='q-ask'>Which shows the poles of the steel bar afterwards?</p>",
+    "figure": "<svg viewBox='0 0 260 124' width='230' role='img' aria-label='A magnet with its N pole on a steel bar, stroking from right to left'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='176' y='6' width='28' height='26' style='fill:var(--spole)'/><rect x='176' y='32' width='28' height='28' style='fill:var(--npole)'/><rect x='176' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='190' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><text x='190' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><line x1='200' y1='100' x2='60' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='60,100 71,93 71,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg>",
+    "key": "The end where the stroke finishes gets the opposite pole to the one used.",
+    "options": [
+      {
+        "text": "Left end S, right end N",
+        "correct": true,
+        "pick": "The stroke finishes at the left end. It becomes the opposite pole to the N pole used.",
+        "why": "The stroke finishes at the left end, so that end gets the opposite pole, S. The other end of a magnet is the opposite pole, N."
+      },
+      {
+        "text": "Left end N, right end S",
+        "mis": "MAG-21",
+        "pick": "The N pole was used and the stroke finishes at the left end, so the left end looks like it should be N.",
+        "why": "The end where the stroke finishes gets the opposite pole, not the same pole."
+      },
+      {
+        "text": "N at both ends",
+        "mis": "MAG-11",
+        "pick": "N was used for stroking, so it seems the whole bar should be N.",
+        "why": "Every magnet has one N pole and one S pole, at its two ends."
+      },
+      {
+        "text": "S at the left end only, no pole at the right end",
+        "mis": "MAG-11",
+        "pick": "The stroke ends at the left, so only that end seems to change.",
+        "why": "Every magnet has two poles. If one end is S the other end must be N."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.q3",
+    "title": "Two bars, two poles",
+    "kind": "diag",
+    "pool": "page",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Mei has two identical steel bars, P and Q. She strokes P many times from right to left with the S pole of a magnet. She strokes Q the same way, many times from right to left, with the N pole.</p><p class='q-ask'>Which describes the poles at the left ends of P and Q?</p>",
+    "key": "The left end gets the opposite pole to the one used, so the two bars end up with opposite poles at the left.",
+    "options": [
+      {
+        "text": "Left end of P: N; left end of Q: N",
+        "mis": "MAG-22",
+        "pick": "Both bars were stroked the same way, so it seems they should end up the same.",
+        "why": "The pole used was different for the two bars, so the poles at the left ends are different too."
+      },
+      {
+        "text": "Left end of P: S; left end of Q: S",
+        "mis": "MAG-22",
+        "pick": "The stroke is the same for both bars, so it seems they should end up the same.",
+        "why": "The pole used was different for the two bars, so the poles at the left ends are different too."
+      },
+      {
+        "text": "Left end of P: S; left end of Q: N",
+        "mis": "MAG-21",
+        "pick": "Each left end takes the same pole as the one used: S for P and N for Q.",
+        "why": "The left end gets the opposite pole to the one used. P used S, so its left end is N, not S."
+      },
+      {
+        "text": "Left end of P: N; left end of Q: S",
+        "correct": true,
+        "pick": "The left end gets the opposite pole to the one used, so P is N and Q is S.",
+        "why": "P used S, so the left end is N. Q used N, so the left end is S. The poles swap."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.q4",
+    "title": "One thing to change",
+    "kind": "diag",
+    "pool": "page",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Guoling wants to find out if the poles of a steel bar change when she uses the opposite pole of the magnet. She has stroked one steel bar many times from right to left with the S pole. She now sets up a second steel bar to compare.</p><p class='q-ask'>What is the one thing she should change in the second set-up?</p>",
+    "key": "To test the effect of the pole, change only the pole of the magnet.",
+    "options": [
+      {
+        "text": "The direction of the stroke",
+        "mis": "MAG-23",
+        "pick": "The stroke is the part of the experiment she controls by hand, so it seems the thing to change.",
+        "why": "Changing the direction would change two things at once, so she could not tell which one caused any difference."
+      },
+      {
+        "text": "The pole of the magnet used",
+        "correct": true,
+        "pick": "Her conclusion is about using the opposite pole, so change the pole and keep everything else the same.",
+        "why": "Her conclusion is about the pole of the magnet, so only the pole is changed. The direction, the bar and the number of strokes stay the same."
+      },
+      {
+        "text": "The length of the steel bar",
+        "mis": "MAG-23",
+        "pick": "A different bar seems to give a second result to compare.",
+        "why": "The length of the bar is not what she is testing. Changing it would stop the test being fair."
+      },
+      {
+        "text": "The number of times the bar is stroked",
+        "mis": "MAG-23",
+        "pick": "More strokes seem to make the result clearer.",
+        "why": "The number of strokes is not what she is testing. Changing it would stop the test being fair."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.v1",
+    "title": "Stroking left to right",
+    "kind": "variant",
+    "pool": "recap",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>A steel bar is stroked many times with the N pole of a magnet. Each stroke goes from left to right, so the stroke finishes at the right end of the bar. The magnet is lifted away after each stroke.</p><p class='q-ask'>Which shows the poles of the steel bar afterwards?</p>",
+    "figure": "<svg viewBox='0 0 260 124' width='230' role='img' aria-label='A magnet with its N pole on a steel bar, stroking from left to right'><rect x='30' y='60' width='200' height='26' rx='4' style='fill:var(--card);stroke:var(--stroke);stroke-width:2'/><rect x='36' y='6' width='28' height='26' style='fill:var(--spole)'/><rect x='36' y='32' width='28' height='28' style='fill:var(--npole)'/><rect x='36' y='6' width='28' height='54' style='fill:none;stroke:var(--stroke);stroke-width:2'/><text x='50' y='20' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>S</text><text x='50' y='47' text-anchor='middle' dominant-baseline='middle' style='fill:#fff;font:700 14px sans-serif'>N</text><line x1='60' y1='100' x2='200' y2='100' style='stroke:var(--ink);stroke-width:2.5;stroke-dasharray:7 5'/><polygon points='200,100 189,93 189,107' style='fill:var(--ink)'/><text x='130' y='118' text-anchor='middle' style='fill:var(--muted);font:12px sans-serif'>stroke direction</text></svg>",
+    "key": "The end where the stroke finishes gets the opposite pole to the one used.",
+    "options": [
+      {
+        "text": "Left end S, right end N",
+        "mis": "MAG-21",
+        "pick": "The N pole was used, so the end where the stroke finishes should be N.",
+        "why": "The stroke finishes at the right end. That end gets the opposite pole to N, so it is S, not N."
+      },
+      {
+        "text": "Left end N, right end S",
+        "correct": true,
+        "pick": "Find the end where the stroke finishes. It gets the opposite pole to the one used.",
+        "why": "The stroke finishes at the right end, so that end gets S, the opposite pole. The left end is then N."
+      },
+      {
+        "text": "N at both ends",
+        "mis": "MAG-11",
+        "pick": "The N pole was used for all the strokes.",
+        "why": "Every magnet has one N pole and one S pole."
+      },
+      {
+        "text": "S at both ends",
+        "mis": "MAG-11",
+        "pick": "N is the opposite of S, so it seems both ends become S.",
+        "why": "Every magnet has one N pole and one S pole."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.v2",
+    "title": "Rina's three bars",
+    "kind": "variant",
+    "pool": "recap",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Rina stroked three identical steel bars, many times each, as shown. She wants to find out if the pole of the magnet used changes the poles of the steel bar.</p><p class='q-ask'>Which bars should she compare?</p>",
+    "figure": "<table class='data'><thead><tr><th scope='col'>Steel bar</th><th scope='col'>Pole of magnet used</th><th scope='col'>Direction of stroke</th></tr></thead><tbody><tr><th scope='row'>K</th><td>S</td><td>Right to left</td></tr><tr><th scope='row'>L</th><td>N</td><td>Right to left</td></tr><tr><th scope='row'>M</th><td>N</td><td>Left to right</td></tr></tbody></table>",
+    "key": "Compare the two set-ups that differ only in the pole of the magnet.",
+    "options": [
+      {
+        "text": "K and M",
+        "mis": "MAG-23",
+        "pick": "The poles used are S and N, so it seems a good pair.",
+        "why": "K and M differ in the pole and in the direction. She could not tell which one changed the poles."
+      },
+      {
+        "text": "L and M",
+        "mis": "MAG-23",
+        "pick": "Their directions are different, so the two results look easy to compare.",
+        "why": "L and M use the same pole. Only the direction differs, so they say nothing about the pole."
+      },
+      {
+        "text": "K, L and M",
+        "mis": "MAG-23",
+        "pick": "More bars seem to give a stronger test.",
+        "why": "Comparing all three mixes the pole and the direction. Only one pair differs in the pole alone."
+      },
+      {
+        "text": "K and L",
+        "correct": true,
+        "pick": "Pick the two set-ups where only the pole of the magnet is different.",
+        "why": "K and L are stroked the same way. Only the pole is different, so any change in the bar's poles is because of the pole."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.v3",
+    "title": "Mei's second bar",
+    "kind": "variant",
+    "pool": "recap",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Mei stroked steel bar P many times from right to left with the S pole of a magnet. The left end of P became an N pole. She then stroked an identical steel bar Q the same way, many times from right to left, with the N pole.</p><p class='q-ask'>What is the pole at the left end of Q?</p>",
+    "key": "Opposite pole used, same stroke: the poles of the bar swap.",
+    "options": [
+      {
+        "text": "S",
+        "correct": true,
+        "pick": "Swap the pole used and the poles of the bar swap too.",
+        "why": "Q was stroked with the opposite pole to P, so its left end has the opposite pole to the left end of P. P was N, so Q is S."
+      },
+      {
+        "text": "N",
+        "mis": "MAG-22",
+        "pick": "The stroke is the same as for P, so it seems the result is the same too.",
+        "why": "The opposite pole was used, so the poles are swapped. The left end of Q is not N."
+      },
+      {
+        "text": "No pole",
+        "mis": "MAG-11",
+        "pick": "Q is a different bar, so it seems it has not been magnetised.",
+        "why": "Stroking with a magnet, many times in one direction, makes a magnet. A magnet has a pole at each end."
+      },
+      {
+        "text": "It cannot be found out without testing",
+        "mis": "MAG-22",
+        "pick": "The bar is a new one, so it seems the result is unknown.",
+        "why": "The poles follow from the pole used and the direction of the stroke. Q gets the opposite poles to P."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.v4",
+    "title": "Joe's hanging needle",
+    "kind": "variant",
+    "pool": "recap",
+    "lo": [
+      "P3.MAG.C2",
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Joe stroked a steel needle many times from right to left with one pole of a magnet. He then hung the needle freely from a thread, far away from any magnet. The needle came to rest and its <b>left</b> end pointed north.</p><p class='q-ask'>Which pole of the magnet did Joe use to stroke the needle?</p>",
+    "key": "A freely hanging magnet rests with its N pole pointing north, so the left end is N. The left end gets the opposite pole to the one used.",
+    "options": [
+      {
+        "text": "The N pole",
+        "mis": "MAG-21",
+        "pick": "The left end is N, so it seems the N pole was used.",
+        "why": "The left end points north, so it is an N pole. It got the opposite pole to the one used, so the pole used was S."
+      },
+      {
+        "text": "Either pole",
+        "mis": "MAG-22",
+        "pick": "A hanging needle always settles in the same line, so the pole seems not to matter.",
+        "why": "The pole used decides which end becomes N. Using the other pole would have made the left end S."
+      },
+      {
+        "text": "The S pole",
+        "correct": true,
+        "pick": "The N end of a freely hanging magnet points north, so the left end is N. It is opposite to the pole used.",
+        "why": "The left end points north, so it is N. The stroke finished at the left end, which gets the opposite pole to the one used, so S was used."
+      },
+      {
+        "text": "It cannot be told, because a hanging needle points north whatever pole was used",
+        "mis": "MAG-22",
+        "pick": "A hanging needle always points north, so it seems to say nothing about the pole used.",
+        "why": "The needle's N end points north. Which end is N depends on the pole used, so the pole can be worked out."
+      }
+    ]
+  },
+  {
+    "id": "P3-magnets-stroke-poles.v5",
+    "title": "A fair second set-up",
+    "kind": "variant",
+    "pool": "recap",
+    "lo": [
+      "P3.MAG.P2"
+    ],
+    "stem": "<p>Set-up 1: a steel bar is stroked many times from right to left with the S pole of a magnet. Ali wants to find out what happens to the poles of the bar when the opposite pole is used.</p><p class='q-ask'>Which second set-up makes a fair test?</p>",
+    "key": "Change only the pole of the magnet. Keep the bar, the direction and the number of strokes the same.",
+    "options": [
+      {
+        "text": "N pole, stroked from left to right",
+        "mis": "MAG-23",
+        "pick": "The N pole is the opposite pole, so it matches what he wants to test.",
+        "why": "The pole and the direction are both changed. Ali could not tell which one made the difference."
+      },
+      {
+        "text": "N pole, stroked from right to left",
+        "correct": true,
+        "pick": "Keep the direction and the bar. Change the pole only.",
+        "why": "Only the pole is changed. Everything else matches set-up 1, so it is a fair test."
+      },
+      {
+        "text": "S pole, stroked from right to left, with a longer bar",
+        "mis": "MAG-23",
+        "pick": "A longer bar seems to give a clearer result.",
+        "why": "The pole is not changed and the bar is different. This tests nothing about the pole."
+      },
+      {
+        "text": "S pole, stroked from left to right",
+        "mis": "MAG-23",
+        "pick": "The direction is different, so the result seems new.",
+        "why": "The pole is the same. Only the direction changed, so it does not test the pole."
+      }
+    ]
+  }
+]

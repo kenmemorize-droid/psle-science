@@ -1,0 +1,60 @@
+<section class="card origin" id="origin">
+  <p class="sec-label">The question that started this</p>
+  <h2>Guoling's steel bar</h2>
+  <p>Guoling conducted an experiment using a bar magnet to magnetise a steel bar and made the following conclusion, "The poles of magnetised steel bar will change if I use the opposite pole of the magnet to stroke steel bar."</p>
+  <p>Four set-ups, <b>A</b> to <b>D</b>, each show the pole of the magnet used and the poles of the steel bar afterwards. They are drawn in the pair picker below.</p>
+  <p><b>Which pairs of diagrams support her conclusion?</b></p>
+  <div class="chips">
+    <span class="chip">(1) A and B</span>
+    <span class="chip">(2) A and C</span>
+    <span class="chip">(3) B and C</span>
+    <span class="chip">(4) B and D</span>
+  </div>
+  <p class="note">Answer key: <b>(3) B and C</b>. In all four set-ups the stroke is drawn the same way, so I redrew it from right to left. The direction was read from the key, so check it against the school's original figure.</p>
+  <p class="instr">Do not guess. Stroke the bar yourself below and find the rule, then pick the pair.</p>
+</section>
+
+<section class="card" id="see-it">
+  <p class="sec-label">See it</p>
+  <h2>Stroke the bar yourself</h2>
+  <p class="instr">Choose a pole of the magnet. Tap <b>Stroke once</b> and watch the little magnets inside the bar. Stroke about six times in the same direction.</p>
+  <div class="seg" role="group" aria-label="Pole of the magnet used">
+    <button type="button" id="poleS" aria-pressed="true">Use the S pole</button>
+    <button type="button" id="poleN" aria-pressed="false">Use the N pole</button>
+  </div>
+  <figure>
+    <div class="stage"><svg class="cstage" id="labSvg" viewBox="0 0 480 270" role="img" aria-label="A bar magnet strokes a steel bar from right to left. Small magnets inside the bar line up. A compass sits at the left end."></svg></div>
+    <figcaption>The magnet strokes from right to left and is lifted away after each stroke. The bar is full of tiny magnets (blue S half, red N half) that start pointing every way.</figcaption>
+  </figure>
+  <div class="actions">
+    <button type="button" class="btn primary" id="btnStroke">Stroke once</button>
+    <button type="button" class="btn" id="btnCompass" disabled>Test the left end with the compass</button>
+    <button type="button" class="btn" id="btnReset">New steel bar</button>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <span class="chip" id="pillStrokes">Strokes: 0</span>
+    <span class="chip" id="pillPoles">Poles: none yet</span>
+  </div>
+  <p class="stage-msg" id="labMsg" aria-live="polite">Press <b>Stroke once</b>. Every stroke goes from right to left.</p>
+  <p class="instr">Now switch to the other pole and keep stroking the same bar, in the same direction. What happens to its poles?</p>
+</section>
+
+<section class="card" id="pairs">
+  <p class="sec-label">Use it</p>
+  <h2>Which two set-ups support her conclusion?</h2>
+  <p class="instr">Tap two set-ups. The checks below tell you whether the pair supports Guoling's conclusion.</p>
+  <div id="pairList" class="pairlist"></div>
+  <div class="panel" id="pairPanel" aria-live="polite"><p class="note-s">Tap two set-ups to compare them.</p></div>
+</section>
+
+<section class="card" id="key-idea">
+  <p class="sec-label">Key idea</p>
+  <div class="key">Stroke many times, in the same direction, with the same pole. The end where the stroke finishes gets the <b>opposite</b> pole. Use the <b>opposite pole</b> of the magnet, with everything else the same, and the poles of the bar <b>swap</b>.</div>
+</section>
+
+<section class="card" id="check">
+  <p class="sec-label">Check yourself</p>
+  <h2>Four questions on these ideas</h2>
+  <p class="lead">Only your first answer counts. A wrong first answer goes into your mistake book, and a different question on the same idea comes back for recap.</p>
+  <div id="qs"></div>
+</section>

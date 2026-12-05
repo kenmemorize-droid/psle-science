@@ -1,0 +1,15 @@
+svg.cstage{display:block;width:100%;height:auto;touch-action:none}
+.pairlist{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:760px){.pairlist{grid-template-columns:1fr 1fr}}
+.pairbtn{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;width:100%;min-height:96px;padding:8px 12px;text-align:left;border:var(--bw) solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.pairbtn[aria-pressed="true"]{border-color:var(--primary);background:var(--primary-soft);box-shadow:0 0 0 2px var(--primary)}
+.pairbtn .pl{flex:0 0 auto;font:700 22px var(--f-label);width:34px}
+.pairbtn .pm{flex:0 0 auto;font:700 13px var(--f-label);color:var(--primary)}
+.pairbtn svg{display:block;flex:1 1 130px;min-width:0;height:auto}
+.pairbtn .sel{flex:0 0 auto;font-weight:700;min-width:70px;text-align:right}
+.checkrow{padding:8px 10px;border:var(--bw) solid var(--line);border-radius:var(--radius);margin-bottom:8px;background:var(--card);font-size:15px}
+.checkrow.ok b.v{color:var(--ok)}
+.checkrow.no b.v{color:var(--no)}
+.verdict{font-weight:700}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
