@@ -77,58 +77,91 @@ body.show-notes .tnote{display:block}
 .care-opts{display:flex;flex-direction:column;gap:8px}
 .care-opts .btn{justify-content:flex-start;text-align:left;border-radius:12px}
 
-/* drawing classes */
-.d-sky{fill:var(--fa);opacity:.6}
-.d-ground{fill:var(--soil);opacity:.7}
-.d-trunk{fill:var(--wood);stroke:var(--stroke);stroke-width:2}
-.d-canopy{fill:var(--leaf);stroke:var(--stroke);stroke-width:2}
-.d-cloud circle,.d-cloud rect{fill:#F8FAFC;stroke:none}
-.d-cloud{stroke:var(--line)}
-.d-bird{fill:var(--sim-1);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-wing{fill:var(--sim-1);stroke:var(--stroke);stroke-width:2}
-.d-beak{fill:var(--hl);stroke:var(--stroke);stroke-width:1.5}
-.d-eye{fill:var(--stroke)}
-.d-fur{fill:var(--sim-2);fill-opacity:.45;stroke:var(--stroke);stroke-width:2}
-.d-toy{fill:var(--fc);stroke:var(--stroke);stroke-width:2;stroke-dasharray:4 3}
-.d-tail{stroke-width:3;fill:none!important}
-.d-wheel{fill:var(--muted);stroke:var(--stroke);stroke-width:1.5}
-.d-bench{fill:var(--wood);stroke:var(--stroke);stroke-width:2}
-.d-ball{fill:var(--sim-3);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-rock{fill:var(--muted);fill-opacity:.7;stroke:var(--stroke);stroke-width:2}
-.d-stalk{fill:var(--card);stroke:var(--stroke);stroke-width:2}
-.d-cap{fill:var(--sim-2);fill-opacity:.6;stroke:var(--stroke);stroke-width:2}
-.d-dot{fill:var(--card)}
-.d-leaf{fill:var(--leaf);stroke:var(--stroke);stroke-width:1.5}
-.d-stem{fill:none;stroke:var(--stem);stroke-width:4;stroke-linecap:round}
-.d-stem.thin{stroke-width:3}
-.d-petal{fill:var(--sim-3);fill-opacity:.6;stroke:var(--stroke);stroke-width:1.2}
-.d-centre{fill:var(--hl);stroke:var(--stroke);stroke-width:1.2}
-.d-pod{fill:var(--stem);fill-opacity:.7;stroke:var(--stroke);stroke-width:1.5}
-.d-pot{fill:var(--wood);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-soil{fill:var(--soil);stroke:var(--stroke);stroke-width:1}
-.d-paper{fill:var(--fb);stroke:var(--stroke);stroke-width:2}
-.d-sun{fill:var(--hl);stroke:var(--stroke);stroke-width:1.5}
-.d-ray{stroke:var(--hl);stroke-width:3;stroke-linecap:round}
-.d-wool{fill:var(--card);stroke:var(--line);stroke-width:2}
-.d-wet{fill:var(--sim-1);fill-opacity:.18}
-.d-seed{fill:var(--wood);fill-opacity:.75;stroke:var(--stroke);stroke-width:1.5}
-.d-root{fill:none;stroke:var(--wood);stroke-width:3;stroke-linecap:round}
-.d-bowl{fill:var(--sim-1);fill-opacity:.4;stroke:var(--stroke);stroke-width:1.5}
-.d-water{fill:var(--sim-1)}
-.d-food{fill:var(--wood);stroke:var(--stroke);stroke-width:1}
-.d-fold{stroke:var(--stem);stroke-width:3;stroke-linecap:round}
-.d-finger{fill:var(--sim-2);fill-opacity:.35;stroke:var(--stroke);stroke-width:2}
-.d-moss{fill:var(--leaf);stroke:var(--stroke);stroke-width:1.5}
-.d-fish{fill:var(--sim-2);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-fin{fill:var(--sim-2);stroke:var(--stroke);stroke-width:1.5}
-.d-frog{fill:var(--leaf);stroke:var(--stroke);stroke-width:2}
-.d-lizard{fill:var(--stem);fill-opacity:.45;stroke:var(--stroke);stroke-width:2}
-.d-ins{fill:var(--wood);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-bread{fill:var(--fb);stroke:var(--wood);stroke-width:3}
-.d-mould{fill:var(--sim-1);fill-opacity:.6;stroke:var(--stroke);stroke-width:1}
-.d-bubble{fill:var(--card);stroke:var(--stroke);stroke-width:1.2}
-.d-scope{fill:var(--card);stroke:var(--stroke);stroke-width:3}
-.d-bact{fill:var(--sim-3);fill-opacity:.7;stroke:var(--stroke);stroke-width:1}
-.ln.faint{stroke:var(--line)}
+/* drawing classes: natural colours, fixed across palettes */
+svg{--ol:#3A3530}
+.ol{stroke:var(--ol);stroke-width:2;stroke-linejoin:round}
+.ol.thin{stroke-width:1.4}
+.f-backdrop{fill:#F4F9FC}
+.ground{stroke:#B89C74;stroke-width:3;stroke-linecap:round;fill:none}
+.divider{stroke:#C9D6DF;stroke-width:2;stroke-dasharray:6 6}
+.f-sky{fill:#CFE8F7}.f-hill{fill:#B5D99A}.f-grass{fill:#95C96A}.f-path{fill:#E9DCC0}
+.tuft{fill:none;stroke:#5E9E3E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wire,.branch{fill:none;stroke:#6B5444;stroke-width:3;stroke-linecap:round}
+.branch{stroke-width:6}
+.f-trunk{fill:#8B5E3C}
+.f-canopy{fill:#5DAE4B}.canopy-o{stroke:var(--ol);stroke-width:4}
+.f-canopyhl{fill:#86CC68}.f-canopydk{fill:#3F8F3A;opacity:.55}
+.f-cloud{fill:#FFFFFF;stroke:#B7CBDA;stroke-width:2}
+.f-leaf{fill:#6DBB4F}.f-fern{fill:#4FA04A}
+.vein{fill:none;stroke:#3E7F33;stroke-width:1.1;stroke-linecap:round}
+.stem{fill:none;stroke:#3E8A3A;stroke-width:4.5;stroke-linecap:round}
+.stem.thin{stroke-width:2.6}
+.f-petal{fill:#F27BA0}.f-centre{fill:#F9C74F}
+.f-pod{fill:#7DB35A}
+.f-pot{fill:#C8693F}.f-potrim{fill:#D98A5C}.f-soil{fill:#6B4A2F}
+.f-sun{fill:#FFC94A}.ray{stroke:#F2A900;stroke-width:3;stroke-linecap:round}
+.f-fur{fill:#F2A65A}.f-fur.dk{fill:#D98B3E}.f-belly{fill:#FCE3C4}.f-pink{fill:#F4A6B0}
+.stripe{fill:none;stroke:#C46E1F;stroke-width:2.6;stroke-linecap:round}
+.tail-o{fill:none;stroke:var(--ol);stroke-width:10;stroke-linecap:round}
+.tail-i{fill:none;stroke:#F2A65A;stroke-width:6;stroke-linecap:round}
+.f-eye{fill:#A6D25E}.f-pupil{fill:#2B2622}.f-glint{fill:#fff}.f-eyew{fill:#FFFFFF}
+.mouth,.whisk{fill:none;stroke:var(--ol);stroke-width:1.4;stroke-linecap:round}
+.whisk{stroke-width:1}
+.f-toy{fill:#B9C6D3}.f-toy.dk{fill:#9DADBD}
+.toytail{fill:none;stroke:var(--ol);stroke-width:5;stroke-linecap:round}
+.seam,.stitch{fill:none;stroke:#5F6E7E;stroke-width:1.4;stroke-dasharray:3 3}
+.f-wheel{fill:#4A5563}.f-hub{fill:#D4DCE4}.f-button{fill:#2B2622}
+.key line,.key ellipse{fill:#E0B54A;stroke:var(--ol);stroke-width:2}
+.f-bird{fill:#B07A44}.f-birddk{fill:#8A5A2E}.f-birdbelly{fill:#EEDCBD}.f-beak{fill:#F2B33D}
+.feather{fill:none;stroke:#5E3B1C;stroke-width:1.3;stroke-linecap:round}
+.leg{fill:none;stroke:#C0874A;stroke-width:2.2;stroke-linecap:round}
+.f-bench{fill:#A9744A}.f-benchdk{fill:#7A4F30}
+.f-ball{fill:#FFFFFF}.f-patch{fill:#2F2F2F}
+.f-stalk{fill:#F4EBDD}.f-cap{fill:#D9483B}.f-spot{fill:#FFFFFF}
+.gill{fill:none;stroke:#8C3A2B;stroke-width:1.4}
+.f-rock{fill:#9AA3AD}.f-rockhl{fill:#C9D0D7}
+.f-vase{fill:#BFE3F2;fill-opacity:.75}.vasehl{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
+.f-paper{fill:#F9B8CB}.f-paperc{fill:#FFE29A}.f-paperleaf{fill:#B6DCA2}
+.crease{fill:none;stroke:#C77E95;stroke-width:1;stroke-dasharray:2 2}
+.f-dish{fill:#E7EEF3}.f-wool{fill:#FFFFFF}.wet{fill:none;stroke:#7CC3E6;stroke-width:3;stroke-linecap:round;opacity:.7}
+.f-bean{fill:#D2A96E}.f-hilum{fill:#8A6A3E}
+.root{fill:none;stroke:#B98A55;stroke-width:3;stroke-linecap:round}
+.roothair{fill:none;stroke:#C9A274;stroke-width:1.2;stroke-linecap:round}
+.sound,.airflow{fill:none;stroke:#0C8F9E;stroke-width:2.6;stroke-linecap:round}
+.airflow{stroke:#7CC3E6;stroke-dasharray:4 4}
+.f-bowl{fill:#6EA8D8}.f-water{fill:#7CC8EC}.f-kibble{fill:#9B6A3C}
+.f-finger{fill:#F2C9A8}.nail{fill:none;stroke:#C98F6B;stroke-width:1.2}
+.f-moss{fill:#6FA83E}.f-mosscap{fill:#A57A3A}
+.f-fish{fill:#F28C28}.f-fin{fill:#F8B565}
+.finline,.scale{fill:none;stroke:#C46512;stroke-width:1.2;stroke-linecap:round}
+.f-frog{fill:#7CC05A}.f-frog.dk{fill:#4E9A3B}.f-frogbelly{fill:#D7EDB0}.f-pad{fill:#4F9A55}
+.f-liz{fill:#A3BF4E}.f-lizdk{fill:#6D8A2C}
+.limb-o{fill:none;stroke:var(--ol);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.limb-i{fill:none;stroke:#A3BF4E;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.f-ins{fill:#9CC15A}.f-ins.dk{fill:#7EA640}.f-wing{fill:#D9EBB8;fill-opacity:.85}
+.seg{fill:none;stroke:#5E7F2C;stroke-width:1.2}
+.legnear{fill:none;stroke:#5E7F2C;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.legfar{fill:none;stroke:#93B36A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.antenna{fill:none;stroke:#5E7F2C;stroke-width:1.8;stroke-linecap:round}
+.brace{fill:none;stroke:#7A8794;stroke-width:1.4}
+.f-crust{fill:#C88A4A}.f-bread{fill:#F3D9A4}
+.f-mould{fill:#6FA88E}.f-mouldw{fill:#E9F1EC}.fuzz{fill:none;stroke:#6FA88E;stroke-width:2;stroke-dasharray:1.5 2.5}
+.f-soilg{fill:#8D6A47}
+.f-dough{fill:#F3E2C0}.f-bubble{fill:#FFF8EA;stroke:#D8C29A;stroke-width:1.2}
+.f-yeast{fill:#E6C98C}
+.f-scope{fill:#F2F8FB}.look-line{fill:none;stroke:#7A8794;stroke-width:1.4;stroke-dasharray:4 4}
+.f-bact{fill:#A693D6}.f-scopebody{fill:#5C6773}.f-stage{fill:#9AA3AD}
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 1.6s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.06,1.14)}}
+@keyframes breathe{50%{transform:scale(1.05,1.12)}}
+@media (prefers-reduced-motion:reduce){.breathe{animation-duration:3.2s}}
+.scene svg .lbl{fill:#2B2622}
+.scene svg .lbl.sm{fill:#4A5563}
+
+/* light header for this page, syllabus panel collapsed */
+.ph{--topbar:var(--card);--topink:var(--ink);--topmute:var(--muted);border-bottom:var(--bw) solid var(--line)}
+.ph-lo{background:var(--sunk);border-color:var(--line)}
+.lo-id{background:var(--primary-soft);color:var(--ink)}
+.ph .tbtn,.ph a.ph-hub{border-color:var(--line)}
+.ph h1{font-size:26px}
+.howto{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin:12px 0}
+.howto .instr{margin:0}

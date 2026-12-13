@@ -365,61 +365,94 @@ body.show-notes .tnote{display:block}
 .care-opts{display:flex;flex-direction:column;gap:8px}
 .care-opts .btn{justify-content:flex-start;text-align:left;border-radius:12px}
 
-/* drawing classes */
-.d-sky{fill:var(--fa);opacity:.6}
-.d-ground{fill:var(--soil);opacity:.7}
-.d-trunk{fill:var(--wood);stroke:var(--stroke);stroke-width:2}
-.d-canopy{fill:var(--leaf);stroke:var(--stroke);stroke-width:2}
-.d-cloud circle,.d-cloud rect{fill:#F8FAFC;stroke:none}
-.d-cloud{stroke:var(--line)}
-.d-bird{fill:var(--sim-1);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-wing{fill:var(--sim-1);stroke:var(--stroke);stroke-width:2}
-.d-beak{fill:var(--hl);stroke:var(--stroke);stroke-width:1.5}
-.d-eye{fill:var(--stroke)}
-.d-fur{fill:var(--sim-2);fill-opacity:.45;stroke:var(--stroke);stroke-width:2}
-.d-toy{fill:var(--fc);stroke:var(--stroke);stroke-width:2;stroke-dasharray:4 3}
-.d-tail{stroke-width:3;fill:none!important}
-.d-wheel{fill:var(--muted);stroke:var(--stroke);stroke-width:1.5}
-.d-bench{fill:var(--wood);stroke:var(--stroke);stroke-width:2}
-.d-ball{fill:var(--sim-3);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-rock{fill:var(--muted);fill-opacity:.7;stroke:var(--stroke);stroke-width:2}
-.d-stalk{fill:var(--card);stroke:var(--stroke);stroke-width:2}
-.d-cap{fill:var(--sim-2);fill-opacity:.6;stroke:var(--stroke);stroke-width:2}
-.d-dot{fill:var(--card)}
-.d-leaf{fill:var(--leaf);stroke:var(--stroke);stroke-width:1.5}
-.d-stem{fill:none;stroke:var(--stem);stroke-width:4;stroke-linecap:round}
-.d-stem.thin{stroke-width:3}
-.d-petal{fill:var(--sim-3);fill-opacity:.6;stroke:var(--stroke);stroke-width:1.2}
-.d-centre{fill:var(--hl);stroke:var(--stroke);stroke-width:1.2}
-.d-pod{fill:var(--stem);fill-opacity:.7;stroke:var(--stroke);stroke-width:1.5}
-.d-pot{fill:var(--wood);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-soil{fill:var(--soil);stroke:var(--stroke);stroke-width:1}
-.d-paper{fill:var(--fb);stroke:var(--stroke);stroke-width:2}
-.d-sun{fill:var(--hl);stroke:var(--stroke);stroke-width:1.5}
-.d-ray{stroke:var(--hl);stroke-width:3;stroke-linecap:round}
-.d-wool{fill:var(--card);stroke:var(--line);stroke-width:2}
-.d-wet{fill:var(--sim-1);fill-opacity:.18}
-.d-seed{fill:var(--wood);fill-opacity:.75;stroke:var(--stroke);stroke-width:1.5}
-.d-root{fill:none;stroke:var(--wood);stroke-width:3;stroke-linecap:round}
-.d-bowl{fill:var(--sim-1);fill-opacity:.4;stroke:var(--stroke);stroke-width:1.5}
-.d-water{fill:var(--sim-1)}
-.d-food{fill:var(--wood);stroke:var(--stroke);stroke-width:1}
-.d-fold{stroke:var(--stem);stroke-width:3;stroke-linecap:round}
-.d-finger{fill:var(--sim-2);fill-opacity:.35;stroke:var(--stroke);stroke-width:2}
-.d-moss{fill:var(--leaf);stroke:var(--stroke);stroke-width:1.5}
-.d-fish{fill:var(--sim-2);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-fin{fill:var(--sim-2);stroke:var(--stroke);stroke-width:1.5}
-.d-frog{fill:var(--leaf);stroke:var(--stroke);stroke-width:2}
-.d-lizard{fill:var(--stem);fill-opacity:.45;stroke:var(--stroke);stroke-width:2}
-.d-ins{fill:var(--wood);fill-opacity:.55;stroke:var(--stroke);stroke-width:2}
-.d-bread{fill:var(--fb);stroke:var(--wood);stroke-width:3}
-.d-mould{fill:var(--sim-1);fill-opacity:.6;stroke:var(--stroke);stroke-width:1}
-.d-bubble{fill:var(--card);stroke:var(--stroke);stroke-width:1.2}
-.d-scope{fill:var(--card);stroke:var(--stroke);stroke-width:3}
-.d-bact{fill:var(--sim-3);fill-opacity:.7;stroke:var(--stroke);stroke-width:1}
-.ln.faint{stroke:var(--line)}
+/* drawing classes: natural colours, fixed across palettes */
+svg{--ol:#3A3530}
+.ol{stroke:var(--ol);stroke-width:2;stroke-linejoin:round}
+.ol.thin{stroke-width:1.4}
+.f-backdrop{fill:#F4F9FC}
+.ground{stroke:#B89C74;stroke-width:3;stroke-linecap:round;fill:none}
+.divider{stroke:#C9D6DF;stroke-width:2;stroke-dasharray:6 6}
+.f-sky{fill:#CFE8F7}.f-hill{fill:#B5D99A}.f-grass{fill:#95C96A}.f-path{fill:#E9DCC0}
+.tuft{fill:none;stroke:#5E9E3E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wire,.branch{fill:none;stroke:#6B5444;stroke-width:3;stroke-linecap:round}
+.branch{stroke-width:6}
+.f-trunk{fill:#8B5E3C}
+.f-canopy{fill:#5DAE4B}.canopy-o{stroke:var(--ol);stroke-width:4}
+.f-canopyhl{fill:#86CC68}.f-canopydk{fill:#3F8F3A;opacity:.55}
+.f-cloud{fill:#FFFFFF;stroke:#B7CBDA;stroke-width:2}
+.f-leaf{fill:#6DBB4F}.f-fern{fill:#4FA04A}
+.vein{fill:none;stroke:#3E7F33;stroke-width:1.1;stroke-linecap:round}
+.stem{fill:none;stroke:#3E8A3A;stroke-width:4.5;stroke-linecap:round}
+.stem.thin{stroke-width:2.6}
+.f-petal{fill:#F27BA0}.f-centre{fill:#F9C74F}
+.f-pod{fill:#7DB35A}
+.f-pot{fill:#C8693F}.f-potrim{fill:#D98A5C}.f-soil{fill:#6B4A2F}
+.f-sun{fill:#FFC94A}.ray{stroke:#F2A900;stroke-width:3;stroke-linecap:round}
+.f-fur{fill:#F2A65A}.f-fur.dk{fill:#D98B3E}.f-belly{fill:#FCE3C4}.f-pink{fill:#F4A6B0}
+.stripe{fill:none;stroke:#C46E1F;stroke-width:2.6;stroke-linecap:round}
+.tail-o{fill:none;stroke:var(--ol);stroke-width:10;stroke-linecap:round}
+.tail-i{fill:none;stroke:#F2A65A;stroke-width:6;stroke-linecap:round}
+.f-eye{fill:#A6D25E}.f-pupil{fill:#2B2622}.f-glint{fill:#fff}.f-eyew{fill:#FFFFFF}
+.mouth,.whisk{fill:none;stroke:var(--ol);stroke-width:1.4;stroke-linecap:round}
+.whisk{stroke-width:1}
+.f-toy{fill:#B9C6D3}.f-toy.dk{fill:#9DADBD}
+.toytail{fill:none;stroke:var(--ol);stroke-width:5;stroke-linecap:round}
+.seam,.stitch{fill:none;stroke:#5F6E7E;stroke-width:1.4;stroke-dasharray:3 3}
+.f-wheel{fill:#4A5563}.f-hub{fill:#D4DCE4}.f-button{fill:#2B2622}
+.key line,.key ellipse{fill:#E0B54A;stroke:var(--ol);stroke-width:2}
+.f-bird{fill:#B07A44}.f-birddk{fill:#8A5A2E}.f-birdbelly{fill:#EEDCBD}.f-beak{fill:#F2B33D}
+.feather{fill:none;stroke:#5E3B1C;stroke-width:1.3;stroke-linecap:round}
+.leg{fill:none;stroke:#C0874A;stroke-width:2.2;stroke-linecap:round}
+.f-bench{fill:#A9744A}.f-benchdk{fill:#7A4F30}
+.f-ball{fill:#FFFFFF}.f-patch{fill:#2F2F2F}
+.f-stalk{fill:#F4EBDD}.f-cap{fill:#D9483B}.f-spot{fill:#FFFFFF}
+.gill{fill:none;stroke:#8C3A2B;stroke-width:1.4}
+.f-rock{fill:#9AA3AD}.f-rockhl{fill:#C9D0D7}
+.f-vase{fill:#BFE3F2;fill-opacity:.75}.vasehl{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
+.f-paper{fill:#F9B8CB}.f-paperc{fill:#FFE29A}.f-paperleaf{fill:#B6DCA2}
+.crease{fill:none;stroke:#C77E95;stroke-width:1;stroke-dasharray:2 2}
+.f-dish{fill:#E7EEF3}.f-wool{fill:#FFFFFF}.wet{fill:none;stroke:#7CC3E6;stroke-width:3;stroke-linecap:round;opacity:.7}
+.f-bean{fill:#D2A96E}.f-hilum{fill:#8A6A3E}
+.root{fill:none;stroke:#B98A55;stroke-width:3;stroke-linecap:round}
+.roothair{fill:none;stroke:#C9A274;stroke-width:1.2;stroke-linecap:round}
+.sound,.airflow{fill:none;stroke:#0C8F9E;stroke-width:2.6;stroke-linecap:round}
+.airflow{stroke:#7CC3E6;stroke-dasharray:4 4}
+.f-bowl{fill:#6EA8D8}.f-water{fill:#7CC8EC}.f-kibble{fill:#9B6A3C}
+.f-finger{fill:#F2C9A8}.nail{fill:none;stroke:#C98F6B;stroke-width:1.2}
+.f-moss{fill:#6FA83E}.f-mosscap{fill:#A57A3A}
+.f-fish{fill:#F28C28}.f-fin{fill:#F8B565}
+.finline,.scale{fill:none;stroke:#C46512;stroke-width:1.2;stroke-linecap:round}
+.f-frog{fill:#7CC05A}.f-frog.dk{fill:#4E9A3B}.f-frogbelly{fill:#D7EDB0}.f-pad{fill:#4F9A55}
+.f-liz{fill:#A3BF4E}.f-lizdk{fill:#6D8A2C}
+.limb-o{fill:none;stroke:var(--ol);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.limb-i{fill:none;stroke:#A3BF4E;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.f-ins{fill:#9CC15A}.f-ins.dk{fill:#7EA640}.f-wing{fill:#D9EBB8;fill-opacity:.85}
+.seg{fill:none;stroke:#5E7F2C;stroke-width:1.2}
+.legnear{fill:none;stroke:#5E7F2C;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.legfar{fill:none;stroke:#93B36A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.antenna{fill:none;stroke:#5E7F2C;stroke-width:1.8;stroke-linecap:round}
+.brace{fill:none;stroke:#7A8794;stroke-width:1.4}
+.f-crust{fill:#C88A4A}.f-bread{fill:#F3D9A4}
+.f-mould{fill:#6FA88E}.f-mouldw{fill:#E9F1EC}.fuzz{fill:none;stroke:#6FA88E;stroke-width:2;stroke-dasharray:1.5 2.5}
+.f-soilg{fill:#8D6A47}
+.f-dough{fill:#F3E2C0}.f-bubble{fill:#FFF8EA;stroke:#D8C29A;stroke-width:1.2}
+.f-yeast{fill:#E6C98C}
+.f-scope{fill:#F2F8FB}.look-line{fill:none;stroke:#7A8794;stroke-width:1.4;stroke-dasharray:4 4}
+.f-bact{fill:#A693D6}.f-scopebody{fill:#5C6773}.f-stage{fill:#9AA3AD}
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 1.6s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.06,1.14)}}
+@keyframes breathe{50%{transform:scale(1.05,1.12)}}
+@media (prefers-reduced-motion:reduce){.breathe{animation-duration:3.2s}}
+.scene svg .lbl{fill:#2B2622}
+.scene svg .lbl.sm{fill:#4A5563}
+
+/* light header for this page, syllabus panel collapsed */
+.ph{--topbar:var(--card);--topink:var(--ink);--topmute:var(--muted);border-bottom:var(--bw) solid var(--line)}
+.ph-lo{background:var(--sunk);border-color:var(--line)}
+.lo-id{background:var(--primary-soft);color:var(--ink)}
+.ph .tbtn,.ph a.ph-hub{border-color:var(--line)}
+.ph h1{font-size:26px}
+.howto{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin:12px 0}
+.howto .instr{margin:0}
 
 </style>
 </head>
@@ -429,21 +462,16 @@ body.show-notes .tnote{display:block}
 <div class="ph-top"><a class="ph-hub" href="../index.html">&#8592; Hub</a><div class="ph-tools"><details class="look"><summary class="tbtn">Look</summary><div class="look-menu" role="group" aria-label="Colour theme"><button type="button" data-set-theme="notebook">Notebook</button><button type="button" data-set-theme="lab">Lab</button><button type="button" data-set-theme="mission">Mission</button></div></details><button type="button" class="tbtn" data-ps="export">Export</button><button type="button" class="tbtn" data-ps="import">Import</button><input type="file" accept="application/json,.json" data-ps="file" hidden></div></div>
 <p class="ph-meta">Diversity · Diversity of Living and Non-Living Things (General characteristics and classification) · P3</p>
 <h1>First look: living and non-living things</h1>
-<p class="ph-sub">A guided first lesson in seven scenes. Look around a park, test real things against copies, meet the six things every living thing does, sort living from non-living, meet the four broad groups, and sort plants and animals.</p>
+<p class="ph-sub">Your first Science lesson: what makes a thing living, and how living things are grouped.</p>
 <details class="ph-lo" open><summary>Syllabus learning outcomes on this page (4)</summary><ul><li><span class="lo-id">P3.LIV.C1</span>Describe the characteristics of living things.<div class="lo-pts">Need water, food and air to survive · Grow, respond and reproduce</div></li><li><span class="lo-id">P3.LIV.C2</span>Recognise some broad groups of living things based on similarities and differences.<div class="lo-pts">Plants (flowering, non-flowering) · Animals (amphibians, birds, fish, insects, mammals, reptiles) · Fungi (mould, mushroom, yeast) · Bacteria</div></li><li><span class="lo-id">P3.LIV.P1</span>Observe a variety of living and non-living things and infer differences between them.</li><li><span class="lo-id">P3.LIV.P2</span>Classify living things into broad groups (in plants and animals) based on similarities and differences of common observable characteristics.</li></ul></details>
 </div></header>
 <main id="main" class="wrap">
 <div id="psle-banner"></div>
 
-<section class="card" id="howto">
-  <p class="sec-label">Before you start</p>
-  <h2>Seven short scenes</h2>
-  <p class="lead">This is your first Science lesson. You will look, test, sort and answer a few questions. Your teacher will go through it with you.</p>
-  <p class="instr">Tap a number below, or tap Next at the bottom of each scene.</p>
-  <div class="row">
-    <button type="button" class="btn small" id="noteToggle" aria-pressed="false">Show teacher notes</button>
-  </div>
-</section>
+<div class="howto" id="howto">
+  <p class="instr">Tap a number to choose a scene, or tap Next at the bottom.</p>
+  <button type="button" class="btn small" id="noteToggle" aria-pressed="false">Show teacher notes</button>
+</div>
 
 <nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
 
@@ -1225,67 +1253,132 @@ body.show-notes .tnote{display:block}
   }
 
   /* =================================================================
-     Drawing kit (2px strokes, palette tokens via classes in page.css)
+     Drawing kit: natural colours (classes in page.css), 2px outlines
      ================================================================= */
-  function leaf(cx, cy, rx, ry, rot) { return '<ellipse class="d-leaf" cx="' + cx + '" cy="' + cy + '" rx="' + rx + '" ry="' + ry + '" transform="rotate(' + rot + ' ' + cx + ' ' + cy + ')"/>'; }
-  function flowerHead(cx, cy, r) {
-    var s = '';
-    for (var i = 0; i < 6; i++) {
-      var a = i * Math.PI / 3, px = cx + Math.cos(a) * r, py = cy + Math.sin(a) * r;
-      s += '<circle class="d-petal" cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (r * 0.75).toFixed(1) + '"/>';
-    }
-    return s + '<circle class="d-centre" cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.6).toFixed(1) + '"/>';
+  function n(v) { return Math.round(v * 10) / 10; }
+  function G(x, y, k, inner, rot) { return '<g transform="translate(' + n(x) + ' ' + n(y) + ')' + (k && k !== 1 ? ' scale(' + k + ')' : '') + (rot ? ' rotate(' + rot + ')' : '') + '">' + inner + '</g>'; }
+  /* a leaf from its base (x,y), pointing at angle rot (degrees, 0 = right) */
+  function leaf(x, y, len, w, rot, cls) {
+    var d = 'M0 0 C' + n(len * .3) + ' ' + n(-w) + ' ' + n(len * .75) + ' ' + n(-w) + ' ' + n(len) + ' 0 C' + n(len * .75) + ' ' + n(w) + ' ' + n(len * .3) + ' ' + n(w) + ' 0 0Z';
+    return '<g transform="translate(' + n(x) + ' ' + n(y) + ') rotate(' + rot + ')"><path class="' + (cls || 'f-leaf') + ' ol" d="' + d + '"/><path class="vein" d="M' + n(len * .08) + ' 0 L' + n(len * .82) + ' 0"/></g>';
   }
-  function pot(x, y) { return '<path class="d-pot" d="M' + (x - 30) + ' ' + y + ' h60 l-8 36 h-44 Z"/><rect class="d-soil" x="' + (x - 28) + '" y="' + (y - 2) + '" width="56" height="7" rx="3"/>'; }
-  /* a potted plant: h = stem height; lean = sideways bend; wilt = droop */
+  function flowerHead(cx, cy, r, cls) {
+    var s = '';
+    for (var i = 0; i < 5; i++) s += '<ellipse class="' + (cls || 'f-petal') + ' ol" cx="' + n(cx) + '" cy="' + n(cy - r * .62) + '" rx="' + n(r * .48) + '" ry="' + n(r * .62) + '" transform="rotate(' + (i * 72) + ' ' + n(cx) + ' ' + n(cy) + ')"/>';
+    return s + '<circle class="f-centre ol" cx="' + n(cx) + '" cy="' + n(cy) + '" r="' + n(r * .34) + '"/>';
+  }
+  /* terracotta pot; y = soil level */
+  function pot(x, y) {
+    return '<path class="f-pot ol" d="M' + (x - 26) + ' ' + (y + 8) + ' L' + (x + 26) + ' ' + (y + 8) + ' L' + (x + 21) + ' ' + (y + 42) + ' L' + (x - 21) + ' ' + (y + 42) + 'Z"/>' +
+      '<rect class="f-potrim ol" x="' + (x - 31) + '" y="' + (y - 1) + '" width="62" height="11" rx="3"/>' +
+      '<ellipse class="f-soil" cx="' + x + '" cy="' + (y + 1) + '" rx="27" ry="3.5"/>';
+  }
+  /* a plant growing from (x, base): h = height; o.lean bends the top sideways; o.wilt droops it */
   function plant(x, base, h, o) {
     o = o || {};
-    var lean = o.lean || 0, top = base - h, s = '';
-    var cx = x + lean, path = 'M' + x + ' ' + base + ' Q' + (x + lean * 0.2) + ' ' + (base - h * 0.6) + ' ' + cx + ' ' + top;
-    if (o.wilt) { cx = x + 30; top = base - h * 0.55; path = 'M' + x + ' ' + base + ' Q' + (x + 4) + ' ' + (base - h * 0.9) + ' ' + cx + ' ' + top; }
-    s += '<path class="d-stem" d="' + path + '"/>';
-    var n = o.leaves || 2;
-    for (var i = 0; i < n; i++) {
-      var t = (i + 1) / (n + 1), ly = base - h * t * (o.wilt ? 0.7 : 1), lx = x + (o.wilt ? 4 * t : lean * t * t);
-      var side = i % 2 ? 1 : -1;
-      s += leaf(lx + side * 14, ly, 15, 6, o.wilt ? side * 60 : side * -25);
+    var lean = o.lean || 0, tx = x + lean, ty = base - h, s = '';
+    if (o.wilt) { tx = x + h * .42; ty = base - h * .5; }
+    var c1x = x + (o.wilt ? 2 : lean * .1), c1y = base - h * (o.wilt ? .75 : .45), c2x = o.wilt ? x + h * .35 : x + lean * .7, c2y = o.wilt ? base - h * .8 : base - h * .85;
+    function pt(t) { var u = 1 - t; return [u * u * u * x + 3 * u * u * t * c1x + 3 * u * t * t * c2x + t * t * t * tx, u * u * u * base + 3 * u * u * t * c1y + 3 * u * t * t * c2y + t * t * t * ty]; }
+    var nl = o.leaves || 2, leaves = '';
+    for (var i = 0; i < nl; i++) {
+      var t = .25 + .6 * i / Math.max(1, nl - 1), p = pt(t), side = i % 2 ? 1 : -1, L = (o.leafLen || 22) - i * 1.5;
+      var rot = o.wilt ? (side < 0 ? 120 : 60) : (side < 0 ? 205 : -25);
+      leaves += leaf(p[0], p[1], L, 8, rot);
     }
-    if (o.flower) s += flowerHead(cx, top, o.wilt ? 6 : 8);
-    if (o.pods) s += '<ellipse class="d-pod" cx="' + (cx - 10) + '" cy="' + (top + 8) + '" rx="5" ry="12" transform="rotate(20 ' + (cx - 10) + ' ' + (top + 8) + ')"/>' +
-      '<ellipse class="d-pod" cx="' + (cx + 10) + '" cy="' + (top + 10) + '" rx="5" ry="12" transform="rotate(-20 ' + (cx + 10) + ' ' + (top + 10) + ')"/>';
+    s += '<path class="stem" d="M' + x + ' ' + base + ' C' + n(c1x) + ' ' + n(c1y) + ' ' + n(c2x) + ' ' + n(c2y) + ' ' + n(tx) + ' ' + n(ty) + '"/>' + leaves;
+    if (o.flower) s += flowerHead(tx, ty - 4, o.wilt ? 9 : 12);
+    if (o.pods) s += pod(tx - 10, ty + 6, 25) + pod(tx + 10, ty + 10, -25);
     return s;
   }
-  function seedling(x, base, k) { k = k || 1; return '<path class="d-stem thin" d="M' + x + ' ' + base + ' v-' + (18 * k) + '"/>' + leaf(x - 6 * k, base - 18 * k, 7 * k, 3 * k, -25) + leaf(x + 6 * k, base - 18 * k, 7 * k, 3 * k, 25); }
+  function pod(x, y, rot) { return '<g transform="translate(' + n(x) + ' ' + n(y) + ') rotate(' + rot + ')"><path class="f-pod ol" d="M-4 -14 C3 -14 6 -4 5 6 C4 14 -2 16 -4 12 C-2 4 -6 -6 -4 -14Z"/><path class="vein" d="M0 -10 v4 M1 -2 v4 M1 6 v3"/></g>'; }
+  function seedling(x, base, k) { k = k || 1; return '<path class="stem thin" d="M' + x + ' ' + base + ' q-1 ' + n(-10 * k) + ' 0 ' + n(-20 * k) + '"/>' + leaf(x, base - 20 * k, 11 * k, 4 * k, 215) + leaf(x, base - 20 * k, 11 * k, 4 * k, -35); }
   function sun(x, y) {
-    var s = '<circle class="d-sun" cx="' + x + '" cy="' + y + '" r="14"/>';
-    for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4; s += '<line class="d-ray" x1="' + (x + Math.cos(a) * 19).toFixed(1) + '" y1="' + (y + Math.sin(a) * 19).toFixed(1) + '" x2="' + (x + Math.cos(a) * 26).toFixed(1) + '" y2="' + (y + Math.sin(a) * 26).toFixed(1) + '"/>'; }
+    var s = '';
+    for (var i = 0; i < 12; i++) { var a = i * Math.PI / 6; s += '<line class="ray" x1="' + n(x + Math.cos(a) * 19) + '" y1="' + n(y + Math.sin(a) * 19) + '" x2="' + n(x + Math.cos(a) * 27) + '" y2="' + n(y + Math.sin(a) * 27) + '"/>'; }
+    return s + '<circle class="f-sun ol" cx="' + x + '" cy="' + y + '" r="15"/>';
+  }
+  /* a cat, body facing left, face towards us. o.turn: head turned up to a sound; o.toy: wind-up toy; o.breathe */
+  function cat(x, y, k, o) {
+    o = o || {};
+    var F = o.toy ? 'f-toy' : 'f-fur', s = '';
+    if (o.toy) s += '<path class="toytail" d="M28 -4 L44 -22"/>';
+    else s += '<path class="tail-o" d="M28 -2 C46 -4 52 -26 42 -38"/><path class="tail-i" d="M28 -2 C46 -4 52 -26 42 -38"/>';
+    [-24, -12, 10, 20].forEach(function (lx, i) {
+      s += '<rect class="' + F + (i % 2 ? '' : ' dk') + ' ol" x="' + lx + '" y="4" width="9" height="' + (o.toy ? 16 : 21) + '" rx="4"/>';
+      if (!o.toy) s += '<ellipse class="' + F + ' ol" cx="' + (lx + 4.5) + '" cy="25" rx="6" ry="3"/>';
+    });
+    if (o.toy) s += '<circle class="f-wheel ol" cx="-16" cy="24" r="6"/><circle class="f-wheel ol" cx="16" cy="24" r="6"/><circle class="f-hub" cx="-16" cy="24" r="2"/><circle class="f-hub" cx="16" cy="24" r="2"/>';
+    s += '<path class="' + F + ' ol' + (o.breathe ? ' breathe' : '') + '" d="M-30 -2 C-30 -16 -12 -20 6 -19 C24 -18 34 -11 34 1 C34 13 22 17 4 17 C-14 17 -30 13 -30 -2Z"/>';
+    s += '<path class="f-belly" d="M-22 9 C-8 15 12 15 24 8 C14 14 -10 15 -22 9Z"/>';
+    if (o.toy) s += '<path class="seam" d="M-28 0 C-10 3 14 3 32 0"/><g class="key"><line x1="4" y1="-19" x2="4" y2="-30"/><ellipse cx="-3" cy="-34" rx="6" ry="4"/><ellipse cx="11" cy="-34" rx="6" ry="4"/></g>';
+    else s += '<path class="stripe" d="M-6 -18 q3 6 0 11 M5 -19 q3 7 0 12 M16 -17 q3 6 0 11"/>';
+    var h = '<path class="' + F + ' ol" d="M-49 -27 L-51 -45 L-39 -34Z M-33 -34 L-21 -45 L-23 -27Z"/>' +
+      (o.toy ? '' : '<path class="f-pink" d="M-47 -30 L-48 -40 L-42 -34Z M-30 -34 L-24 -40 L-25 -31Z"/>') +
+      '<circle class="' + F + ' ol" cx="-36" cy="-21" r="15"/>';
+    if (o.toy) h += '<circle class="f-button" cx="-42" cy="-23" r="3"/><circle class="f-button" cx="-30" cy="-23" r="3"/><path class="stitch" d="M-41 -12 h10"/>';
+    else h += '<ellipse class="f-eye ol thin" cx="-42" cy="-23" rx="3.3" ry="4"/><ellipse class="f-eye ol thin" cx="-30" cy="-23" rx="3.3" ry="4"/>' +
+      '<ellipse class="f-pupil" cx="-42" cy="-23" rx="1.2" ry="3"/><ellipse class="f-pupil" cx="-30" cy="-23" rx="1.2" ry="3"/>' +
+      '<path class="f-pink ol thin" d="M-38.5 -16 h5 l-2.5 3Z"/><path class="mouth" d="M-36 -13 q-2 3 -5 2 M-36 -13 q2 3 5 2"/>' +
+      '<path class="whisk" d="M-45 -15 l-14 -2 M-45 -13 l-13 3 M-27 -15 l12 -3"/>';
+    s += o.turn ? '<g transform="rotate(-22 -36 -21) translate(0 -4)">' + h + '</g>' : h;
+    return G(x, y, k, s);
+  }
+  function soundLines(x, y) { return '<path class="sound" d="M' + x + ' ' + y + ' q7 9 0 18 M' + (x + 9) + ' ' + (y - 5) + ' q11 14 0 28 M' + (x + 18) + ' ' + (y - 10) + ' q15 19 0 38"/>'; }
+  /* wet cotton wool on a dish, centred on x, top at y */
+  function wool(x, y, w) {
+    var s = '<ellipse class="f-dish ol" cx="' + x + '" cy="' + (y + 18) + '" rx="' + (w / 2 + 6) + '" ry="7"/>', b = '';
+    var nb = Math.round(w / 18), x0 = x - w / 2;
+    for (var i = 0; i < nb; i++) b += ' a' + n(w / nb / 2) + ' 8 0 0 1 ' + n(w / nb) + ' 0';
+    return s + '<path class="f-wool ol" d="M' + n(x0) + ' ' + (y + 16) + ' v-6' + b + ' v6Z"/><path class="wet" d="M' + n(x0 + 8) + ' ' + (y + 13) + ' h' + (w - 16) + '"/>';
+  }
+  function pebble(x, y) { return '<path class="f-rock ol" d="M' + (x - 24) + ' ' + y + ' C' + (x - 26) + ' ' + (y - 14) + ' ' + (x - 8) + ' ' + (y - 22) + ' ' + (x + 6) + ' ' + (y - 20) + ' C' + (x + 22) + ' ' + (y - 18) + ' ' + (x + 28) + ' ' + (y - 6) + ' ' + (x + 24) + ' ' + y + 'Z"/><path class="f-rockhl" d="M' + (x - 12) + ' ' + (y - 14) + ' q8 -5 16 -3 q-8 1 -14 6Z"/>'; }
+  function bean(x, y, k) {
+    return G(x, y, k || 1, '<path class="f-bean ol" d="M-16 2 C-17 -9 -7 -12 0 -7 C6 -12 17 -9 16 2 C15 11 -15 12 -16 2Z"/><ellipse class="f-hilum" cx="0" cy="-5" rx="4" ry="1.8"/>');
+  }
+  function mushroom(x, y, k) {
+    return G(x, y, k || 1,
+      '<path class="f-stalk ol" d="M-7 0 L-6 -22 C-6 -25 6 -25 6 -22 L7 0Z"/>' +
+      '<path class="f-cap ol" d="M-26 -22 C-26 -48 26 -48 26 -22 C14 -18 -14 -18 -26 -22Z"/>' +
+      '<path class="gill" d="M-20 -21 Q0 -16 20 -21"/><circle class="f-spot" cx="-11" cy="-33" r="3.8"/><circle class="f-spot" cx="6" cy="-38" r="3"/><circle class="f-spot" cx="15" cy="-28" r="2.4"/><circle class="f-spot" cx="-2" cy="-27" r="2"/>');
+  }
+  function bird(x, y, k) {
+    return G(x, y, k || 1,
+      '<path class="leg" d="M-2 13 L-4 22 M7 13 L7 22"/>' +
+      '<path class="f-birddk ol" d="M-18 2 L-36 -8 L-33 3 L-38 10 L-18 8Z"/>' +
+      '<path class="f-bird ol" d="M-22 4 C-22 -10 -6 -16 8 -12 C18 -9 23 0 18 8 C12 16 -10 16 -22 4Z"/>' +
+      '<path class="f-birdbelly" d="M-14 9 C-4 15 10 13 17 6 C11 15 -6 17 -14 9Z"/>' +
+      '<path class="f-birddk ol" d="M-15 -3 C-7 -12 8 -11 11 0 C3 5 -8 5 -15 -3Z"/><path class="feather" d="M-8 -2 l6 -5 M-2 0 l6 -6 M4 1 l5 -5"/>' +
+      '<circle class="f-bird ol" cx="18" cy="-12" r="10"/><ellipse class="f-birdbelly" cx="21" cy="-7" rx="5" ry="3.5"/>' +
+      '<path class="f-beak ol thin" d="M27 -14 L36 -11 L27 -8Z"/><circle class="f-pupil" cx="21" cy="-14" r="2.2"/><circle class="f-glint" cx="21.8" cy="-14.8" r=".8"/>');
+  }
+  function cloud(x, y, k) {
+    return G(x, y, k || 1, '<path class="f-cloud" d="M-60 20 A20 20 0 0 1 -50 -16 A28 28 0 0 1 0 -26 A22 22 0 0 1 40 -10 A18 18 0 0 1 40 20Z"/>');
+  }
+  function tree(x, base) {
+    var C = [[0, -150, 44], [-36, -124, 33], [36, -124, 33], [-20, -178, 29], [22, -176, 29]], s = '';
+    s += '<path class="f-trunk ol" d="M' + (x - 11) + ' ' + base + ' L' + (x - 8) + ' ' + (base - 80) + ' Q' + (x - 22) + ' ' + (base - 98) + ' ' + (x - 34) + ' ' + (base - 108) +
+      ' L' + (x - 28) + ' ' + (base - 114) + ' Q' + (x - 14) + ' ' + (base - 102) + ' ' + (x - 5) + ' ' + (base - 94) + ' L' + (x - 4) + ' ' + (base - 130) + ' L' + (x + 5) + ' ' + (base - 130) +
+      ' L' + (x + 6) + ' ' + (base - 92) + ' Q' + (x + 18) + ' ' + (base - 104) + ' ' + (x + 30) + ' ' + (base - 112) + ' L' + (x + 35) + ' ' + (base - 106) + ' Q' + (x + 20) + ' ' + (base - 96) + ' ' + (x + 10) + ' ' + (base - 78) + ' L' + (x + 13) + ' ' + base + 'Z"/>';
+    C.forEach(function (c) { s += '<circle class="f-canopy canopy-o" cx="' + (x + c[0]) + '" cy="' + (base + c[1]) + '" r="' + c[2] + '"/>'; });
+    C.forEach(function (c) { s += '<circle class="f-canopy" cx="' + (x + c[0]) + '" cy="' + (base + c[1]) + '" r="' + c[2] + '"/>'; });
+    C.forEach(function (c) { s += '<circle class="f-canopyhl" cx="' + (x + c[0] - c[2] * .35) + '" cy="' + (base + c[1] - c[2] * .35) + '" r="' + n(c[2] * .38) + '"/>'; });
+    s += '<path class="f-canopydk" d="M' + (x - 40) + ' ' + (base - 112) + ' q40 22 80 0 q-40 12 -80 0Z"/>';
     return s;
   }
-  /* a cat facing left; k = size; o.turn = head turned up; o.toy = wind-up toy */
-  function cat(x, y, k, o) {
-    o = o || {}; k = k || 1;
-    var c = o.toy ? 'd-toy' : 'd-fur';
-    var s = '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')">';
-    s += '<path class="d-tail ' + c + '" d="M26 -6 q22 -4 18 -26" fill="none"/>';
-    s += '<ellipse class="' + c + '" cx="0" cy="0" rx="30" ry="16"/>';
-    s += '<line class="ln" x1="-18" y1="12" x2="-18" y2="24"/><line class="ln" x1="-6" y1="14" x2="-6" y2="24"/><line class="ln" x1="10" y1="14" x2="10" y2="24"/><line class="ln" x1="20" y1="12" x2="20" y2="24"/>';
-    var hx = -30, hy = o.turn ? -30 : -18;
-    s += '<g transform="rotate(' + (o.turn ? -20 : 0) + ' ' + hx + ' ' + hy + ')">';
-    s += '<path class="' + c + '" d="M' + (hx - 12) + ' ' + (hy - 6) + ' l2 -14 l8 9 Z M' + (hx + 4) + ' ' + (hy - 8) + ' l8 -12 l3 15 Z"/>';
-    s += '<circle class="' + c + '" cx="' + hx + '" cy="' + hy + '" r="13"/>';
-    s += '<circle class="d-eye" cx="' + (hx - 5) + '" cy="' + (hy - 2) + '" r="2"/><circle class="d-eye" cx="' + (hx + 4) + '" cy="' + (hy - 2) + '" r="2"/>';
-    s += '</g>';
-    if (o.toy) s += '<circle class="d-wheel" cx="-16" cy="26" r="5"/><circle class="d-wheel" cx="16" cy="26" r="5"/><path class="ln" d="M4 -16 v-8 m-6 0 h12"/>';
-    if (o.breathe) s = s.replace('<ellipse class="' + c + '"', '<ellipse class="' + c + ' breathe"');
-    return s + '</g>';
-  }
-  function soundLines(x, y) { return '<path class="ln" d="M' + x + ' ' + y + ' q6 8 0 16 M' + (x + 8) + ' ' + (y - 4) + ' q9 12 0 24"/>'; }
-  function wool(x, y, w) { return '<rect class="d-wool" x="' + (x - w / 2) + '" y="' + y + '" width="' + w + '" height="18" rx="8"/><rect class="d-wet" x="' + (x - w / 2 + 3) + '" y="' + (y + 3) + '" width="' + (w - 6) + '" height="12" rx="6"/>'; }
-  function pebble(x, y) { return '<path class="d-rock" d="M' + (x - 20) + ' ' + y + ' l6 -16 l18 -5 l15 7 l3 14 Z"/>'; }
-  function mushroom(x, y, k) {
-    k = k || 1;
-    return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')"><rect class="d-stalk" x="-6" y="-24" width="12" height="24" rx="4"/>' +
-      '<path class="d-cap" d="M-22 -22 Q0 -50 22 -22 Z"/><circle class="d-dot" cx="-8" cy="-32" r="3"/><circle class="d-dot" cx="7" cy="-35" r="2.5"/></g>';
+  function tuft(x, y) { return '<path class="tuft" d="M' + x + ' ' + y + ' l3 -9 l2 9 l3 -12 l2 12 l3 -8 l2 8"/>'; }
+  function touchMeNot(x, y, folded) {
+    var s = '<path class="stem" d="M' + x + ' ' + (y + 84) + ' C' + (x - 2) + ' ' + (y + 50) + ' ' + (x + 2) + ' ' + (y + 30) + ' ' + x + ' ' + (y - 6) + '"/>';
+    for (var i = 0; i < 4; i++) {
+      var ly = y + 4 + i * 18;
+      for (var j = 0; j < 3; j++) {
+        var off = j * 7;
+        s += folded
+          ? leaf(x - 2, ly + off * .4, 12, 3.2, -100 + j * 4) + leaf(x + 2, ly + off * .4, 12, 3.2, -80 - j * 4)
+          : leaf(x - 2 - off, ly + off * .3, 11, 4.5, 190 + j * 6) + leaf(x + 2 + off, ly + off * .3, 11, 4.5, -10 - j * 6);
+      }
+    }
+    return s + '<path class="f-pot ol" d="M' + (x - 22) + ' ' + (y + 88) + ' L' + (x + 22) + ' ' + (y + 88) + ' L' + (x + 18) + ' ' + (y + 112) + ' L' + (x - 18) + ' ' + (y + 112) + 'Z"/><rect class="f-potrim ol" x="' + (x - 26) + '" y="' + (y + 80) + '" width="52" height="10" rx="3"/>';
   }
 
   /* =================================================================
@@ -1334,34 +1427,40 @@ body.show-notes .tnote{display:block}
      ================================================================= */
   var PARK = [
     { id: 'tree', name: 'tree', live: true, see: 'It is tall, with a brown trunk and many green leaves. It stays in one place.',
-      draw: '<rect class="d-trunk" x="68" y="140" width="24" height="110" rx="4"/><circle class="d-canopy" cx="80" cy="118" r="52"/><circle class="d-canopy" cx="50" cy="140" r="30"/><circle class="d-canopy" cx="112" cy="138" r="30"/>',
+      draw: tree(85, 262),
       hit: [20, 60, 125, 195], lx: 80, ly: 270 },
     { id: 'bird', name: 'bird', live: true, see: 'It sits on a high branch and sings. When a dog barks, it flies away.',
-      draw: '<ellipse class="d-bird" cx="232" cy="92" rx="22" ry="12"/><circle class="d-bird" cx="252" cy="80" r="9"/><path class="d-beak" d="M260 78 l10 3 l-10 4 Z"/><path class="d-wing" d="M222 88 q8 -22 22 -4 Z"/><circle class="d-eye" cx="254" cy="78" r="1.8"/><line class="ln" x1="160" y1="104" x2="280" y2="104"/>',
+      draw: '<path class="wire" d="M150 106 C200 101 260 101 300 104"/>' + bird(232, 82, 1.1),
       hit: [195, 55, 95, 65], lx: 232, ly: 128 },
     { id: 'cloud', name: 'cloud', live: false, see: 'It is high up in the sky. It moves slowly and changes shape.',
-      draw: '<g class="d-cloud"><circle cx="440" cy="66" r="24"/><circle cx="470" cy="54" r="30"/><circle cx="502" cy="68" r="22"/><rect x="430" y="64" width="84" height="26" rx="12"/></g>',
+      draw: cloud(470, 70, 1.05),
       hit: [405, 18, 135, 85], lx: 470, ly: 116 },
     { id: 'cat', name: 'cat', live: true, see: 'It lies in the sun. Its body goes up and down as it breathes. It eats from a bowl.',
-      draw: cat(310, 268, 1.1, {}),
+      draw: cat(312, 270, 1.1, {}),
       hit: [250, 210, 110, 90], lx: 305, ly: 312 },
     { id: 'bench', name: 'bench', live: false, see: 'It is made of wood. It stays the same, day after day.',
-      draw: '<rect class="d-bench" x="430" y="236" width="110" height="12" rx="3"/><rect class="d-bench" x="430" y="212" width="110" height="10" rx="3"/><line class="ln" x1="442" y1="248" x2="442" y2="276"/><line class="ln" x1="528" y1="248" x2="528" y2="276"/>',
+      draw: '<rect class="f-benchdk ol" x="440" y="200" width="8" height="76" rx="2"/><rect class="f-benchdk ol" x="522" y="200" width="8" height="76" rx="2"/>' +
+        '<rect class="f-bench ol" x="428" y="200" width="114" height="10" rx="3"/><rect class="f-bench ol" x="428" y="214" width="114" height="10" rx="3"/><rect class="f-bench ol" x="422" y="236" width="126" height="12" rx="3"/>' +
+        '<rect class="f-benchdk ol" x="428" y="248" width="8" height="30" rx="2"/><rect class="f-benchdk ol" x="534" y="248" width="8" height="30" rx="2"/>',
       hit: [420, 195, 130, 90], lx: 485, ly: 296 },
     { id: 'ball', name: 'ball', live: false, see: 'It rolls when someone kicks it. Then it stops.',
-      draw: '<circle class="d-ball" cx="395" cy="318" r="18"/><path class="ln" d="M378 312 q17 10 34 0"/>',
+      draw: '<circle class="f-ball ol" cx="395" cy="314" r="18"/><path class="f-patch" d="M395 306 l7.6 5.5 l-2.9 9 h-9.4 l-2.9 -9Z"/><path class="seam" d="M395 306 v-10 M402.6 311.5 l9.5 -3 M399.7 320.5 l5.8 8 M390.3 320.5 l-5.8 8 M387.4 311.5 l-9.5 -3"/>',
       hit: [365, 290, 60, 60], lx: 395, ly: 352 },
     { id: 'mush', name: 'mushroom', live: true, see: 'It is small. It came up from the damp ground under the tree after the rain.',
-      draw: mushroom(170, 312, 1.1),
+      draw: mushroom(170, 316, 1.15),
       hit: [135, 250, 70, 70], lx: 170, ly: 336 },
     { id: 'rock', name: 'rock', live: false, see: 'It is hard and grey. It stays the same.',
-      draw: '<path class="d-rock" d="M560 320 l10 -26 l28 -8 l24 12 l4 22 Z"/>',
+      draw: '<path class="f-rock ol" d="M560 322 C558 304 574 290 594 292 C616 290 630 306 626 322Z"/><path class="f-rockhl" d="M572 304 q12 -9 26 -7 q-14 2 -22 10Z"/>',
       hit: [550, 275, 85, 55], lx: 594, ly: 342 }
   ];
   var guesses = {}, parkSel = null;
   function parkObj(id) { return PARK.filter(function (o) { return o.id === id; })[0]; }
   function drawPark() {
-    var s = '<rect class="d-sky" x="0" y="0" width="640" height="240"/><rect class="d-ground" x="0" y="230" width="640" height="130"/>';
+    var s = '<rect class="f-sky" x="0" y="0" width="640" height="250"/>' +
+      '<path class="f-hill" d="M0 200 C80 150 170 160 250 190 C330 150 450 140 640 190 V250 H0Z"/>' +
+      '<path class="f-grass" d="M0 232 C120 224 260 236 400 228 C500 222 580 230 640 226 V360 H0Z"/>' +
+      '<path class="f-path" d="M300 360 C330 320 420 300 640 292 V318 C470 326 380 340 360 360Z"/>' +
+      tuft(30, 300) + tuft(220, 252) + tuft(250, 340) + tuft(470, 340) + tuft(600, 252) + tuft(120, 330);
     PARK.forEach(function (o) {
       var g = guesses[o.id], h = o.hit;
       s += '<g class="obj' + (parkSel === o.id ? ' sel' : '') + '" data-o="' + o.id + '" tabindex="0" role="button" aria-label="' + o.name + (g ? (g === 'y' ? ', you said it looks alive' : ', you said it does not look alive') : '') + '">' +
@@ -1430,27 +1529,34 @@ body.show-notes .tnote{display:block}
   var pairSel = 0, pairState = PAIRS.map(function () { return { done: [], last: null, answer: null }; });
   function drawPair() {
     var p = PAIRS[pairSel], st = pairState[pairSel], t = st.last, s = '';
-    s += T(130, 22, 'A: ' + p.a, '') + T(390, 22, 'B: ' + p.b, '') + '<line class="ln faint" x1="260" y1="34" x2="260" y2="230"/>';
+    s += '<rect class="f-backdrop" x="0" y="0" width="520" height="240" rx="10"/><path class="ground" d="M12 212 H508"/>' +
+      T(130, 26, 'A: ' + p.a, '') + T(390, 26, 'B: ' + p.b, '') + '<line class="divider" x1="260" y1="40" x2="260" y2="226"/>';
+    var leanSide = t === 'resp';
     if (p.id === 'flower') {
-      s += pot(130, 180) + '<path class="ln" d="M130 178 v-80"/>' + '<path class="d-paper" d="M118 92 l12 -14 l12 14 l-12 14 Z"/><path class="ln" d="M120 104 l-12 6 M140 104 l12 6"/>';
-      if (t === 'resp') s += sun(500, 56);
-      var o = { flower: t !== 'repro', leaves: t === 'grow' || t === 'repro' ? 4 : 2, lean: t === 'resp' ? 34 : 0, pods: t === 'repro' };
-      s += pot(390, 180) + plant(390, 178, t === 'grow' || t === 'repro' ? 120 : 80, o);
-      if (t === 'repro') s += seedling(455, 216) + seedling(478, 216, 0.8);
+      /* A: paper flower in a glass vase */
+      s += '<path class="wire" d="M130 168 C129 140 131 120 130 98"/>' +
+        '<path class="f-paperleaf ol" d="M130 140 L104 128 L112 142Z"/><path class="crease" d="M130 140 L110 133"/>' +
+        '<path class="f-paper ol" d="M130 70 L139 84 L156 82 L146 96 L154 111 L137 106 L130 120 L123 106 L106 111 L114 96 L104 82 L121 84Z"/>' +
+        '<path class="crease" d="M130 70 L130 120 M106 111 L154 82 M104 82 L154 111"/><circle class="f-paperc ol thin" cx="130" cy="95" r="7"/>' +
+        '<path class="f-vase ol" d="M112 212 C106 190 114 176 119 166 L141 166 C146 176 154 190 148 212Z"/><path class="vasehl" d="M120 178 C117 188 117 198 119 206"/>';
+      if (leanSide) s += sun(492, 64);
+      var o = { flower: t !== 'repro', leaves: t === 'grow' || t === 'repro' ? 4 : 2, lean: leanSide ? 42 : 0, pods: t === 'repro' };
+      s += pot(390, 170) + plant(390, 170, t === 'grow' || t === 'repro' ? 118 : 80, o);
+      if (t === 'repro') s += seedling(458, 212, 1.1) + seedling(484, 212, 0.9);
     } else if (p.id === 'kitten') {
-      var big = t === 'grow' || t === 'repro';
-      s += cat(140, 186, big ? 1.35 : 0.9, { turn: t === 'resp' });
-      if (t === 'resp') s += soundLines(60, 120) + T(60, 108, 'clap!', 'sm');
-      if (t === 'repro') s += cat(70, 212, 0.45, {}) + cat(210, 212, 0.45, {});
-      s += cat(400, 186, 0.9, { toy: true });
+      var big = t === 'grow' || t === 'repro', k = big ? 1.3 : 0.9;
+      s += cat(150, 212 - 26 * k, k, { turn: t === 'resp' });
+      if (t === 'resp') s += soundLines(194, 92) + T(214, 76, 'clap!', 'sm');
+      if (t === 'repro') s += cat(62, 200, 0.45, {}) + cat(232, 200, 0.45, {});
+      s += cat(408, 212 - 30 * 0.9, 0.9, { toy: true });
     } else {
-      s += wool(130, 196, 150) + wool(390, 196, 150);
-      if (t === 'resp') s += sun(30, 60);
-      if (t === 'grow') s += '<ellipse class="d-seed" cx="130" cy="190" rx="18" ry="12"/><path class="d-root" d="M134 200 q6 14 2 26"/>' + plant(130, 186, 46, { leaves: 2 });
-      else if (t === 'resp') s += '<ellipse class="d-seed" cx="130" cy="190" rx="18" ry="12"/><path class="d-root" d="M134 200 q6 14 2 26"/>' + plant(130, 186, 60, { leaves: 2, lean: -36 });
-      else if (t === 'repro') s += plant(130, 196, 140, { leaves: 6, pods: true });
-      else s += '<ellipse class="d-seed" cx="130" cy="188" rx="15" ry="10"/>';
-      s += pebble(390, 198);
+      s += wool(130, 190, 150) + wool(390, 190, 150);
+      if (leanSide) s += sun(38, 70);
+      if (t === 'grow') s += '<path class="root" d="M132 190 C136 200 134 212 138 224"/><path class="roothair" d="M135 204 l5 -2 M135 212 l-5 1 M137 219 l5 0"/>' + bean(128, 184) + seedling(130, 178, 1.5);
+      else if (t === 'resp') s += '<path class="root" d="M132 190 C136 200 134 212 138 224"/>' + bean(128, 184) + plant(130, 178, 58, { leaves: 2, lean: -40, leafLen: 16 });
+      else if (t === 'repro') s += '<path class="root" d="M128 192 C124 204 132 214 126 226 M134 192 C140 204 136 214 144 224"/>' + plant(130, 192, 150, { leaves: 6, pods: true, leafLen: 18 });
+      else s += bean(130, 186);
+      s += pebble(390, 192);
     }
     $('#pairSvg').innerHTML = s;
     $('#pairSvg').setAttribute('aria-label', 'A: ' + p.a + '. B: ' + p.b + '.' + (t ? ' After the test: A, ' + p.tests.filter(function (x) { return x.id === t; })[0].A.replace(/<[^>]+>/g, '') + ' B, ' + p.tests.filter(function (x) { return x.id === t; })[0].B.replace(/<[^>]+>/g, '') : ''));
@@ -1499,41 +1605,30 @@ body.show-notes .tnote{display:block}
      ================================================================= */
   var CHARS = [
     { id: 'water', name: 'Needs water', text: 'Living things need <b>water</b> to survive. A plant takes in water from the soil. A cat drinks water.', btn: ['Stop watering the plant for a week', 'Water it again'],
-      draw: function (on) { return pot(110, 150) + plant(110, 148, 80, { leaves: 4, flower: true, wilt: on }) + T(110, 212, on ? 'no water for a week' : 'watered', 'sm') + cat(260, 160, 0.9, {}) + '<path class="d-bowl" d="M196 178 h34 l-5 12 h-24 Z"/><rect class="d-water" x="199" y="179" width="28" height="4" rx="2"/>'; },
+      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true, wilt: on }) + T(110, 212, on ? 'no water for a week' : 'watered', 'sm') + cat(275, 168, 0.95, {}) + '<path class="f-bowl ol" d="M186 184 h38 l-5 9 h-28Z"/><ellipse class="f-water" cx="205" cy="185" rx="17" ry="2.5"/>'; },
       after: ['', 'Without water, the plant wilts. If it gets no water for too long, it dies.'] },
     { id: 'food', name: 'Needs food', text: 'Living things need <b>food</b> to survive. A cat eats food. A plant makes its own food.', btn: ['Feed the cat', 'Fill the bowl again'],
-      draw: function (on) { return pot(110, 150) + plant(110, 148, 80, { leaves: 4, flower: true }) + cat(270, 160, 0.9, {}) + '<path class="d-bowl" d="M196 178 h34 l-5 12 h-24 Z"/>' + (on ? '' : '<circle class="d-food" cx="206" cy="176" r="4"/><circle class="d-food" cx="214" cy="174" r="4"/><circle class="d-food" cx="221" cy="177" r="4"/>'); },
+      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + cat(278, 168, 0.95, {}) + '<path class="f-bowl ol" d="M186 184 h38 l-5 9 h-28Z"/>' + (on ? '' : '<circle class="f-kibble ol thin" cx="196" cy="182" r="4"/><circle class="f-kibble ol thin" cx="205" cy="180" r="4"/><circle class="f-kibble ol thin" cx="214" cy="182" r="4"/>'); },
       after: ['', 'The cat ate the food. Food helps it stay alive and grow. Without food, it would become weak and die.'] },
     { id: 'air', name: 'Needs air', text: 'Living things need <b>air</b> to survive. A cat breathes in air. A plant needs air too, even though we cannot see it.', btn: ['Watch the cat breathe', 'Stop'],
-      draw: function (on) { return pot(110, 150) + plant(110, 148, 80, { leaves: 4, flower: true }) + cat(260, 160, 1, { breathe: on }); },
+      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + cat(268, 167, 1, { breathe: on }) + (on ? '<path class="airflow" d="M196 140 q-12 -4 -22 2 M196 150 q-14 0 -24 6"/>' : ''); },
       after: ['', 'See its body go up and down? The cat is breathing in air. Without air, it would die in a few minutes.'] },
     { id: 'grow', name: 'Grows', text: 'Living things <b>grow</b>: they get bigger over time. A seed grows into a plant. A kitten grows into a cat.', slider: true },
     { id: 'resp', name: 'Responds', text: 'Living things <b>respond</b>: they react to changes around them, such as a touch, a sound or light.', btns: [['touch', 'Touch the touch-me-not plant'], ['clap', 'Clap your hands near the cat']] },
     { id: 'repro', name: 'Reproduces', text: 'Living things <b>reproduce</b>: they make young of their own kind. A plant makes seeds that grow into new plants. A cat has kittens.', btn: ['Wait some months', 'Go back'],
       draw: function (on) {
         return on
-          ? pot(80, 150) + plant(80, 148, 80, { leaves: 4, pods: true }) + seedling(140, 186) + seedling(160, 186, 0.8) + cat(280, 160, 1, {}) + cat(220, 182, 0.4, {}) + cat(330, 182, 0.4, {})
-          : pot(80, 150) + plant(80, 148, 80, { leaves: 4, flower: true }) + cat(280, 160, 1, {});
+          ? pot(80, 150) + plant(80, 150, 82, { leaves: 4, pods: true }) + seedling(142, 193, 1.1) + seedling(164, 193, 0.9) + cat(285, 167, 1, {}) + cat(226, 181, 0.45, {}) + cat(336, 181, 0.45, {})
+          : pot(80, 150) + plant(80, 150, 82, { leaves: 4, flower: true }) + cat(285, 167, 1, {});
       },
       after: ['', 'The plant made seeds, and young plants grew from them. The cat had kittens. Each one made young of its own kind.'] }
   ];
   var charSel = null, charSeen = {}, charOn = {}, growStage = 0, respShow = null;
-  function touchMeNot(x, y, folded) {
-    var s = '<path class="d-stem" d="M' + x + ' ' + (y + 80) + ' v-80"/>';
-    for (var i = 0; i < 4; i++) {
-      var ly = y + 6 + i * 18;
-      s += folded
-        ? '<ellipse class="d-leaf" cx="' + (x - 5) + '" cy="' + (ly - 6) + '" rx="12" ry="3" transform="rotate(-70 ' + (x - 5) + ' ' + (ly - 6) + ')"/>' +
-          '<ellipse class="d-leaf" cx="' + (x + 5) + '" cy="' + (ly - 6) + '" rx="12" ry="3" transform="rotate(70 ' + (x + 5) + ' ' + (ly - 6) + ')"/>'
-        : leaf(x - 18, ly, 16, 6, -8) + leaf(x + 18, ly, 16, 6, 8);
-    }
-    return s + '<rect class="d-pot" x="' + (x - 24) + '" y="' + (y + 80) + '" width="48" height="26" rx="4"/>';
-  }
   var GROW = [
-    { p: '<ellipse class="d-seed" cx="110" cy="146" rx="9" ry="6"/>', k: 0.5, lab: 'seed and new-born kitten' },
-    { p: seedling(110, 150, 1.2), k: 0.65, lab: 'young plant and kitten' },
-    { p: plant(110, 148, 60, { leaves: 2 }), k: 0.85, lab: 'bigger plant and young cat' },
-    { p: plant(110, 148, 100, { leaves: 4, flower: true }), k: 1.15, lab: 'adult plant and adult cat' }
+    { p: bean(110, 146, 0.7), k: 0.5, lab: 'seed and new-born kitten' },
+    { p: seedling(110, 150, 1.3), k: 0.65, lab: 'young plant and kitten' },
+    { p: plant(110, 150, 56, { leaves: 2, leafLen: 16 }), k: 0.85, lab: 'bigger plant and young cat' },
+    { p: plant(110, 150, 96, { leaves: 4, flower: true }), k: 1.1, lab: 'adult plant and adult cat' }
   ];
   function paintChar() {
     $('#charBtns').innerHTML = CHARS.map(function (c) {
@@ -1545,12 +1640,12 @@ body.show-notes .tnote{display:block}
     var c = CHARS.filter(function (x) { return x.id === charSel; })[0], h = '<h4>' + c.name + '</h4><p>' + c.text + '</p>', svg = '', msg = '';
     if (c.slider) {
       var g = GROW[growStage];
-      svg = '<path class="d-pot" d="M80 150 h60 l-8 36 h-44 Z"/>' + g.p + cat(270, 160, g.k, {});
+      svg = pot(110, 150) + g.p + cat(275, 193 - 26 * g.k, g.k, {});
       h += '<label class="slide"><span>Time passes →</span><input type="range" min="0" max="3" step="1" value="' + growStage + '" id="growRange" aria-label="Time passes" aria-valuetext="' + g.lab + '"></label>';
       msg = '<b>Now:</b> ' + g.lab + '.';
     } else if (c.btns) {
-      svg = touchMeNot(100, 70, respShow === 'touch') + T(100, 206, 'touch-me-not plant', 'sm') + cat(270, 160, 1, { turn: respShow === 'clap' }) + (respShow === 'clap' ? soundLines(330, 110) : '');
-      if (respShow === 'touch') svg += '<rect class="d-finger" x="128" y="92" width="38" height="14" rx="7"/>' + T(160, 84, 'touch', 'sm');
+      svg = touchMeNot(100, 80, respShow === 'touch') + T(100, 212, 'touch-me-not plant', 'sm') + cat(275, 167, 1, { turn: respShow === 'clap' }) + (respShow === 'clap' ? soundLines(296, 96) + T(330, 84, 'clap!', 'sm') : '');
+      if (respShow === 'touch') svg += '<path class="f-finger ol" d="M164 108 H128 C121 108 121 98 128 98 H164Z"/><path class="nail" d="M129 100 q-4 3 0 6"/>' + T(150, 90, 'touch', 'sm');
       h += '<div class="row">' + c.btns.map(function (b) { return '<button type="button" class="btn small" data-r="' + b[0] + '" aria-pressed="' + (respShow === b[0]) + '">' + b[1] + '</button>'; }).join('') + '</div>';
       msg = respShow === 'touch' ? 'The touch is a change. The plant reacts by folding its leaves. <b>It responds.</b>'
         : respShow === 'clap' ? 'The sound is a change. The cat reacts by turning its head. <b>It responds.</b>' : '';
@@ -1560,7 +1655,7 @@ body.show-notes .tnote{display:block}
       h += '<div class="row"><button type="button" class="btn small" data-t="1" aria-pressed="' + on + '">' + c.btn[on ? 1 : 0] + '</button></div>';
       msg = c.after[on ? 1 : 0];
     }
-    $('#charPanel').innerHTML = h + '<div class="stage char-stage"><svg viewBox="0 0 360 220" role="img" aria-label="' + esc(c.name) + '">' + svg + '</svg></div><p class="stage-msg" aria-live="polite">' + msg + '</p>';
+    $('#charPanel').innerHTML = h + '<div class="stage char-stage"><svg viewBox="0 0 360 220" role="img" aria-label="' + esc(c.name) + '"><rect class="f-backdrop" x="0" y="0" width="360" height="220" rx="10"/><path class="ground" d="M10 193 H350"/>' + svg + '</svg></div><p class="stage-msg" aria-live="polite">' + msg + '</p>';
   }
   $('#charBtns').addEventListener('click', function (e) { var b = e.target.closest('[data-c]'); if (b) { charSel = b.getAttribute('data-c'); charSeen[charSel] = 1; paintChar(); } });
   $('#charPanel').addEventListener('click', function (e) {
@@ -1627,26 +1722,81 @@ body.show-notes .tnote{display:block}
      ================================================================= */
   function pic(id) {
     switch (id) {
-      case 'flowering': return pot(120, 100) + plant(120, 98, 70, { leaves: 4, flower: true }) + '<circle class="d-petal" cx="96" cy="60" r="5"/>';
+      case 'flowering': return '<path class="ground" d="M10 162 H230"/>' + pot(120, 120) + plant(120, 120, 82, { leaves: 4, flower: true }) + plant(118, 120, 52, { leaves: 0, flower: true, lean: -34 });
       case 'nonflowering': {
-        var s = '<path class="d-stem" d="M120 140 Q118 80 140 30"/>';
-        for (var i = 0; i < 7; i++) { var y = 130 - i * 14, x = 119 + i * 2.6; s += leaf(x - 12, y, 12, 4, 20) + leaf(x + 12, y, 12, 4, -20); }
-        return s + '<path class="d-moss" d="M40 140 q10 -14 20 0 q10 -14 20 0 Z"/>' + T(60, 150, 'moss', 'sm') + T(170, 150, 'fern', 'sm');
+        var s = '<path class="ground" d="M10 150 H230"/>', fr = [[-50, .95], [-18, 1], [16, 1.02], [48, .9]];
+        fr.forEach(function (f) {
+          var a = f[0] * Math.PI / 180, L = 95 * f[1], ex = 150 + Math.sin(a) * L, ey = 150 - Math.cos(a) * L, cx = 150 + Math.sin(a) * L * .5 + 8, cy = 150 - Math.cos(a) * L * .6;
+          s += '<path class="stem thin" d="M150 150 Q' + n(cx) + ' ' + n(cy) + ' ' + n(ex) + ' ' + n(ey) + '"/>';
+          for (var t = .22; t < .95; t += .15) {
+            var u = 1 - t, px = u * u * 150 + 2 * u * t * cx + t * t * ex, py = u * u * 150 + 2 * u * t * cy + t * t * ey, ln = 15 * (1 - t * .6), dir = f[0] - 90;
+            s += leaf(px, py, ln, 4.6, dir - 65, 'f-fern thin') + leaf(px, py, ln, 4.6, dir + 245, 'f-fern thin');
+          }
+        });
+        s += '<path class="f-moss ol" d="M22 150 q4 -16 12 -14 q6 -14 14 -4 q8 -10 14 2 q10 -2 10 16Z"/>';
+        for (var i = 0; i < 6; i++) s += '<path class="stem thin" d="M' + (32 + i * 6) + ' 142 v-' + (8 + (i % 3) * 4) + '"/><circle class="f-mosscap" cx="' + (32 + i * 6) + '" cy="' + (134 - (i % 3) * 4) + '" r="1.8"/>';
+        return s + T(48, 166, 'moss', 'sm') + T(150, 166, 'fern', 'sm');
       }
-      case 'mammal': return cat(130, 90, 1.3, {}) + T(120, 145, 'fur all over its body', 'sm');
-      case 'bird': return '<ellipse class="d-bird" cx="120" cy="80" rx="40" ry="22"/><circle class="d-bird" cx="158" cy="58" r="15"/><path class="d-beak" d="M171 55 l16 4 l-16 6 Z"/><path class="d-wing" d="M100 74 q16 -34 40 -6 Z"/><circle class="d-eye" cx="161" cy="55" r="2.4"/><line class="ln" x1="112" y1="100" x2="108" y2="124"/><line class="ln" x1="128" y1="100" x2="132" y2="124"/>' + T(120, 145, 'feathers, beak, 2 wings, 2 legs', 'sm');
-      case 'fish': return '<ellipse class="d-fish" cx="115" cy="75" rx="50" ry="26"/><path class="d-fish" d="M163 75 l30 -22 v44 Z"/><path class="d-fin" d="M100 50 q12 -18 26 2 Z"/><circle class="d-eye" cx="84" cy="70" r="3"/><path class="ln faint" d="M108 62 q6 13 0 26 M122 60 q6 15 0 30 M136 62 q6 13 0 26"/>' + T(120, 140, 'scales and fins', 'sm');
-      case 'amphibian': return '<ellipse class="d-frog" cx="120" cy="88" rx="40" ry="24"/><circle class="d-frog" cx="100" cy="62" r="10"/><circle class="d-frog" cx="140" cy="62" r="10"/><circle class="d-eye" cx="100" cy="61" r="3"/><circle class="d-eye" cx="140" cy="61" r="3"/><path class="ln" d="M84 104 q-20 12 -30 2 M156 104 q20 12 30 2 M104 92 q16 8 32 0"/>' + T(120, 140, 'moist, smooth skin, no scales', 'sm');
-      case 'reptile': return '<path class="d-lizard" d="M50 80 q30 -16 70 -6 q40 8 60 -2 q20 -4 30 6 q-12 8 -30 6 q-20 0 -60 10 q-40 6 -70 -14 Z"/><circle class="d-eye" cx="196" cy="80" r="2.2"/><path class="ln" d="M90 86 l-8 20 M110 88 l-4 20 M150 84 l4 20 M168 84 l8 18"/><path class="ln faint" d="M80 80 h4 M96 78 h4 M112 78 h4 M128 80 h4 M144 80 h4"/>' + T(120, 140, 'dry, scaly skin', 'sm');
-      case 'insect': return '<ellipse class="d-ins" cx="72" cy="80" rx="14" ry="12"/><ellipse class="d-ins" cx="110" cy="80" rx="20" ry="13"/><ellipse class="d-ins" cx="160" cy="80" rx="32" ry="14"/>' +
-        '<path class="ln" d="M100 92 l-14 22 M110 93 l0 24 M120 92 l14 22 M100 68 l-14 -20 M110 67 l0 -22 M120 68 l14 -20"/><path class="ln" d="M62 72 q-12 -20 -24 -22 M64 70 q-4 -22 -14 -28"/>' +
-        T(72, 132, 'head', 'sm') + T(110, 132, 'thorax', 'sm') + T(160, 132, 'abdomen', 'sm') + T(120, 148, '3 body parts, 6 legs', 'sm');
-      case 'mould': return '<path class="d-bread" d="M40 120 v-60 q0 -30 40 -30 h80 q40 0 40 30 v60 Z"/><circle class="d-mould" cx="90" cy="70" r="14"/><circle class="d-mould" cx="104" cy="80" r="9"/><circle class="d-mould" cx="150" cy="96" r="12"/><circle class="d-mould" cx="80" cy="100" r="6"/>' + T(120, 140, 'mould on old bread', 'sm');
-      case 'mushroom': return mushroom(120, 125, 2.2);
-      case 'yeast': return '<path class="d-bread" d="M50 120 q-10 -60 70 -66 q80 6 70 66 Z"/><circle class="d-bubble" cx="96" cy="96" r="6"/><circle class="d-bubble" cx="130" cy="84" r="8"/><circle class="d-bubble" cx="150" cy="104" r="5"/><circle class="d-bubble" cx="110" cy="76" r="4"/>' + T(120, 140, 'yeast makes bread dough rise', 'sm');
-      case 'bacteria': return '<circle class="d-scope" cx="120" cy="72" r="58"/>' +
-        '<rect class="d-bact" x="88" y="52" width="22" height="9" rx="4.5" transform="rotate(20 99 56)"/><rect class="d-bact" x="128" y="86" width="22" height="9" rx="4.5" transform="rotate(-30 139 90)"/><circle class="d-bact" cx="104" cy="94" r="5"/><circle class="d-bact" cx="146" cy="56" r="5"/><circle class="d-bact" cx="152" cy="62" r="5"/>' +
-        T(120, 146, 'seen through a microscope', 'sm');
+      case 'mammal': return '<path class="ground" d="M10 140 H230"/>' + cat(140, 98, 1.6, {}) + T(120, 162, 'fur all over its body', 'sm');
+      case 'bird': return '<path class="branch" d="M20 124 C80 118 160 120 225 112"/>' + bird(118, 72, 2.2) + T(120, 160, 'feathers, beak, 2 wings, 2 legs', 'sm');
+      case 'fish': {
+        var sc = '';
+        for (var r = 0; r < 3; r++) for (var c = 0; c < 4; c++) sc += '<path class="scale" d="M' + (96 + c * 12 + (r % 2) * 6) + ' ' + (62 + r * 10) + ' q5 4 0 9"/>';
+        return '<path class="f-water" d="M0 30 H240 V150 H0Z" opacity=".35"/>' +
+          '<path class="f-fin ol" d="M146 66 C166 48 190 42 198 46 C190 62 190 88 198 104 C190 108 166 100 146 84Z"/><path class="finline" d="M160 66 L192 52 M162 75 L192 75 M160 84 L192 98"/>' +
+          '<path class="f-fin ol" d="M92 52 C102 32 126 32 136 56Z"/><path class="f-fin ol" d="M100 94 C104 110 116 112 124 98Z"/>' +
+          '<path class="f-fish ol" d="M54 75 C64 48 118 44 150 62 C160 68 160 82 150 88 C118 106 64 102 54 75Z"/>' + sc +
+          '<path class="gill" d="M80 60 Q72 75 80 90"/><circle class="f-eyew ol thin" cx="68" cy="70" r="6"/><circle class="f-pupil" cx="67" cy="70" r="3"/><path class="mouth" d="M55 77 q4 1 6 -1"/>' +
+          T(120, 140, 'scales and fins; lives in water', 'sm');
+      }
+      case 'amphibian': return '<path class="f-pad ol" d="M30 128 C30 112 210 112 210 128 C210 140 30 140 30 128Z"/>' +
+        '<ellipse class="f-frog dk ol" cx="80" cy="112" rx="26" ry="13"/><ellipse class="f-frog dk ol" cx="160" cy="112" rx="26" ry="13"/>' +
+        '<ellipse class="f-frog ol" cx="120" cy="96" rx="42" ry="30"/><ellipse class="f-frogbelly" cx="120" cy="108" rx="25" ry="14"/>' +
+        '<circle class="f-frog dk" cx="104" cy="86" r="4"/><circle class="f-frog dk" cx="140" cy="82" r="3"/><circle class="f-frog dk" cx="132" cy="96" r="2.5"/>' +
+        '<path class="f-frog ol" d="M96 118 l-4 10 h14 l-4 -10Z M144 118 l-4 10 h14 l-4 -10Z"/>' +
+        '<circle class="f-frog ol" cx="98" cy="66" r="13"/><circle class="f-frog ol" cx="142" cy="66" r="13"/><circle class="f-eyew" cx="98" cy="65" r="8"/><circle class="f-eyew" cx="142" cy="65" r="8"/>' +
+        '<ellipse class="f-pupil" cx="98" cy="65" rx="5" ry="3"/><ellipse class="f-pupil" cx="142" cy="65" rx="5" ry="3"/><path class="mouth" d="M96 92 Q120 104 144 92"/>' +
+        T(120, 158, 'moist, smooth skin, no scales', 'sm');
+      case 'reptile': {
+        var dots = '';
+        for (var i = 0; i < 9; i++) dots += '<ellipse class="f-lizdk" cx="' + (66 + i * 13) + '" cy="' + (88 - i * .6) + '" rx="3.2" ry="2.2"/>';
+        return '<path class="f-rock ol" d="M20 130 C24 110 70 104 120 106 C170 104 214 110 220 130Z"/>' +
+          '<path class="limb-o" d="M168 82 L178 64 L188 60 M168 94 L178 112 L190 114 M104 86 L94 66 L84 62 M104 98 L94 116 L82 118"/>' +
+          '<path class="limb-i" d="M168 82 L178 64 L188 60 M168 94 L178 112 L190 114 M104 86 L94 66 L84 62 M104 98 L94 116 L82 118"/>' +
+          '<path class="f-liz ol" d="M18 96 C50 100 76 92 100 88 C126 84 152 80 172 80 C190 76 208 80 214 88 C208 96 190 100 172 96 C152 98 126 100 100 98 C76 96 50 104 18 96Z"/>' + dots +
+          '<circle class="f-pupil" cx="200" cy="84" r="2.4"/>' + T(120, 152, 'dry, scaly skin', 'sm');
+      }
+      case 'insect': return '<path class="legfar" d="M150 94 L156 116 L164 118 M142 96 L138 118 L144 120 M128 90 L96 76 L90 120"/>' +
+        '<path class="f-wing ol" d="M134 72 C110 62 80 64 60 76 C84 72 110 74 134 80Z"/>' +
+        '<path class="f-ins ol" d="M58 84 C60 72 92 70 132 74 L132 96 C92 100 62 96 58 84Z"/><path class="seg" d="M76 74 v22 M92 72 v26 M108 72 v26"/>' +
+        '<path class="f-ins dk ol" d="M130 70 C140 63 160 63 166 72 L166 95 C158 101 140 101 130 97Z"/>' +
+        '<path class="f-ins ol" d="M164 70 C176 61 196 67 198 82 C198 95 185 101 170 97 L164 95Z"/><ellipse class="f-pupil" cx="184" cy="77" rx="4" ry="5"/><path class="antenna" d="M184 66 C190 46 200 34 214 28 M180 66 C182 48 188 36 198 28"/>' +
+        '<path class="f-ins dk ol" d="M138 92 C124 84 104 74 90 72 C86 72 85 78 89 80 C104 84 122 92 134 98Z"/><path class="legnear" d="M90 76 L84 120 L76 122"/>' +
+        '<path class="legnear" d="M158 96 L166 116 L174 118 M148 98 L146 118 L152 120"/>' +
+        '<path class="brace" d="M60 106 v4 h70 v-4 M132 106 v4 h32 v-4 M166 106 v4 h32 v-4 M95 110 v8 M148 110 v20 M182 110 v8"/>' +
+        T(95, 132, 'abdomen', 'sm') + T(148, 146, 'thorax', 'sm') + T(190, 132, 'head', 'sm') + T(120, 166, '3 body parts, 6 legs, wings', 'sm');
+      case 'mould': {
+        var sp = function (x, y, r) { return '<circle class="f-mould" cx="' + x + '" cy="' + y + '" r="' + r + '"/><circle class="fuzz" cx="' + x + '" cy="' + y + '" r="' + (r + 2) + '"/><circle class="f-mouldw" cx="' + (x - r * .3) + '" cy="' + (y - r * .3) + '" r="' + n(r * .35) + '"/>'; };
+        return '<path class="f-crust ol" d="M44 140 V66 C44 34 80 26 120 26 C160 26 196 34 196 66 V140Z"/><path class="f-bread" d="M54 132 V68 C54 44 84 36 120 36 C156 36 186 44 186 68 V132Z"/>' +
+          sp(92, 70, 15) + sp(110, 84, 9) + sp(152, 106, 13) + sp(80, 110, 7) + sp(140, 60, 5) + T(120, 160, 'mould growing on old bread', 'sm');
+      }
+      case 'mushroom': return '<path class="f-soilg ol" d="M10 140 C60 128 180 128 230 140 V150 H10Z"/>' + mushroom(100, 136, 2) + mushroom(165, 136, 1.2) + T(120, 164, 'mushrooms', 'sm');
+      case 'yeast': {
+        var cells = '<circle class="f-scope ol" cx="176" cy="74" r="50"/>';
+        [[160, 58, 0], [190, 64, 30], [170, 92, -20], [198, 92, 10]].forEach(function (c) { cells += '<ellipse class="f-yeast ol thin" cx="' + c[0] + '" cy="' + c[1] + '" rx="11" ry="8" transform="rotate(' + c[2] + ' ' + c[0] + ' ' + c[1] + ')"/>'; });
+        cells += '<circle class="f-yeast ol thin" cx="173" cy="51" r="4.5"/>';
+        return '<path class="f-bowl ol" d="M14 96 H112 C110 124 92 138 63 138 C34 138 16 124 14 96Z"/><path class="f-dough ol" d="M20 96 C20 60 106 60 106 96Z"/>' +
+          '<circle class="f-bubble" cx="50" cy="84" r="4"/><circle class="f-bubble" cx="72" cy="76" r="5"/><circle class="f-bubble" cx="88" cy="88" r="3.5"/>' +
+          '<path class="look-line" d="M96 80 L128 72"/>' + cells + T(63, 156, 'dough rises', 'sm') + T(176, 140, 'yeast (magnified)', 'sm');
+      }
+      case 'bacteria': {
+        var b = '<circle class="f-scope ol" cx="164" cy="76" r="56"/>';
+        [[140, 56, 20], [178, 96, -30], [190, 60, 60], [150, 100, 0]].forEach(function (r) { b += '<rect class="f-bact ol thin" x="' + (r[0] - 11) + '" y="' + (r[1] - 4) + '" width="22" height="8" rx="4" transform="rotate(' + r[2] + ' ' + r[0] + ' ' + r[1] + ')"/>'; });
+        [[128, 82], [134, 88], [196, 84], [168, 40], [174, 44]].forEach(function (c) { b += '<circle class="f-bact ol thin" cx="' + c[0] + '" cy="' + c[1] + '" r="4"/>'; });
+        var scope = '<path class="f-scopebody ol" d="M24 140 H84 V132 H24Z"/><path class="f-scopebody ol" d="M62 132 V96 C62 80 54 70 48 62 L56 56 C64 66 72 80 72 98 V132Z"/>' +
+          '<rect class="f-scopebody ol" x="30" y="30" width="14" height="40" rx="3" transform="rotate(-25 37 50)"/><rect class="f-stage ol" x="26" y="100" width="40" height="6" rx="2"/>';
+        return scope + '<path class="look-line" d="M50 40 L108 60"/>' + b + T(120, 162, 'seen through a microscope', 'sm');
+      }
     }
     return '';
   }
@@ -1693,7 +1843,7 @@ body.show-notes .tnote{display:block}
       g.subs.forEach(function (s) {
         if (kind === 's' && s.id === id) {
           grpSeen[s.id] = 1;
-          h = '<div class="vgrid"><div class="stage"><svg viewBox="0 0 240 160" role="img" aria-label="' + esc(s.name) + '">' + pic(s.id) + '</svg></div>' +
+          h = '<div class="vgrid"><div class="stage"><svg viewBox="0 0 240 170" role="img" aria-label="' + esc(s.name) + '">' + pic(s.id) + '</svg></div>' +
             '<div><p class="muted small">' + g.name + ' →</p><h4>' + s.name + '</h4><p>' + s.text + '</p>' +
             (g.id === 'animals' ? '<p class="note-s">You do not need to remember the names of particular animals. Look at their body features.</p>' : '') + '</div></div>';
         }
@@ -1798,6 +1948,7 @@ body.show-notes .tnote{display:block}
   openers.s8 = paintRecap;
   P.onChange(function () { if (cur === 7) paintRecap(); });
 
+  $$('details[open]').forEach(function (d) { d.removeAttribute('open'); });
   go(fromHash(), false);
 })();
 

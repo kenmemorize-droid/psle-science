@@ -5,12 +5,19 @@
   "topic": "LIV",
   "level": "P3",
   "title": "First look: living and non-living things",
-  "purpose": "A guided first lesson in seven scenes. Look around a park, test real things against copies, meet the six things every living thing does, sort living from non-living, meet the four broad groups, and sort plants and animals.",
-  "lo": ["P3.LIV.C1", "P3.LIV.C2", "P3.LIV.P1", "P3.LIV.P2"],
+  "purpose": "Your first Science lesson: what makes a thing living, and how living things are grouped.",
+  "lo": [
+    "P3.LIV.C1",
+    "P3.LIV.C2",
+    "P3.LIV.P1",
+    "P3.LIV.P2"
+  ],
   "fixes": "Starting Science for the first time: what makes something living, and how living things are grouped, at P3 reading level and taught live.",
   "origin": "base",
   "built": "2026-12-13",
   "order": 0,
-  "uses": ["classify"],
+  "uses": [
+    "classify"
+  ],
   "allowTerms": []
 }
