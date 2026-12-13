@@ -1,0 +1,523 @@
+[
+ {
+  "id": "P3-living-things-first-look.q1",
+  "title": "The moving toy car",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>Aisha says a remote-control car is a living thing because it moves.</p><p class='q-ask'>Which reply is best?</p>",
+  "key": "Moving is not enough. Check all the characteristics: a living thing needs water, food and air, grows, responds and reproduces.",
+  "options": [
+   {
+    "text": "She is correct. Anything that moves is living.",
+    "mis": "LIV-01",
+    "pick": "Animals move, so it seems that moving means living.",
+    "why": "Moving is not one of the characteristics of living things. The car does not grow, respond on its own or reproduce."
+   },
+   {
+    "text": "She is not correct. The car moves only when someone controls it. It does not need food, water and air, and it does not grow.",
+    "correct": true,
+    "pick": "Check the car against the characteristics of living things, one by one.",
+    "why": "The car fails the characteristics: it needs no food, water or air, does not grow and cannot reproduce. So it is non-living."
+   },
+   {
+    "text": "She is not correct. The car is made of plastic.",
+    "mis": "LIV-17",
+    "pick": "Most plastic things we know are non-living, so the material seems to decide.",
+    "why": "The answer is right, but the reason is wrong. A tree is made of wood and is living, but a wooden chair is not. Check what the thing does, not what it is made of."
+   },
+   {
+    "text": "She is correct. The battery is its food.",
+    "mis": "LIV-01",
+    "pick": "The battery makes the car go, the way food keeps us going.",
+    "why": "A battery is not food. A living thing takes in food to stay alive and grow. The car does not grow and cannot reproduce."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q2",
+  "title": "What living things need",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p class='q-ask'>Which set shows what all living things need to survive?</p>",
+  "key": "All living things need water, food and air to survive.",
+  "options": [
+   {
+    "text": "Water, food and air",
+    "correct": true,
+    "pick": "Think of a plant, a cat and a fish. What do all three need?",
+    "why": "These are the three things every living thing needs to survive."
+   },
+   {
+    "text": "Water, food and sunlight",
+    "mis": "LIV-18",
+    "pick": "Plants grow well in sunlight, so sunlight seems to be a need.",
+    "why": "Air is missing, and sunlight is not on the list. A mushroom grows in a dark place."
+   },
+   {
+    "text": "Food, air and soil",
+    "mis": "LIV-18",
+    "pick": "Plants grow in soil, so soil seems to be a need.",
+    "why": "Water is missing, and soil is not on the list. A fish and a cat do not need soil."
+   },
+   {
+    "text": "Water, air and warmth",
+    "mis": "LIV-18",
+    "pick": "Many animals need to stay warm, so warmth seems to be a need.",
+    "why": "Food is missing, and warmth is not on the list. Every living thing needs food."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q3",
+  "title": "The touch-me-not plant",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p>When you touch a touch-me-not plant, its leaves fold up.</p><p class='q-ask'>Which characteristic of living things does this show?</p>",
+  "key": "Reacting to a change around it, such as a touch, is responding.",
+  "options": [
+   {
+    "text": "It grows.",
+    "mis": "LIV-03",
+    "pick": "The leaves change, and growing is a kind of change.",
+    "why": "Growing means getting bigger over time. The leaves only fold up. They do not get bigger."
+   },
+   {
+    "text": "It reproduces.",
+    "mis": "LIV-03",
+    "pick": "Something new seems to happen to the plant.",
+    "why": "Reproducing means making young of its own kind. No new plant is made here."
+   },
+   {
+    "text": "It responds.",
+    "correct": true,
+    "pick": "Ask: what changed around the plant, and what did the plant do?",
+    "why": "The touch is a change around the plant. The plant reacts by folding its leaves. That is responding."
+   },
+   {
+    "text": "It needs air.",
+    "mis": "LIV-03",
+    "pick": "All plants need air, so this is a true sentence.",
+    "why": "It is true that plants need air, but it does not explain why the leaves folded when touched."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q4",
+  "title": "The balloon that got bigger",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C1",
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>Mei blows air into a balloon, and the balloon gets bigger. Mei says the balloon is growing like a living thing.</p><p class='q-ask'>Why is Mei not correct?</p>",
+  "key": "A living thing grows by itself. Something that is only filled up is not growing.",
+  "options": [
+   {
+    "text": "The balloon is made of rubber.",
+    "mis": "LIV-17",
+    "pick": "Rubber things are non-living, so the material seems to decide.",
+    "why": "The reason is wrong. What a thing is made of does not tell you if it is living. Check what it does."
+   },
+   {
+    "text": "The balloon gets bigger only because air is pushed into it. A living thing grows by itself.",
+    "correct": true,
+    "pick": "Ask: does the balloon get bigger by itself?",
+    "why": "The balloon is filled from outside by Mei. A living thing grows by itself after taking in food, water and air."
+   },
+   {
+    "text": "Mei is correct. The balloon gets bigger.",
+    "mis": "LIV-01",
+    "pick": "Getting bigger looks the same as growing.",
+    "why": "A living thing grows by itself. The balloon only gets bigger when someone blows air into it. It also does not respond or reproduce."
+   },
+   {
+    "text": "Mei is correct. The balloon needs air.",
+    "mis": "LIV-01",
+    "pick": "Living things need air, and the balloon takes in air.",
+    "why": "The balloon does not need air to stay alive. The air only fills it up."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q5",
+  "title": "Which one is living?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C2",
+   "P3.LIV.P1"
+  ],
+  "stem": "<p class='q-ask'>Which one of these is a living thing?</p>",
+  "key": "Check each thing against the characteristics of living things. A mushroom is a fungus, and fungi are living things.",
+  "options": [
+   {
+    "text": "A cloud",
+    "mis": "LIV-01",
+    "pick": "A cloud moves across the sky and changes its size.",
+    "why": "A cloud moves only because the wind blows it. It does not need food, grow by itself, respond or reproduce."
+   },
+   {
+    "text": "A candle flame",
+    "mis": "LIV-01",
+    "pick": "A flame needs air and seems to get bigger as it burns.",
+    "why": "A flame does not need food or water, does not respond, and does not make young of its own kind. It is non-living."
+   },
+   {
+    "text": "A toy robot that walks and talks",
+    "mis": "LIV-01",
+    "pick": "It moves and seems to answer when you talk to it.",
+    "why": "It was made to do this. It does not need food, water and air, grow or reproduce."
+   },
+   {
+    "text": "A mushroom",
+    "correct": true,
+    "pick": "Check each one. Which one grows by itself and makes more of its own kind?",
+    "why": "A mushroom is a fungus. It needs water, food and air, grows and reproduces, so it is living."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q6",
+  "title": "Mould on bread",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C2"
+  ],
+  "stem": "<p>Mould grows on old bread. Mould is a living thing.</p><p class='q-ask'>Which broad group does mould belong to?</p>",
+  "key": "Mould, mushrooms and yeast are fungi. Fungi are not plants and not animals.",
+  "options": [
+   {
+    "text": "Plants",
+    "mis": "LIV-06",
+    "pick": "Mould stays in one place and spreads over the bread, like a plant spreading over the ground.",
+    "why": "Mould is not a plant. It cannot make its own food the way a plant does. It is a fungus."
+   },
+   {
+    "text": "Animals",
+    "mis": "LIV-19",
+    "pick": "Every living thing seems to be a plant or an animal. Mould is not a plant, so it seems to be an animal.",
+    "why": "There are four broad groups, not two: plants, animals, fungi and bacteria. Mould is a fungus."
+   },
+   {
+    "text": "Fungi",
+    "correct": true,
+    "pick": "Remember the three fungi: mould, mushroom and yeast.",
+    "why": "Mould is a fungus."
+   },
+   {
+    "text": "Bacteria",
+    "mis": "LIV-07",
+    "pick": "Mould grows on food that has gone bad, like germs.",
+    "why": "Bacteria are too small to see without a microscope. You can see mould on bread with your eyes. Mould is a fungus."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q7",
+  "title": "Plant or animal?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.P2"
+  ],
+  "stem": "<p>Look at these four living things: a grasshopper, a sunflower, a goldfish and a fern.</p><p class='q-ask'>Which of them are animals?</p>",
+  "key": "Group living things by what they are, not by where they live. Plants have leaves, stems and roots. Animals do not.",
+  "options": [
+   {
+    "text": "The grasshopper and the goldfish",
+    "correct": true,
+    "pick": "Look for the ones with no leaves, stems or roots.",
+    "why": "The grasshopper and the goldfish are animals. The sunflower and the fern have leaves, stems and roots: they are plants."
+   },
+   {
+    "text": "The goldfish and the fern",
+    "mis": "LIV-04",
+    "pick": "Both can be found in or near water, so they seem to belong together.",
+    "why": "Where a living thing lives does not decide its group. The fern has leaves, a stem and roots: it is a plant."
+   },
+   {
+    "text": "The grasshopper and the sunflower",
+    "mis": "LIV-04",
+    "pick": "Both can be found in a garden, so they seem to belong together.",
+    "why": "Where a living thing lives does not decide its group. The sunflower has leaves, a stem and roots: it is a plant."
+   },
+   {
+    "text": "The grasshopper, the goldfish and the sunflower",
+    "mis": "LIV-04",
+    "pick": "A sunflower bends towards the light, so it seems to move like an animal.",
+    "why": "Plants respond to light too, but that does not make them animals. The sunflower has leaves, a stem and roots: it is a plant."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q8",
+  "title": "Which are insects?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.P2"
+  ],
+  "stem": "<p>The table shows some features of four animals, W, X, Y and Z. An insect has 6 legs and 3 body parts.</p><p class='q-ask'>Which animals are insects?</p>",
+  "figure": "<div class='scroll'><table class='data'><thead><tr><th scope='col'>Animal</th><th scope='col'>Number of legs</th><th scope='col'>Number of body parts</th><th scope='col'>Has wings?</th></tr></thead><tbody><tr><th scope='row'>W</th><td>6</td><td>3</td><td>Yes</td></tr><tr><th scope='row'>X</th><td>6</td><td>3</td><td>No</td></tr><tr><th scope='row'>Y</th><td>8</td><td>2</td><td>No</td></tr><tr><th scope='row'>Z</th><td>4</td><td>2</td><td>Yes</td></tr></tbody></table></div>",
+  "key": "Use only the features the question gives: 6 legs and 3 body parts. Check every row.",
+  "options": [
+   {
+    "text": "W only",
+    "mis": "LIV-05",
+    "pick": "Most insects we see have wings, so it seems an insect must have wings.",
+    "why": "The question says an insect has 6 legs and 3 body parts. It says nothing about wings. X also has 6 legs and 3 body parts."
+   },
+   {
+    "text": "W and Z",
+    "mis": "LIV-04",
+    "pick": "W and Z both have wings, so they seem to belong together.",
+    "why": "Wings are not the feature asked for. Z has 4 legs and 2 body parts, so it is not an insect."
+   },
+   {
+    "text": "W and X",
+    "correct": true,
+    "pick": "Check each row for 6 legs and 3 body parts.",
+    "why": "W and X both have 6 legs and 3 body parts. They are insects, with or without wings."
+   },
+   {
+    "text": "W, X and Y",
+    "mis": "LIV-05",
+    "pick": "All three have many legs and look like small creatures.",
+    "why": "Y has 8 legs and 2 body parts, so it is not an insect."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r1",
+  "title": "The chair and the mango tree",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>A wooden chair and a young mango tree are both made of wood.</p><p class='q-ask'>Which sentence is correct?</p>",
+  "key": "What a thing is made of does not decide if it is living. Check what it does.",
+  "options": [
+   {
+    "text": "Both are living, because both are made of wood.",
+    "mis": "LIV-17",
+    "pick": "Wood comes from trees, and trees are living.",
+    "why": "The chair is made of wood, but it does not grow, respond or reproduce. It is non-living."
+   },
+   {
+    "text": "Both are non-living, because neither of them can move about.",
+    "mis": "LIV-02",
+    "pick": "Living things seem to move about, and these two stay in one place.",
+    "why": "A tree stays in one place but is living. It grows, responds and reproduces."
+   },
+   {
+    "text": "Only the mango tree is living, because it grows, responds and reproduces.",
+    "correct": true,
+    "pick": "Check each one against the characteristics of living things.",
+    "why": "The tree grows, responds and reproduces. The chair does none of these."
+   },
+   {
+    "text": "Only the chair is living, because it was made from a tree.",
+    "mis": "LIV-17",
+    "pick": "The chair came from a living tree, so it seems to be living too.",
+    "why": "Something made from a tree is not living now. It does not grow, respond or reproduce."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r2",
+  "title": "The goldfish and the toy fish",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>A goldfish and a plastic toy fish are in the same tank of water.</p><p class='q-ask'>Which is the best way to find out which one is living?</p>",
+  "key": "To find out if something is living, watch what it does over time.",
+  "options": [
+   {
+    "text": "Check what each one is made of.",
+    "mis": "LIV-17",
+    "pick": "The toy is plastic, so the material seems to give the answer.",
+    "why": "What a thing is made of does not tell you if it is living. Watch what it does."
+   },
+   {
+    "text": "See which one moves in the water.",
+    "mis": "LIV-01",
+    "pick": "Living fish swim about, so moving seems to be the test.",
+    "why": "A toy fish can move when the water moves. Moving is not enough."
+   },
+   {
+    "text": "See which one is bigger.",
+    "mis": "LIV-01",
+    "pick": "Big things seem to have grown.",
+    "why": "Size now tells you nothing. You need to see if it grows bigger over time."
+   },
+   {
+    "text": "Watch both for some weeks. See which one eats food, grows bigger and responds.",
+    "correct": true,
+    "pick": "Check the characteristics of living things, one by one.",
+    "why": "Only a living thing eats food, grows by itself and responds. Watching over time shows this."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r3",
+  "title": "What a goldfish needs",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p class='q-ask'>Which of these does a goldfish need to survive?</p>",
+  "key": "All living things need water, food and air to survive.",
+  "options": [
+   {
+    "text": "Water, food and air",
+    "correct": true,
+    "pick": "A goldfish is a living thing. What do all living things need?",
+    "why": "A goldfish needs water, food and air, like every living thing."
+   },
+   {
+    "text": "Water, food and soil",
+    "mis": "LIV-18",
+    "pick": "Plants need soil, so living things seem to need soil.",
+    "why": "Air is missing, and soil is not on the list. A goldfish does not need soil."
+   },
+   {
+    "text": "Water and food only. It lives in water, so it does not need air.",
+    "mis": "LIV-18",
+    "pick": "A fish stays under water, so it seems not to need air.",
+    "why": "Every living thing needs air, a fish too. It gets air from the water."
+   },
+   {
+    "text": "Water, food and sunlight",
+    "mis": "LIV-18",
+    "pick": "The tank is often near a window.",
+    "why": "Air is missing, and sunlight is not on the list."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r4",
+  "title": "Looking after a hamster",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p>Siti keeps a hamster. She gives it water every day.</p><p class='q-ask'>What else must she give it to keep it alive?</p>",
+  "key": "Living things need water, food and air to survive.",
+  "options": [
+   {
+    "text": "A warm blanket",
+    "mis": "LIV-18",
+    "pick": "Pets like to be warm, so warmth seems to be a need.",
+    "why": "Warmth is not on the list. The hamster still needs food and air."
+   },
+   {
+    "text": "Food and air",
+    "correct": true,
+    "pick": "The hamster already has water. Which two needs are left?",
+    "why": "With water, food and air, the hamster has all three needs."
+   },
+   {
+    "text": "Soil to dig in",
+    "mis": "LIV-18",
+    "pick": "Hamsters like to dig, so soil seems to be a need.",
+    "why": "Soil is not on the list. The hamster still needs food and air."
+   },
+   {
+    "text": "Sunlight all day",
+    "mis": "LIV-18",
+    "pick": "Plants grow well in sunlight, so animals seem to need it too.",
+    "why": "Sunlight is not on the list. The hamster still needs food and air."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r5",
+  "title": "Yeast in bread dough",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.C2"
+  ],
+  "stem": "<p>Yeast is added to bread dough. Yeast is a living thing.</p><p class='q-ask'>Which broad group does yeast belong to?</p>",
+  "key": "Mould, mushrooms and yeast are fungi.",
+  "options": [
+   {
+    "text": "Plants",
+    "mis": "LIV-06",
+    "pick": "Bread is made from plants, so yeast seems to be a plant too.",
+    "why": "Yeast is not a plant. It is a fungus."
+   },
+   {
+    "text": "Animals",
+    "mis": "LIV-19",
+    "pick": "Every living thing seems to be a plant or an animal.",
+    "why": "There are four broad groups: plants, animals, fungi and bacteria. Yeast is a fungus."
+   },
+   {
+    "text": "None. It is not a plant or an animal, so it cannot be living.",
+    "mis": "LIV-19",
+    "pick": "Only plants and animals seem to be living things.",
+    "why": "Fungi and bacteria are living things too. Yeast is a fungus."
+   },
+   {
+    "text": "Fungi",
+    "correct": true,
+    "pick": "Remember the three fungi: mould, mushroom and yeast.",
+    "why": "Yeast is a fungus."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.r6",
+  "title": "Two boxes",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LIV.C2"
+  ],
+  "stem": "<p>Ken sorts living things into two boxes: Plants and Animals. He has a mushroom left over.</p><p class='q-ask'>What should he do with it?</p>",
+  "key": "A mushroom is a fungus. Fungi are not plants and not animals.",
+  "options": [
+   {
+    "text": "Put it in Plants, because it grows from the ground.",
+    "mis": "LIV-06",
+    "pick": "Things that grow from the ground seem to be plants.",
+    "why": "A mushroom is not a plant. It cannot make its own food the way a plant does. It is a fungus."
+   },
+   {
+    "text": "Put it in Animals, because it is not green.",
+    "mis": "LIV-19",
+    "pick": "If it is not a plant, it seems to be an animal.",
+    "why": "There are four broad groups, not two. A mushroom is a fungus."
+   },
+   {
+    "text": "Make a new box called Fungi, because a mushroom is not a plant or an animal.",
+    "correct": true,
+    "pick": "Remember the four broad groups of living things.",
+    "why": "A mushroom is a fungus, so it needs its own box."
+   },
+   {
+    "text": "Throw it out, because it is not a plant or an animal, so it is not living.",
+    "mis": "LIV-19",
+    "pick": "Only plants and animals seem to be living things.",
+    "why": "A mushroom is living. It grows and reproduces. It is a fungus."
+   }
+  ]
+ }
+]

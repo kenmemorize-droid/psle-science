@@ -1114,6 +1114,30 @@
    "learn": "P3-living-things-fungi-on-feet.html#containers"
   },
   {
+   "id": "LIV-17",
+   "topic": "LIV",
+   "lo": "P3.LIV.P1",
+   "label": "Decides whether something is living by what it is made of",
+   "fix": "What a thing is made of does not tell you if it is living. A tree is made of wood and is living; a wooden chair is not. Check what it does: does it need water, food and air, grow, respond and reproduce?",
+   "learn": "P3-living-things-first-look.html#s2"
+  },
+  {
+   "id": "LIV-18",
+   "topic": "LIV",
+   "lo": "P3.LIV.C1",
+   "label": "Gets the list of what living things need wrong (adds sunlight, soil or warmth, or leaves one out)",
+   "fix": "Every living thing needs three things to survive: water, food and air. Soil and sunlight are not on this list: a fish needs no soil, and a mushroom grows in the dark.",
+   "learn": "P3-living-things-first-look.html#s3"
+  },
+  {
+   "id": "LIV-19",
+   "topic": "LIV",
+   "lo": "P3.LIV.C2",
+   "label": "Thinks every living thing is either a plant or an animal",
+   "fix": "There are four broad groups of living things: plants, animals, fungi and bacteria. Mould, mushrooms and yeast are fungi: not plants and not animals.",
+   "learn": "P3-living-things-first-look.html#s5"
+  },
+  {
    "id": "MAG-17",
    "topic": "MAG",
    "lo": "P3.MAG.C2",
