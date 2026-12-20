@@ -1,0 +1,16 @@
+{
+  "id": "P3-living-things-lab",
+  "type": "focus",
+  "theme": "diversity",
+  "topic": "LIV",
+  "level": "P3",
+  "title": "Living things lab (sample)",
+  "purpose": "Four ways to learn one idea: a mystery case, predict then test, a care simulation and a sorting sprint.",
+  "lo": ["P3.LIV.C1", "P3.LIV.C2", "P3.LIV.P1", "P3.LIV.P2"],
+  "fixes": "Sample of four interaction types for review: less text, game-like tasks, clean infographic visuals, feedback only when wrong.",
+  "origin": "base",
+  "built": "2026-12-20",
+  "order": 1,
+  "uses": [],
+  "allowTerms": []
+}

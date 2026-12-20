@@ -1,6 +1,6 @@
 /* =====================================================================
    PSLE Science engine — the one question component
-   PSLE.Q.render(el, q, opts)   one question (page or recap mode)
+   PSLE.Q.render(el, q, opts)   one question (page or recap mode); opts.brief = short feedback
    PSLE.Q.set(el, qs, opts)     a numbered set with status pills
 
    Scoring: the FIRST answer is the score and the only one logged.
@@ -116,6 +116,7 @@
       var c = q.options[ci];
       var after = o.after ? '<div class="actions">' + o.after(st) + '</div>' : '';
       var key = q.key ? '<p class="key"><b>Key idea.</b> ' + q.key + '</p>' : '';
+      if (o.brief) return briefHTML(c, key, after);
       if (st.solved) {
         var ok = st.first === ci, head, lead = '';
         if (mode === 'recap') {
@@ -139,6 +140,22 @@
           '<p><b>Why it looks right.</b> ' + op.pick + '</p><p><b>Why it is not correct.</b> ' + op.why + '</p>' +
           (cl.length ? '<p><b>Check it against your results.</b></p><ul class="clash">' + cl.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' : '') +
           '<p>' + (left > 1 ? 'Pick another option. ' + left + ' left.' : 'One option left.') + '</p></div>';
+      }
+      return '';
+    }
+
+    /* opts.brief: short feedback. Right first time = a tick and the key idea.
+       A wrong pick = why that option is wrong, then try again. */
+    function briefHTML(c, key, after) {
+      if (st.solved) {
+        var ok = st.first === ci;
+        if (ok) return '<div class="fb good brief"><h4>✓ Correct</h4>' + (q.key ? '<p>' + q.key + '</p>' : '') + after + '</div>';
+        return '<div class="fb good brief"><h4>✓ Correct: option ' + num(ci) + '</h4><p>' + c.why + '</p>' +
+          '<p class="note-s">Your first answer counts as a miss. A different question on it comes back in your recap.</p>' + after + '</div>';
+      }
+      if (st.missed.length) {
+        var op = q.options[st.missed[st.missed.length - 1]];
+        return '<div class="fb bad brief"><h4>✗ Not quite</h4><p>' + op.why + '</p><p><b>Try another option.</b></p></div>';
       }
       return '';
     }
