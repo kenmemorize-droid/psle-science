@@ -410,3 +410,29 @@ body{background:var(--lab-bg)}
 .scene .panel-head .lead{margin:0 0 6px;font-size:16px}
 .scene h3{font-size:17px}
 .viewer + .park-chips{margin-top:10px}
+
+/* scene 2 + snail refinements */
+.petiole{fill:none;stroke:#15803D;stroke-width:2;stroke-linecap:round}
+.f-skin{fill:#F2C4A0}.f-skin2{fill:#E5AE86}.f-nail{fill:#FBE3D3}
+.crease{fill:none;stroke:#C98F6B;stroke-width:1.2;stroke-linecap:round}
+.breathe{animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.05,1.13)}}
+.puff{fill:#7DD3FC}
+.puff.in{animation:puffin 3s ease-in-out infinite}
+.puff.out{animation:puffout 3s ease-in-out infinite}
+.puff.d2{animation-delay:.15s}.puff.d3{animation-delay:.3s}
+@keyframes puffin{0%{opacity:0;transform:translate(-14px,-4px)}20%{opacity:.85}45%{opacity:0;transform:translate(26px,6px)}100%{opacity:0;transform:translate(26px,6px)}}
+@keyframes puffout{0%,50%{opacity:0;transform:translate(0,0)}65%{opacity:.85}95%{opacity:0;transform:translate(-36px,10px)}100%{opacity:0}}
+.airlbl{font:600 11px ui-monospace,Menlo,monospace;fill:#0369A1}
+.airlbl.in{animation:lblin 3s ease-in-out infinite}.airlbl.out{animation:lblout 3s ease-in-out infinite}
+@keyframes lblin{0%,45%{opacity:1}50%,100%{opacity:.15}}
+@keyframes lblout{0%,45%{opacity:.15}50%,100%{opacity:1}}
+.counter{fill:#0F172A}.countertxt{font:700 13px ui-monospace,Menlo,monospace;fill:#fff}
+.snail-foot{fill:#C9A27E}.snail-sheen{fill:none;stroke:#E7CBB0;stroke-width:3;stroke-linecap:round}
+.snail-stalk{fill:none;stroke:#B08763;stroke-width:4.5;stroke-linecap:round}.snail-stalk.short{stroke-width:3}
+.snail-eye{fill:#3F2A1C}
+.shell1{fill:#7C3F12}.shell2{fill:#9A5220}.shell3{fill:#B4672C}.shell4{fill:#CC7F3D}.shell5{fill:#E39A57}
+.shell-line{fill:none;stroke:#5B2C0C;stroke-width:1.6;opacity:.55}
+.shell-hl{fill:none;stroke:#F3C38F;stroke-width:4;stroke-linecap:round;opacity:.6}
+.shell-lip{fill:none;stroke:#E8C9A6;stroke-width:4;stroke-linecap:round}
+@media (prefers-reduced-motion:reduce){.puff,.airlbl{animation:none}.puff{opacity:.6}}

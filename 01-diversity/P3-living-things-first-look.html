@@ -699,6 +699,32 @@ body{background:var(--lab-bg)}
 .scene h3{font-size:17px}
 .viewer + .park-chips{margin-top:10px}
 
+/* scene 2 + snail refinements */
+.petiole{fill:none;stroke:#15803D;stroke-width:2;stroke-linecap:round}
+.f-skin{fill:#F2C4A0}.f-skin2{fill:#E5AE86}.f-nail{fill:#FBE3D3}
+.crease{fill:none;stroke:#C98F6B;stroke-width:1.2;stroke-linecap:round}
+.breathe{animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.05,1.13)}}
+.puff{fill:#7DD3FC}
+.puff.in{animation:puffin 3s ease-in-out infinite}
+.puff.out{animation:puffout 3s ease-in-out infinite}
+.puff.d2{animation-delay:.15s}.puff.d3{animation-delay:.3s}
+@keyframes puffin{0%{opacity:0;transform:translate(-14px,-4px)}20%{opacity:.85}45%{opacity:0;transform:translate(26px,6px)}100%{opacity:0;transform:translate(26px,6px)}}
+@keyframes puffout{0%,50%{opacity:0;transform:translate(0,0)}65%{opacity:.85}95%{opacity:0;transform:translate(-36px,10px)}100%{opacity:0}}
+.airlbl{font:600 11px ui-monospace,Menlo,monospace;fill:#0369A1}
+.airlbl.in{animation:lblin 3s ease-in-out infinite}.airlbl.out{animation:lblout 3s ease-in-out infinite}
+@keyframes lblin{0%,45%{opacity:1}50%,100%{opacity:.15}}
+@keyframes lblout{0%,45%{opacity:.15}50%,100%{opacity:1}}
+.counter{fill:#0F172A}.countertxt{font:700 13px ui-monospace,Menlo,monospace;fill:#fff}
+.snail-foot{fill:#C9A27E}.snail-sheen{fill:none;stroke:#E7CBB0;stroke-width:3;stroke-linecap:round}
+.snail-stalk{fill:none;stroke:#B08763;stroke-width:4.5;stroke-linecap:round}.snail-stalk.short{stroke-width:3}
+.snail-eye{fill:#3F2A1C}
+.shell1{fill:#7C3F12}.shell2{fill:#9A5220}.shell3{fill:#B4672C}.shell4{fill:#CC7F3D}.shell5{fill:#E39A57}
+.shell-line{fill:none;stroke:#5B2C0C;stroke-width:1.6;opacity:.55}
+.shell-hl{fill:none;stroke:#F3C38F;stroke-width:4;stroke-linecap:round;opacity:.6}
+.shell-lip{fill:none;stroke:#E8C9A6;stroke-width:4;stroke-linecap:round}
+@media (prefers-reduced-motion:reduce){.puff,.airlbl{animation:none}.puff{opacity:.6}}
+
 </style>
 </head>
 <body class="page-focus">
@@ -1677,10 +1703,13 @@ body{background:var(--lab-bg)}
       if (!o.toy) s += '<ellipse class="' + F + ' ol" cx="' + (lx + 4.5) + '" cy="25" rx="6" ry="3"/>';
     });
     if (o.toy) s += '<circle class="f-wheel ol" cx="-16" cy="24" r="6"/><circle class="f-wheel ol" cx="16" cy="24" r="6"/><circle class="f-hub" cx="-16" cy="24" r="2"/><circle class="f-hub" cx="16" cy="24" r="2"/>';
+    var fat = o.fat || 0;
+    s += '<g' + (fat ? ' transform="translate(2 0) scale(' + (1 + .22 * fat).toFixed(3) + ' ' + (1 + .2 * fat).toFixed(3) + ') translate(-2 0)"' : '') + '>';
     s += '<path class="' + F + ' ol' + (o.breathe ? ' breathe' : '') + '" d="M-30 -2 C-30 -16 -12 -20 6 -19 C24 -18 34 -11 34 1 C34 13 22 17 4 17 C-14 17 -30 13 -30 -2Z"/>';
     s += '<path class="f-belly" d="M-22 9 C-8 15 12 15 24 8 C14 14 -10 15 -22 9Z"/>';
     if (o.toy) s += '<path class="seam" d="M-28 0 C-10 3 14 3 32 0"/><g class="key"><line x1="4" y1="-19" x2="4" y2="-30"/><ellipse cx="-3" cy="-34" rx="6" ry="4"/><ellipse cx="11" cy="-34" rx="6" ry="4"/></g>';
     else s += '<path class="stripe" d="M-6 -18 q3 6 0 11 M5 -19 q3 7 0 12 M16 -17 q3 6 0 11"/>';
+    s += '</g>';
     var h = '<path class="' + F + ' ol" d="M-49 -27 L-51 -45 L-39 -34Z M-33 -34 L-21 -45 L-23 -27Z"/>' +
       (o.toy ? '' : '<path class="f-pink" d="M-47 -30 L-48 -40 L-42 -34Z M-30 -34 L-24 -40 L-25 -31Z"/>') +
       '<circle class="' + F + ' ol" cx="-36" cy="-21" r="15"/>';
@@ -1689,7 +1718,8 @@ body{background:var(--lab-bg)}
       '<ellipse class="f-pupil" cx="-42" cy="-23" rx="1.2" ry="3"/><ellipse class="f-pupil" cx="-30" cy="-23" rx="1.2" ry="3"/>' +
       '<path class="f-pink ol thin" d="M-38.5 -16 h5 l-2.5 3Z"/><path class="mouth" d="M-36 -13 q-2 3 -5 2 M-36 -13 q2 3 5 2"/>' +
       '<path class="whisk" d="M-45 -15 l-14 -2 M-45 -13 l-13 3 M-27 -15 l12 -3"/>';
-    s += o.turn ? '<g transform="rotate(-22 -36 -21) translate(0 -4)">' + h + '</g>' : h;
+    var tv = typeof o.turn === 'number' ? o.turn : (o.turn ? 1 : 0);
+    s += tv ? '<g transform="rotate(' + (-22 * tv).toFixed(1) + ' -36 -21) translate(0 ' + (-4 * tv).toFixed(1) + ')">' + h + '</g>' : h;
     return G(x, y, k, s);
   }
   function soundLines(x, y) { return '<path class="sound" d="M' + x + ' ' + y + ' q7 9 0 18 M' + (x + 9) + ' ' + (y - 5) + ' q11 14 0 28 M' + (x + 18) + ' ' + (y - 10) + ' q15 19 0 38"/>'; }
@@ -1865,70 +1895,167 @@ body{background:var(--lab-bg)}
   /* =================================================================
      Scene 2 · What living things do
      ================================================================= */
+  /* ---------- scene 2 drawings that move ---------- */
+  function lerp2(a, b, p) { return a + (b - a) * p; }
+  function clamp01(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+  function seg(p, a, b) { return clamp01((p - a) / (b - a)); }
+  function easeIO(p) { return p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; }
+  /* a wide pot that holds a parent plant and its seedlings; y = soil level */
+  function potWide(x, y, w) {
+    var h = w / 2;
+    return '<path class="f-pot ol" d="M' + (x - h + 4) + ' ' + (y + 8) + ' L' + (x + h - 4) + ' ' + (y + 8) + ' L' + (x + h - 10) + ' ' + (y + 42) + ' L' + (x - h + 10) + ' ' + (y + 42) + 'Z"/>' +
+      '<rect class="f-potrim ol" x="' + (x - h) + '" y="' + (y - 1) + '" width="' + w + '" height="11" rx="3"/><ellipse class="f-soil" cx="' + x + '" cy="' + (y + 1) + '" rx="' + (h - 3) + '" ry="3.5"/>';
+  }
+  /* touch-me-not: three compound leaves; fold[i] 0 = open, 1 = folded */
+  function mimosa(x, y, fold) {
+    var s = '<path class="stem" d="M' + x + ' ' + (y + 96) + ' C' + (x - 2) + ' ' + (y + 60) + ' ' + (x + 2) + ' ' + (y + 30) + ' ' + x + ' ' + y + '"/>';
+    [[y + 6, -1], [y + 34, 1], [y + 62, -1]].forEach(function (L, i) {
+      var f = fold[i] || 0, side = L[1], ang = side < 0 ? lerp2(-150, -205, f) : lerp2(-30, 25, f);
+      s += '<g transform="translate(' + x + ' ' + L[0] + ') rotate(' + ang.toFixed(1) + ')"><path class="petiole" d="M0 0 H46"/>';
+      for (var k = 0; k < 6; k++) {
+        var px = 14 + k * 6, open = lerp2(78, 14, f), len = 9 - k * .5;
+        s += '<ellipse class="f-leaf" cx="' + px + '" cy="' + (-len / 2) + '" rx="2.4" ry="' + (len / 2).toFixed(1) + '" transform="rotate(' + (90 - open).toFixed(1) + ' ' + px + ' 0)"/>' +
+             '<ellipse class="f-leaf" cx="' + px + '" cy="' + (len / 2) + '" rx="2.4" ry="' + (len / 2).toFixed(1) + '" transform="rotate(' + (-(90 - open)).toFixed(1) + ' ' + px + ' 0)"/>';
+      }
+      s += '</g>';
+    });
+    return s + potWide(x, y + 96, 56);
+  }
+  /* a pointing finger whose tip is at (tx, ty), coming in from the right */
+  function finger(tx, ty) {
+    return '<g transform="translate(' + tx.toFixed(1) + ' ' + ty.toFixed(1) + ')">' +
+      '<path class="f-skin" d="M0 0 C0 -6 4 -9 9 -9 H58 C66 -9 72 -14 84 -16 H140 V20 H84 C72 18 66 9 58 9 H9 C4 9 0 6 0 0Z"/>' +
+      '<path class="f-skin2" d="M84 -16 H140 V20 H84 C76 19 70 14 66 9 C74 6 80 -2 84 -16Z"/>' +
+      '<path class="f-nail" d="M3 -5 C3 -7 5 -8 8 -8 H18 V7 H8 C5 7 3 6 3 4Z"/><path class="crease" d="M34 -8 q2 8 0 16 M48 -8 q2 8 0 16"/></g>';
+  }
+  function hands(x, y, p) {
+    var gap = lerp2(16, 1, easeIO(seg(p, 0, .3))), rot = lerp2(18, 4, seg(p, 0, .3));
+    function hand(dir) {
+      return '<g transform="translate(' + (x + dir * gap) + ' ' + y + ') rotate(' + (dir * rot) + ') scale(' + dir + ' 1)">' +
+        '<path class="f-skin" d="M0 -8 V24 C0 30 4 32 10 32 C16 32 20 28 20 22 V-6Z"/>' +
+        '<rect class="f-skin" x="0" y="-30" width="5" height="26" rx="2.5"/><rect class="f-skin" x="5" y="-33" width="5" height="29" rx="2.5"/><rect class="f-skin" x="10" y="-31" width="5" height="27" rx="2.5"/><rect class="f-skin" x="15" y="-26" width="5" height="22" rx="2.5"/>' +
+        '<path class="f-skin2" d="M18 8 C26 4 30 -4 28 -10 C24 -8 20 -2 18 2Z"/><path class="crease" d="M5 -8 v4 M10 -8 v4 M15 -8 v4"/></g>';
+    }
+    var arcs = p > .3 ? '<g opacity="' + (1 - seg(p, .6, 1)).toFixed(2) + '">' + soundLines(x + 22, y - 18) + '</g>' : '';
+    return hand(-1) + hand(1) + arcs;
+  }
+  function puffs(nx, ny) {
+    var s = '<g class="puffs">';
+    for (var i = 0; i < 3; i++) s += '<circle class="puff in d' + (i + 1) + '" cx="' + (nx - 34 + i * 6) + '" cy="' + (ny - 6 + i * 4) + '" r="' + (3 + i) + '"/>' +
+      '<circle class="puff out d' + (i + 1) + '" cx="' + (nx - 6) + '" cy="' + (ny + 2 + i * 3) + '" r="' + (3 + i) + '"/>';
+    return s + '</g><text class="airlbl in" x="' + (nx - 86) + '" y="' + (ny - 12) + '">air in →</text><text class="airlbl out" x="' + (nx - 92) + '" y="' + (ny + 22) + '">← air out</text>';
+  }
+  function growFrame(p) {
+    var s = pot(110, 150), k = lerp2(.5, 1.1, easeIO(p)), month = Math.round(p * 6);
+    if (p < .12) s += bean(110, 147, lerp2(.7, .85, p / .12));
+    else if (p < .32) s += seedling(110, 150, lerp2(.5, 1.6, (p - .12) / .2));
+    else {
+      var q = (p - .32) / .68, h = lerp2(32, 96, q), nl = h < 60 ? 2 : 4;
+      s += plant(110, 150, h, { leaves: nl, leafLen: lerp2(13, 22, q), flower: p > .9 });
+    }
+    s += cat(275, 193 - 26 * k, k, {});
+    return s + '<rect class="counter" x="10" y="10" width="96" height="26" rx="13"/><text class="countertxt" x="58" y="28" text-anchor="middle">Month ' + month + '</text>';
+  }
+  function reproFrame(p) {
+    var s = potWide(96, 150, 128), parentX = 70, podStage = p > .25;
+    s += plant(parentX, 150, 86, { leaves: 4, flower: !podStage, pods: podStage });
+    if (p > .3 && p < .62) {
+      var d = seg(p, .3, .62);
+      s += '<ellipse class="f-bean" cx="' + lerp2(parentX + 8, 116, d).toFixed(1) + '" cy="' + lerp2(78, 148, easeIO(d)).toFixed(1) + '" rx="3.5" ry="2.4"/>' +
+           '<ellipse class="f-bean" cx="' + lerp2(parentX + 10, 138, d).toFixed(1) + '" cy="' + lerp2(80, 148, easeIO(d)).toFixed(1) + '" rx="3.5" ry="2.4"/>';
+    }
+    if (p >= .62) { var g = seg(p, .62, 1); s += seedling(116, 150, lerp2(.3, 1.2, g)) + seedling(138, 150, lerp2(.3, 1, g)); }
+    s += cat(285, 167, 1, {});
+    if (p > .5) { var kk = lerp2(.2, .45, seg(p, .5, .8)); s += cat(232, 193 - 26 * kk, kk, {}) + cat(338, 193 - 26 * kk, kk, {}); }
+    return s;
+  }
+  function touchFrame(p) {
+    var order = [1, 0, 2], fold = [0, 0, 0];
+    order.forEach(function (leaf, k) { fold[leaf] = easeIO(seg(p, .3 + k * .17, .55 + k * .17)); });
+    var fx = lerp2(220, 140, easeIO(seg(p, 0, .3)));
+    return mimosa(100, 70, fold) + finger(fx, 77) + (p > .3 ? T(176, 60, 'touch', 'sm') : '');
+  }
+  function clapFrame(p) {
+    return mimosa(100, 70, [0, 0, 0]) + cat(275, 167, 1, { turn: easeIO(seg(p, .35, .6)) }) + hands(318, 80, p);
+  }
+
   var CHARS = [
     { id: 'water', name: 'Needs water', text: 'Living things need <b>water</b> to survive. A plant takes in water from the soil. A cat drinks water.', btn: ['Stop watering the plant for a week', 'Water it again'],
       draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true, wilt: on }) + T(110, 212, on ? 'no water for a week' : 'watered', 'sm') + cat(275, 168, 0.95, {}) + '<path class="f-bowl ol" d="M186 184 h38 l-5 9 h-28Z"/><ellipse class="f-water" cx="205" cy="185" rx="17" ry="2.5"/>'; },
       after: ['', 'Without water, the plant wilts. If it gets no water for too long, it dies.'] },
-    { id: 'food', name: 'Needs food', text: 'Living things need <b>food</b> to survive. A cat eats food. A plant makes its own food.', btn: ['Feed the cat', 'Fill the bowl again'],
-      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + cat(278, 168, 0.95, {}) + '<path class="f-bowl ol" d="M186 184 h38 l-5 9 h-28Z"/>' + (on ? '' : '<circle class="f-kibble ol thin" cx="196" cy="182" r="4"/><circle class="f-kibble ol thin" cx="205" cy="180" r="4"/><circle class="f-kibble ol thin" cx="214" cy="182" r="4"/>'); },
-      after: ['', 'The cat ate the food. Food helps it stay alive and grow. Without food, it would become weak and die.'] },
-    { id: 'air', name: 'Needs air', text: 'Living things need <b>air</b> to survive. A cat breathes in air. A plant needs air too, even though we cannot see it.', btn: ['Watch the cat breathe', 'Stop'],
-      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + cat(268, 167, 1, { breathe: on }) + (on ? '<path class="airflow" d="M196 140 q-12 -4 -22 2 M196 150 q-14 0 -24 6"/>' : ''); },
-      after: ['', 'See its body go up and down? The cat is breathing in air. Without air, it would die in a few minutes.'] },
-    { id: 'grow', name: 'Grows', text: 'Living things <b>grow</b>: they get bigger over time. A seed grows into a plant. A kitten grows into a cat.', slider: true },
-    { id: 'resp', name: 'Responds', text: 'Living things <b>respond</b>: they react to changes around them, such as a touch, a sound or light.', btns: [['touch', 'Touch the touch-me-not plant'], ['clap', 'Clap your hands near the cat']] },
-    { id: 'repro', name: 'Reproduces', text: 'Living things <b>reproduce</b>: they make young of their own kind. A plant makes seeds that grow into new plants. A cat has kittens.', btn: ['Wait some months', 'Go back'],
-      draw: function (on) {
-        return on
-          ? pot(80, 150) + plant(80, 150, 82, { leaves: 4, pods: true }) + seedling(142, 193, 1.1) + seedling(164, 193, 0.9) + cat(285, 167, 1, {}) + cat(226, 181, 0.45, {}) + cat(336, 181, 0.45, {})
-          : pot(80, 150) + plant(80, 150, 82, { leaves: 4, flower: true }) + cat(285, 167, 1, {});
+    { id: 'food', name: 'Needs food', text: 'Living things need <b>food</b> to survive. A cat eats food. A plant makes its own food.', btn: ['Feed the cat', 'Fill the bowl again'], anim: 2200,
+      frame: function (p) {
+        var s = pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + '<path class="f-bowl ol" d="M186 184 h38 l-5 9 h-28Z"/>';
+        [196, 205, 214].forEach(function (x, i) {
+          var e = seg(p, i * .15, i * .15 + .3);
+          if (e < 1) s += '<circle class="f-kibble" cx="' + lerp2(x, 241, e).toFixed(1) + '" cy="' + lerp2(i === 1 ? 180 : 182, 152, e).toFixed(1) + '" r="' + lerp2(4, 2, e).toFixed(1) + '"/>';
+        });
+        return s + cat(278, 168, 0.95, { fat: easeIO(seg(p, .55, 1)) });
       },
-      after: ['', 'The plant made seeds, and young plants grew from them. The cat had kittens. Each one made young of its own kind.'] }
+      after: ['', 'The cat ate the food. Food gives it energy and helps it grow. Without food, it would become weak and die.'] },
+    { id: 'air', name: 'Needs air', text: 'Living things need <b>air</b> to survive. A cat breathes in air. A plant needs air too, even though we cannot see it.', btn: ['Watch the cat breathe', 'Stop'],
+      draw: function (on) { return pot(110, 150) + plant(110, 150, 82, { leaves: 4, flower: true }) + cat(268, 167, 1, { breathe: on }) + (on ? puffs(232, 152) : ''); },
+      after: ['', 'The cat breathes air in and out through its nose. Its chest rises and falls. Without air, it would die in a few minutes.'] },
+    { id: 'grow', name: 'Grows', text: 'Living things <b>grow</b>: they get bigger over time. A seed grows into a plant. A kitten grows into a cat.', btn: ['▶ Play time-lapse', '↻ Play again'], anim: 4200, frame: growFrame, replay: true,
+      after: ['', 'Over 6 months, the seed grew into a flowering plant and the kitten grew into a cat.'] },
+    { id: 'resp', name: 'Responds', text: 'Living things <b>respond</b>: they react to changes around them, such as a touch, a sound or light.', btns: [['touch', 'Touch the touch-me-not plant', touchFrame, 2600], ['clap', 'Clap your hands near the cat', clapFrame, 1800]] },
+    { id: 'repro', name: 'Reproduces', text: 'Living things <b>reproduce</b>: they make young of their own kind. A plant makes seeds that grow into new plants. A cat has kittens.', btn: ['Wait some months', 'Go back'], anim: 3200, frame: reproFrame,
+      after: ['', 'The flowers became pods with seeds. Seeds fell into the pot and grew into young plants. The cat had kittens. Each made young of its own kind.'] }
   ];
-  var charSel = null, charSeen = {}, charOn = {}, growStage = 0, respShow = null;
-  var GROW = [
-    { p: bean(110, 146, 0.7), k: 0.5, lab: 'seed and new-born kitten' },
-    { p: seedling(110, 150, 1.3), k: 0.65, lab: 'young plant and kitten' },
-    { p: plant(110, 150, 56, { leaves: 2, leafLen: 16 }), k: 0.85, lab: 'bigger plant and young cat' },
-    { p: plant(110, 150, 96, { leaves: 4, flower: true }), k: 1.1, lab: 'adult plant and adult cat' }
-  ];
-  function paintChar() {
+  var charSel = null, charSeen = {}, charOn = {}, respShow = null, cRaf = 0;
+  var BG = '<rect class="f-backdrop" x="0" y="0" width="360" height="220" rx="10"/><path class="ground" d="M10 193 H350"/>';
+  function stopAnim() { cancelAnimationFrame(cRaf); cRaf = 0; }
+  function runAnim(dur, frame, done) {
+    stopAnim();
+    var t0 = null, svg = $('#charSvg');
+    dur = P.reduced ? 200 : dur;
+    function f(ts) {
+      if (t0 == null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      if (svg.isConnected) svg.innerHTML = BG + frame(p);
+      if (p < 1) cRaf = requestAnimationFrame(f); else { cRaf = 0; if (done) done(); }
+    }
+    cRaf = requestAnimationFrame(f);
+  }
+  function paintChar(animate) {
     $('#charBtns').innerHTML = CHARS.map(function (c) {
       return '<button type="button" class="btn char-btn" data-c="' + c.id + '" aria-pressed="' + (charSel === c.id) + '">' + (charSeen[c.id] ? '✓ ' : '') + c.name + '</button>';
     }).join('');
     var n = Object.keys(charSeen).length;
     $('#charSeen').innerHTML = n === 6 ? '<b>All six looked at.</b> A living thing does all six.' : 'You have looked at ' + n + ' of 6.';
     if (!charSel) return;
-    var c = CHARS.filter(function (x) { return x.id === charSel; })[0], h = '<h4>' + c.name + '</h4><p>' + c.text + '</p>', svg = '', msg = '';
-    if (c.slider) {
-      var g = GROW[growStage];
-      svg = pot(110, 150) + g.p + cat(275, 193 - 26 * g.k, g.k, {});
-      h += '<label class="slide"><span>Time passes →</span><input type="range" min="0" max="3" step="1" value="' + growStage + '" id="growRange" aria-label="Time passes" aria-valuetext="' + g.lab + '"></label>';
-      msg = '<b>Now:</b> ' + g.lab + '.';
-    } else if (c.btns) {
-      svg = touchMeNot(100, 80, respShow === 'touch') + T(100, 212, 'touch-me-not plant', 'sm') + cat(275, 167, 1, { turn: respShow === 'clap' }) + (respShow === 'clap' ? soundLines(296, 96) + T(330, 84, 'clap!', 'sm') : '');
-      if (respShow === 'touch') svg += '<path class="f-finger ol" d="M164 108 H128 C121 108 121 98 128 98 H164Z"/><path class="nail" d="M129 100 q-4 3 0 6"/>' + T(150, 90, 'touch', 'sm');
-      h += '<div class="row">' + c.btns.map(function (b) { return '<button type="button" class="btn small" data-r="' + b[0] + '" aria-pressed="' + (respShow === b[0]) + '">' + b[1] + '</button>'; }).join('') + '</div>';
+    stopAnim();
+    var c = CHARS.filter(function (x) { return x.id === charSel; })[0], h = '<h4>' + c.name + '</h4><p>' + c.text + '</p>', svg = '', msg = '', anim = null;
+    if (c.btns) {
+      var b = c.btns.filter(function (x) { return x[0] === respShow; })[0];
+      svg = b ? b[2](animate ? 0 : 1) : mimosa(100, 70, [0, 0, 0]) + cat(275, 167, 1, {});
+      if (b && animate) anim = [b[3], b[2]];
+      h += '<div class="row">' + c.btns.map(function (x) { return '<button type="button" class="btn small" data-r="' + x[0] + '" aria-pressed="' + (respShow === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
       msg = respShow === 'touch' ? 'The touch is a change. The plant reacts by folding its leaves. <b>It responds.</b>'
         : respShow === 'clap' ? 'The sound is a change. The cat reacts by turning its head. <b>It responds.</b>' : '';
     } else {
       var on = !!charOn[c.id];
-      svg = c.draw(on);
-      h += '<div class="row"><button type="button" class="btn small" data-t="1" aria-pressed="' + on + '">' + c.btn[on ? 1 : 0] + '</button></div>';
+      if (c.frame) { svg = c.frame(on && !animate ? 1 : 0); if (on && animate) anim = [c.anim, c.frame]; }
+      else svg = c.draw(on);
+      var label = c.replay ? c.btn[on ? 1 : 0] : c.btn[on ? 1 : 0];
+      h += '<div class="row"><button type="button" class="btn small" data-t="1" aria-pressed="' + on + '">' + label + '</button></div>';
       msg = c.after[on ? 1 : 0];
     }
-    $('#charPanel').innerHTML = h + '<div class="stage char-stage"><svg viewBox="0 0 360 220" role="img" aria-label="' + esc(c.name) + '"><rect class="f-backdrop" x="0" y="0" width="360" height="220" rx="10"/><path class="ground" d="M10 193 H350"/>' + svg + '</svg></div><p class="stage-msg" aria-live="polite">' + msg + '</p>';
+    $('#charPanel').innerHTML = h + '<div class="stage char-stage"><svg id="charSvg" viewBox="0 0 360 220" role="img" aria-label="' + esc(c.name) + '">' + BG + svg + '</svg></div><p class="stage-msg" id="charMsg" aria-live="polite">' + (anim ? '' : msg) + '</p>';
+    if (anim) runAnim(anim[0], anim[1], function () { var m = $('#charMsg'); if (m) m.innerHTML = msg; });
   }
-  $('#charBtns').addEventListener('click', function (e) { var b = e.target.closest('[data-c]'); if (b) { charSel = b.getAttribute('data-c'); charSeen[charSel] = 1; paintChar(); } });
+  $('#charBtns').addEventListener('click', function (e) { var b = e.target.closest('[data-c]'); if (b) { charSel = b.getAttribute('data-c'); charSeen[charSel] = 1; paintChar(false); } });
   $('#charPanel').addEventListener('click', function (e) {
     var t = e.target.closest('[data-t]'), r = e.target.closest('[data-r]');
-    if (t) { charOn[charSel] = !charOn[charSel]; paintChar(); }
-    if (r) { respShow = r.getAttribute('data-r'); paintChar(); }
+    if (t) {
+      var c = CHARS.filter(function (x) { return x.id === charSel; })[0];
+      charOn[charSel] = c.replay ? true : !charOn[charSel];
+      paintChar(true);
+    }
+    if (r) { respShow = r.getAttribute('data-r'); paintChar(true); }
   });
-  $('#charPanel').addEventListener('input', function (e) {
-    if (e.target.id === 'growRange') { growStage = +e.target.value; paintChar(); var r = $('#growRange'); if (r) r.focus(); }
-  });
-  paintChar();
+  leave.s2 = stopAnim;
+  paintChar(false);
   qset('#qs2', ['q2', 'q3']);
 
   /* =================================================================
@@ -2026,8 +2153,8 @@ body{background:var(--lab-bg)}
       opts: ['It grows straight up.', 'It bends towards the hole.', 'It stops growing.'], ans: 1, unit: 'Day', steps: 5,
       result: 'It bends towards the light. <b>Plants respond to light.</b>' },
     { title: 'Round 2 · The snail', setup: 'A snail is crawling. You gently touch its feelers.',
-      opts: ['It pulls its feelers in.', 'Nothing happens.', 'It grows bigger.'], ans: 0, unit: 'Second', steps: 3,
-      result: 'It pulls its feelers in. <b>Animals respond to touch.</b>' },
+      opts: ['It pulls its feelers in and hides in its shell.', 'Nothing happens.', 'It grows bigger.'], ans: 0, unit: 'Second', steps: 3,
+      result: 'It pulls its feelers into its head, then pulls its body into its shell. <b>Animals respond to touch.</b>' },
     { title: 'Round 3 · The kitten', setup: 'A kitten gets water, food and air every day for 6 months.',
       opts: ['It stays the same size.', 'It has kittens straight away.', 'It grows bigger.'], ans: 2, unit: 'Month', steps: 6,
       result: 'It grows bigger. <b>Living things grow.</b>' }
@@ -2047,21 +2174,31 @@ body{background:var(--lab-bg)}
       var ang = lerp(0, -40, e), lk = lerp(1, 1.25, e);
       s += '<g transform="translate(' + tx.toFixed(1) + ' ' + ty.toFixed(1) + ') rotate(' + (-ang).toFixed(1) + ') scale(' + lk.toFixed(2) + ')"><path class="c-leaf" d="M0 4 q-14 -10 -22 -4 q8 8 22 4Z"/><path class="c-leaf" d="M0 4 q14 -10 22 -4 q-8 8 -22 4Z"/></g>';
     } else if (i === 1) {
-      var fx = p < .4 ? 60 * (1 - ease(p / .4)) : 0, fs = p < .4 ? 1 : p < .8 ? 1 - .75 * ease((p - .4) / .4) : .25;
-      s += '<path class="ground2" d="M20 190h440"/>' +
-        '<path class="snailbody" d="M130 188 C130 170 170 168 250 170 C290 170 320 160 334 150 C346 144 356 150 352 164 C346 182 320 188 300 188Z"/>' +
-        '<g transform="translate(338 150) scale(1 ' + fs.toFixed(2) + ') translate(-338 -150)"><path class="feeler" d="M336 150 L330 112 M344 150 L356 114"/><circle class="eyeball" cx="330" cy="110" r="5"/><circle class="eyeball" cx="356" cy="112" r="5"/></g>' +
-        '<circle class="shell" cx="220" cy="140" r="42"/><path class="spiral" d="M220 140 m0 -6 a6 6 0 1 1 -6 6 a12 12 0 1 1 12 12 a20 20 0 1 1 -20 -20 a30 30 0 1 1 30 30"/>' +
-        '<g transform="translate(' + (after ? fx : 60).toFixed(1) + ' 0)"><path class="finger" d="M430 100 H370 C362 100 362 112 370 112 H430Z"/></g>';
+      /* touch at p≈.25; feelers pull into the head (.25–.5); body slides back into the shell (.55–.95) */
+      var ft = after ? p : 0, stalk = 34 * (1 - easeIO(seg(ft, .25, .5))), back = easeIO(seg(ft, .55, .95));
+      var hx = lerp2(336, 232, back), tx = lerp2(132, 196, back);
+      s += '<path class="ground2" d="M20 192h440"/>';
+      if (hx > 236) {
+        s += '<path class="snail-foot" d="M' + tx.toFixed(1) + ' 191 C' + (tx + 6).toFixed(1) + ' 180 ' + (tx + 40).toFixed(1) + ' 176 ' + (hx - 50).toFixed(1) + ' 174 C' + (hx - 26).toFixed(1) + ' 173 ' + (hx - 16).toFixed(1) + ' 152 ' + (hx - 2).toFixed(1) + ' 148 C' + (hx + 12).toFixed(1) + ' 144 ' + (hx + 22).toFixed(1) + ' 154 ' + (hx + 20).toFixed(1) + ' 168 C' + (hx + 18).toFixed(1) + ' 184 ' + (hx + 4).toFixed(1) + ' 191 ' + (hx - 10).toFixed(1) + ' 191Z"/>' +
+          '<path class="snail-sheen" d="M' + (tx + 24).toFixed(1) + ' 186 C' + (tx + 60).toFixed(1) + ' 182 ' + (hx - 60).toFixed(1) + ' 182 ' + (hx - 20).toFixed(1) + ' 184"/>';
+        if (stalk > .5) {
+          var ex1 = hx + 2 + stalk * .25, ey1 = 150 - stalk, ex2 = hx + 14 + stalk * .5, ey2 = 152 - stalk * .92;
+          s += '<path class="snail-stalk" d="M' + hx + ' 152 L' + ex1.toFixed(1) + ' ' + ey1.toFixed(1) + ' M' + (hx + 10) + ' 154 L' + ex2.toFixed(1) + ' ' + ey2.toFixed(1) + '"/>' +
+            '<circle class="snail-eye" cx="' + ex1.toFixed(1) + '" cy="' + ey1.toFixed(1) + '" r="3.6"/><circle class="snail-eye" cx="' + ex2.toFixed(1) + '" cy="' + ey2.toFixed(1) + '" r="3.6"/>';
+        }
+        s += '<path class="snail-stalk short" d="M' + (hx + 16) + ' 166 l9 2 M' + (hx + 14) + ' 172 l9 3"/>';
+      }
+      /* coiled shell drawn over the body */
+      s += '<circle class="shell1" cx="220" cy="136" r="46"/><circle class="shell2" cx="225" cy="134" r="35"/><circle class="shell3" cx="229" cy="132" r="24"/><circle class="shell4" cx="232" cy="131" r="13"/><circle class="shell5" cx="233" cy="130" r="5"/>' +
+        '<path class="shell-line" d="M233 130 m0 -5 a5 5 0 1 1 -5 6 a13 13 0 1 1 15 13 a24 24 0 1 1 -27 -24"/><path class="shell-hl" d="M190 120 a36 36 0 0 1 26 -24"/>' +
+        '<path class="shell-lip" d="M262 160 C268 172 266 184 258 190"/>';
+      var fxx = after ? lerp2(80, 0, easeIO(seg(ft, 0, .25))) - lerp2(0, 30, seg(ft, .5, .9)) : 80;
+      s += finger(378 + fxx, 112);
     } else {
-      var k = 0.55 + 0.45 * e;
-      s += '<path class="ground2" d="M20 192h440"/>' + '<g transform="translate(240 192) scale(' + k.toFixed(3) + ')">' +
-        '<path class="cat-tail" d="M56 -54 C86 -60 96 -98 80 -116"/><rect class="catb" x="-60" y="-80" width="124" height="54" rx="27"/>' +
-        '<rect class="catl" x="-50" y="-34" width="14" height="34" rx="6"/><rect class="catl" x="-26" y="-34" width="14" height="34" rx="6"/><rect class="catl" x="22" y="-34" width="14" height="34" rx="6"/><rect class="catl" x="44" y="-34" width="14" height="34" rx="6"/>' +
-        '<circle class="catb" cx="-66" cy="-94" r="30"/><path class="catb" d="M-92 -110 L-94 -140 L-72 -120Z M-62 -122 L-42 -140 L-44 -110Z"/><circle class="cateye" cx="-76" cy="-98" r="4"/><circle class="cateye" cx="-56" cy="-98" r="4"/></g>' +
-        '<path class="ruler" d="M440 192V40"/>';
+      var kc = lerp2(.95, 1.9, e), top = 192 - (26 + 45) * kc;
+      s += '<path class="ground2" d="M20 192h440"/>' + cat(250, 192 - 26 * kc, kc, {}) + '<path class="ruler" d="M440 192V40"/>';
       for (var m = 0; m <= 6; m++) s += '<path class="rulertick" d="M434 ' + (192 - m * 25) + 'h12"/>';
-      s += '<path class="heightline" d="M300 ' + (192 - 146 * k).toFixed(1) + ' H446"/>';
+      s += '<path class="heightline" d="M200 ' + top.toFixed(1) + ' H446"/>';
     }
     if (after) s += '<rect class="counter" x="10" y="12" width="98" height="28" rx="14"/>' + '<text class="countertxt" x="59" y="31" text-anchor="middle">' + ROUNDS[i].unit + ' ' + t + '</text>';
     return s;
@@ -2147,7 +2284,8 @@ body{background:var(--lab-bg)}
       '<circle class="c-shine" cx="-7" cy="-4" r="4"/><g class="c-key"><path d="M0 -6 h-14"/><circle cx="-20" cy="-6" r="5"/></g></g></g>';
   }
   function drawSpec(id, test) {
-    var s = grid(320, 200) + tag(12, 20, 'SPECIMEN ' + id) + '<path class="scalebar" d="M262 186h40M262 182v8M302 182v8"/>' + tag(266, 178, '1 cm');
+    var micro = id === 'C' && (test === 'grow' || test === 'repro');
+    var s = grid(320, 200) + tag(12, 20, 'SPECIMEN ' + id) + (micro ? tag(12, 36, 'UNDER A MICROSCOPE') : '<path class="scalebar" d="M262 186h40M262 182v8M302 182v8"/>' + tag(266, 178, '1 cm'));
     if (test === 'grow' || test === 'repro') s += '<rect class="badge" x="206" y="8" width="104" height="22" rx="11"/>' + '<text class="badgetxt" x="258" y="23" text-anchor="middle">' + (test === 'grow' ? '2 WEEKS LATER' : 'MONTHS LATER') + '</text>';
     if (id === 'A') {
       s += '<ellipse class="c-dish" cx="160" cy="160" rx="90" ry="12"/>';
@@ -2155,7 +2293,7 @@ body{background:var(--lab-bg)}
         s += '<path class="c-root draw" d="M164 156 C170 170 166 180 172 192"/>';
         s += test === 'grow'
           ? '<path class="c-shoot draw d2" d="M158 146 C156 120 160 100 158 84"/><path class="c-leaf pop d3" d="M158 86 C144 76 136 82 134 90 C144 92 152 90 158 86Z"/><path class="c-leaf pop d3" d="M158 86 C172 76 180 82 182 90 C172 92 164 90 158 86Z"/>'
-          : '<polygon class="c-beam" points="0,40 0,110 150,92 150,72"/><path class="c-shoot draw d2" d="M158 146 C158 120 150 100 128 88"/><path class="c-leaf pop d3" d="M130 88 C118 76 110 80 106 86 C116 92 124 92 130 88Z"/>' + tag(14, 34, 'LIGHT');
+          : '<polygon class="c-beam" points="0,40 0,110 150,92 150,72"/><path class="c-shoot draw d2" d="M158 146 C158 120 150 100 128 88"/><path class="c-leaf pop d3" d="M130 88 C118 76 110 80 106 86 C116 92 124 92 130 88Z"/>' + tag(8, 128, 'LIGHT');
       }
       if (test === 'repro') {
         s += '<path class="c-shoot draw" d="M160 154 C160 120 162 80 160 40"/>';
@@ -2175,11 +2313,11 @@ body{background:var(--lab-bg)}
         s += txt(160, 196, 'salt sticks on from the water', 'sm');
       }
       if (test === 'need') s += '<path class="c-drop fadeout" d="M70 70c4 6 7 10 7 14a7 7 0 0 1-14 0c0-4 3-8 7-14z"/>' + txt(160, 196, 'no change', 'sm');
-      if (test === 'resp') s += '<polygon class="c-beam" points="0,40 0,120 120,120 120,96"/>' + tag(14, 34, 'LIGHT') + txt(160, 196, 'no reaction', 'sm');
-      if (test === 'repro') s += '<rect class="ghost" x="226" y="104" width="56" height="56" rx="6"/><path class="nope" d="M242 120l24 24M266 120l-24 24"/>' + txt(254, 176, 'no young', 'sm');
+      if (test === 'resp') s += '<polygon class="c-beam" points="0,40 0,120 120,120 120,96"/>' + tag(8, 128, 'LIGHT') + txt(160, 196, 'no reaction', 'sm');
+      if (test === 'repro') s += '<rect class="ghost" x="206" y="96" width="52" height="52" rx="6"/><path class="nope" d="M220 110l24 24M244 110l-24 24"/>' + txt(232, 164, 'no young', 'sm');
     } else if (id === 'C') {
       if (test === 'grow' || test === 'repro') {
-        s += '<circle class="c-lens" cx="160" cy="110" r="74"/>' + tag(196, 50, 'MICROSCOPE');
+        s += '<circle class="c-lens" cx="160" cy="112" r="74"/>';
         s += test === 'grow'
           ? '<ellipse class="c-cell enlarge" cx="160" cy="110" rx="26" ry="20"/>'
           : '<ellipse class="c-cell" cx="150" cy="116" rx="28" ry="22"/><circle class="c-cell bud" cx="184" cy="92" r="13"/>';
@@ -2193,7 +2331,7 @@ body{background:var(--lab-bg)}
         if (test === 'need') {
           s += '<rect class="c-liquid" x="116" y="100" width="88" height="70" rx="8"/>';
           for (var i = 0; i < 9; i++) s += '<circle class="c-bub rise d' + (i % 6 + 1) + '" cx="' + (126 + (i * 11) % 68) + '" cy="162" r="' + (3 + i % 3) + '"/>';
-          s += '<rect class="c-sugar drop-in" x="220" y="40" width="16" height="16" rx="3"/>' + txt(228, 32, 'sugar', 'sm');
+          s += '<rect class="c-sugar drop-in" x="150" y="94" width="14" height="14" rx="3"/>' + txt(244, 104, '← sugar added', 'sm');
         }
         for (var k = 0; k < 14; k++) s += '<circle class="c-grain" cx="' + (124 + (k * 13) % 72) + '" cy="' + (166 - (k % 3) * 4) + '" r="3"/>';
       }
@@ -2202,7 +2340,7 @@ body{background:var(--lab-bg)}
       else s += beetle(160, 118, '');
       if (test === 'need') s += '<path class="c-drop fadeout" d="M70 70c4 6 7 10 7 14a7 7 0 0 1-14 0c0-4 3-8 7-14z"/>' + txt(160, 196, 'no change', 'sm');
       if (test === 'grow') s += '<rect class="ghost" x="130" y="80" width="60" height="78" rx="30"/>' + txt(160, 196, 'same size', 'sm');
-      if (test === 'repro') s += '<rect class="ghost" x="236" y="104" width="50" height="56" rx="20"/><path class="nope" d="M249 120l24 24M273 120l-24 24"/>' + txt(261, 176, 'no young', 'sm');
+      if (test === 'repro') s += '<rect class="ghost" x="210" y="92" width="48" height="54" rx="20"/><path class="nope" d="M222 107l24 24M246 107l-24 24"/>' + txt(234, 164, 'no young', 'sm');
     }
     return s;
   }
