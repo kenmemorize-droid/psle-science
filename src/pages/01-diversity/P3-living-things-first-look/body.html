@@ -1,149 +1,174 @@
 
-<div class="howto" id="howto">
-  <p class="instr">Tap a number to choose a scene, or tap Next at the bottom.</p>
-  <button type="button" class="btn small" id="noteToggle" aria-pressed="false">Show teacher notes</button>
-</div>
-
 <nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
 
-<!-- ============ Scene 1 ============ -->
+<!-- ============ 1 · Observe ============ -->
 <section class="card scene" id="s1" data-title="What is around us?">
-  <p class="sec-label">Scene 1 of 7 · Observe</p>
-  <h2>What is around us?</h2>
-  <aside class="tnote"><b>Teacher notes.</b> Let the student guess freely; nothing is marked here. Ask: <i>"What makes you think that one is alive?"</i> Write down their reasons. Scene 4 checks these guesses against evidence.</aside>
-  <p class="lead">Scientists start by observing: they look carefully and notice things. Here is a park. Some things in it are living, and some are not.</p>
-  <p class="instr">Tap each thing in the park. Read what you notice, then choose: does it look alive?</p>
-  <div class="stage"><svg id="parkSvg" viewBox="0 0 640 360" role="group" aria-label="A park with eight things to tap"></svg></div>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Observe a variety of living and non-living things.</p>
+    <p class="eyebrow">Scene 1 · Observe</p>
+    <h2>What is around us?</h2>
+    <p class="lead">Scientists start by <b>observing</b>: looking carefully. Some things in this park are living. Some are not.</p>
+    <p class="instr">Tap each thing. Read what you notice. Does it look alive?</p>
+  </div>
+  <div class="viewer"><svg id="parkSvg" viewBox="0 0 640 360" role="group" aria-label="A park with eight things to tap"></svg></div>
   <div class="row park-chips" role="group" aria-label="Things in the park" id="parkChips"></div>
-  <div class="box park-panel" id="parkPanel" aria-live="polite"><p class="empty">Nothing chosen yet.</p></div>
+  <div class="box park-panel" id="parkPanel" aria-live="polite"><p class="muted">Nothing chosen yet.</p></div>
   <div class="guess-cols">
     <div class="v-col"><h5>Looks alive</h5><ul id="gAlive"><li class="empty">None yet</li></ul></div>
     <div class="v-col"><h5>Does not look alive</h5><ul id="gNot"><li class="empty">None yet</li></ul></div>
   </div>
   <p class="stage-msg" id="parkMsg" aria-live="polite"></p>
-  <div class="key"><b>Key idea.</b> There is a great variety of living and non-living things around us. A guess is a start. To be sure, we look for evidence.</div>
+  <div class="key"><b>Key idea.</b> There are many living and non-living things around us. A guess is only a start. We check it with evidence.</div>
 </section>
 
-<!-- ============ Scene 2 ============ -->
-<section class="card scene" id="s2" data-title="Spot the difference" hidden>
-  <p class="sec-label">Scene 2 of 7 · Observe and infer</p>
-  <h2>Spot the difference</h2>
-  <aside class="tnote"><b>Teacher notes.</b> Each pair is one living thing and one non-living thing that look alike. Let the student run at least two tests before deciding. Ask: <i>"What can the real one do that the copy cannot?"</i> The seed and pebble pair is the hardest: a seed looks lifeless until it is given water.</aside>
-  <p class="lead">Each pair has two things that look alike. One is living and one is not. You cannot tell just by looking. Run tests, observe what happens, then <b>infer</b>: use what you saw to work out the answer.</p>
-  <p class="instr">Choose a pair. Run the tests one at a time and watch both things. Then choose which one is living.</p>
-  <div class="row" role="group" aria-label="Pairs" id="pairBtns"></div>
-  <div class="stage" style="margin-top:10px"><svg id="pairSvg" viewBox="0 0 520 240" role="img" aria-label="Two things side by side"></svg></div>
-  <div class="row" role="group" aria-label="Tests" id="testBtns" style="margin-top:10px"></div>
-  <div class="pair-log" id="pairLog" aria-live="polite"></div>
-  <div id="pairAsk"></div>
-  <div class="key"><b>Key idea.</b> To find out if something is living, watch what it does over time. Does it grow? Does it respond? Does it reproduce? Moving, or looking real, is not enough.</div>
-  <h3>Check your understanding</h3>
+<!-- ============ 2 · Characteristics ============ -->
+<section class="card scene" id="s2" data-title="What living things do" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Describe the characteristics of living things: need water, food and air to survive; grow, respond and reproduce.</p>
+    <p class="eyebrow">Scene 2 · Learn</p>
+    <h2>What living things do</h2>
+    <p class="lead">Every living thing has these six <b>characteristics</b>.</p>
+    <p class="instr">Tap each of the six. Try the button in each box.</p>
+  </div>
+  <div class="char-grid" role="group" aria-label="Characteristics of living things" id="charBtns"></div>
+  <div class="char-panel box" id="charPanel" aria-live="polite"><p class="muted">Tap a characteristic to begin.</p></div>
+  <p class="stage-msg" id="charSeen"></p>
+  <div class="key"><b>Key idea.</b> A living thing needs <b>water, food and air</b>. It <b>grows</b>, <b>responds</b> and <b>reproduces</b>. It does <b>all</b> six.</div>
+  <div class="note"><b>Not on the list:</b> moving and making sounds. A car moves, but it is not living. A tree stays still, but it is living.</div>
+  <h3>Check</h3>
   <div id="qs2"></div>
 </section>
 
-<!-- ============ Scene 3 ============ -->
-<section class="card scene" id="s3" data-title="What living things do" hidden>
-  <p class="sec-label">Scene 3 of 7 · Characteristics of living things</p>
-  <h2>What living things do</h2>
-  <aside class="tnote"><b>Teacher notes.</b> These six are the characteristics in the syllabus. Ask: <i>"Which of these can you see happening right now in this room?"</i> Point out that moving and making sounds are not on the list.</aside>
-  <p class="lead">Every living thing, plant or animal, has these six characteristics. Scientists call them the <b>characteristics of living things</b>.</p>
-  <p class="instr">Tap each of the six buttons. Try the button in each box to see it happen.</p>
-  <div class="char-grid" role="group" aria-label="Characteristics of living things" id="charBtns"></div>
-  <div class="char-panel box" id="charPanel" aria-live="polite"><p class="empty">Tap a characteristic to begin.</p></div>
-  <p class="stage-msg" id="charSeen"></p>
-  <div class="key"><b>Key idea.</b> A living thing needs <b>water, food and air</b> to survive. It <b>grows</b>, <b>responds</b> and <b>reproduces</b>. A living thing does <b>all</b> of these.</div>
-  <div class="note"><b>Not on the list:</b> moving and making sounds. A car moves and a radio makes sounds, but they are not living. A tree stays in one place and makes no sound, but it is living.</div>
-  <h3>Check your understanding</h3>
+<!-- ============ 3 · Needs (simulation) ============ -->
+<section class="card scene" id="s3" data-title="Hamster care" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Living things need water, food and air to survive.</p>
+    <p class="eyebrow">Scene 3 · Try it · Needs</p>
+    <h2>Keep the hamster healthy</h2>
+    <p class="instr">Choose what goes in the cage. Press Run. Take out one thing at a time.</p>
+  </div>
+  <div class="sim-grid">
+    <div class="viewer"><svg id="simSvg" viewBox="0 0 320 220" role="img" aria-label="Hamster cage"></svg>
+      <div class="meter" aria-hidden="true"><span id="simBar"></span></div>
+      <p class="sim-day" id="simDay" aria-live="polite">Day 0</p>
+    </div>
+    <div>
+      <div class="sim-items" id="simItems" role="group" aria-label="Cage items"></div>
+      <button type="button" class="btn primary run" id="simRun">▶ Run 10 days</button>
+      <div id="simMsg" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="sim-log" id="simLog"></div>
+  <h3>Check</h3>
   <div id="qs3"></div>
 </section>
 
-<!-- ============ Scene 4 ============ -->
-<section class="card scene" id="s4" data-title="Living or non-living?" hidden>
-  <p class="sec-label">Scene 4 of 7 · Living or non-living</p>
-  <h2>Living or non-living?</h2>
-  <aside class="tnote"><b>Teacher notes.</b> The tricky cards are the cloud, the candle flame, the remote-control car, the paper flower (non-living) and the mushroom, the mould and the bean seed (living). For every wrong placement ask: <i>"Which characteristic does it fail?"</i></aside>
-  <p class="lead">Now use the six characteristics to sort. A thing is living only if it has <b>all</b> of them.</p>
-  <h3>Sort these</h3>
-  <p class="instr">Tap a card, then tap Living or Non-living. Read the reason each time.</p>
-  <div id="livSort"></div>
-  <h3>Which characteristic is it?</h3>
-  <p class="instr">Tap a card, then tap the characteristic it shows.</p>
-  <div id="charSort"></div>
-  <h3>Your guesses from Scene 1</h3>
-  <p class="lead">Compare your guesses with what you now know.</p>
-  <div id="guessCheck"></div>
-  <h3>Check your understanding</h3>
+<!-- ============ 4 · Grow and respond (predict) ============ -->
+<section class="card scene" id="s4" data-title="Predict" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Living things grow and respond.</p>
+    <p class="eyebrow">Scene 4 · Try it · Predict, then test</p>
+    <h2 id="prTitle">Round 1</h2>
+    <p class="setup" id="prSetup"></p>
+    <p class="instr" id="prInstr">What will happen? Make your prediction.</p>
+  </div>
+  <div class="viewer wide"><svg id="prSvg" viewBox="0 0 480 220" role="img" aria-label="Experiment"></svg></div>
+  <div class="pr-opts" id="prOpts" role="group" aria-label="Predictions"></div>
+  <div id="prResult" aria-live="polite"></div>
+  <div class="pr-track" id="prTrack"></div>
+  <h3>Check</h3>
   <div id="qs4"></div>
 </section>
 
-<!-- ============ Scene 5 ============ -->
-<section class="card scene" id="s5" data-title="Groups of living things" hidden>
-  <p class="sec-label">Scene 5 of 7 · Broad groups of living things</p>
-  <h2>Groups of living things</h2>
-  <aside class="tnote"><b>Teacher notes.</b> The four broad groups are plants, animals, fungi and bacteria. Fungi and bacteria are new to most students. Ask: <i>"Which group surprised you?"</i> The student does not need to remember the names of particular animals or plants, only the groups and what you can see.</aside>
-  <p class="lead">There are many kinds of living things. Scientists put them into groups by looking at how they are alike and how they are different. Living things belong to four broad groups.</p>
-  <p class="instr">Tap each group, then tap each smaller group inside it.</p>
+<!-- ============ 5 · Living or not (mystery case) ============ -->
+<section class="card scene" id="s5" data-title="Mystery case" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Observe a variety of living and non-living things and infer differences between them.</p>
+    <p class="eyebrow">Scene 5 · Mystery case</p>
+    <h2>Living or not?</h2>
+    <p class="lead">A thing is living only if it has <b>all six</b> characteristics. Test each specimen, then <b>infer</b>: use your evidence to decide.</p>
+    <p class="instr">Pick a specimen. Drag a tool onto it, or tap the tool. Then decide.</p>
+  </div>
+  <div class="case-specs" id="caseSpecs" role="group" aria-label="Specimens"></div>
+  <div class="case-grid">
+    <div class="viewer drop" id="caseViewer"><svg id="caseSvg" viewBox="0 0 320 200" role="img" aria-label="Specimen viewer"></svg></div>
+    <div>
+      <h4 class="mini">Lab tools</h4>
+      <div class="tests" id="caseTests" role="group" aria-label="Lab tools"></div>
+      <div class="evidence" id="caseEvidence" aria-live="polite"></div>
+    </div>
+  </div>
+  <div id="caseVerdict" aria-live="polite"></div>
+  <div class="case-score" id="caseScore"></div>
+  <h3>Your guesses from Scene 1</h3>
+  <div id="guessCheck"></div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+
+<!-- ============ 6 · Groups ============ -->
+<section class="card scene" id="s6" data-title="Groups of living things" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise some broad groups of living things based on similarities and differences.</p>
+    <p class="eyebrow">Scene 6 · Learn</p>
+    <h2>Groups of living things</h2>
+    <p class="lead">Scientists group living things by how they are alike and different. There are four broad groups.</p>
+    <p class="instr">Tap each group, then each smaller group inside it.</p>
+  </div>
   <div class="tree" id="tree">
     <div class="tree-root">Living things</div>
     <div class="tree-branches" role="group" aria-label="Four broad groups" id="treeBranches"></div>
   </div>
-  <div class="grp-panel box" id="grpPanel" aria-live="polite"><p class="empty">Tap a group to begin.</p></div>
+  <div class="grp-panel box" id="grpPanel" aria-live="polite"><p class="muted">Tap a group to begin.</p></div>
   <p class="stage-msg" id="grpSeen"></p>
-  <div class="key"><b>Key idea.</b> Living things belong to four broad groups: <b>plants</b>, <b>animals</b>, <b>fungi</b> and <b>bacteria</b>. Fungi (mould, mushroom, yeast) are not plants and not animals.</div>
-  <h3>Check your understanding</h3>
-  <div id="qs5"></div>
-</section>
-
-<!-- ============ Scene 6 ============ -->
-<section class="card scene" id="s6" data-title="Plant or animal?" hidden>
-  <p class="sec-label">Scene 6 of 7 · Classify</p>
-  <h2>Plant or animal?</h2>
-  <aside class="tnote"><b>Teacher notes.</b> To <b>classify</b> is to put things into groups by what they have in common. Each card shows the features to use, so the student does not need to remember them. Ask: <i>"What did you look at to decide?"</i> The bat, the penguin and the sea turtle test whether the student uses body features or where the animal lives and how it moves.</aside>
-  <p class="lead">To <b>classify</b> is to put things into groups by what they have in common. Use what you can <b>see</b> on the living thing.</p>
-  <h3>Plant or animal?</h3>
-  <p class="instr">Tap a card, then tap Plant or Animal.</p>
-  <div id="paSort"></div>
-  <h3>Which group of animals?</h3>
-  <p class="instr">Read the features on each card. Tap a card, then tap its group.</p>
+  <h3>Animal groups: what you can see</h3>
   <div class="scroll"><table class="data grp-table">
     <thead><tr><th scope="col">Group</th><th scope="col">What you can see</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Mammals</th><td class="rowname">hair or fur on the body</td></tr>
-      <tr><th scope="row">Birds</th><td class="rowname">feathers, a beak, two wings and two legs</td></tr>
+      <tr><th scope="row">Mammals</th><td class="rowname">hair or fur</td></tr>
+      <tr><th scope="row">Birds</th><td class="rowname">feathers, a beak, 2 wings, 2 legs</td></tr>
       <tr><th scope="row">Fish</th><td class="rowname">scales and fins; live in water</td></tr>
-      <tr><th scope="row">Amphibians</th><td class="rowname">moist, smooth skin with no scales</td></tr>
+      <tr><th scope="row">Amphibians</th><td class="rowname">moist, smooth skin, no scales</td></tr>
       <tr><th scope="row">Reptiles</th><td class="rowname">dry, scaly skin</td></tr>
-      <tr><th scope="row">Insects</th><td class="rowname">6 legs and 3 body parts; most have wings</td></tr>
+      <tr><th scope="row">Insects</th><td class="rowname">6 legs, 3 body parts; most have wings</td></tr>
     </tbody>
   </table></div>
-  <div id="animalSort"></div>
-  <div class="key"><b>Key idea.</b> Classify by what you can see on the body, not by where a living thing lives or how it moves. A bat flies but has fur: it is a mammal.</div>
-  <h3>Check your understanding</h3>
+  <div class="key"><b>Key idea.</b> Four broad groups: <b>plants</b>, <b>animals</b>, <b>fungi</b>, <b>bacteria</b>. Classify by what you can see on the body, not by where it lives or how it moves.</div>
+  <h3>Check</h3>
   <div id="qs6"></div>
 </section>
 
-<!-- ============ Scene 7 ============ -->
+<!-- ============ 7 · Care ============ -->
 <section class="card scene" id="s7" data-title="Looking after living things" hidden>
-  <p class="sec-label">Scene 7 of 7 · Care</p>
-  <h2>Looking after living things</h2>
-  <aside class="tnote"><b>Teacher notes.</b> Nothing here is marked or added to the mistake book. Ask: <i>"What is one living thing you can look after this week?"</i></aside>
-  <p class="lead">Living things need water, food and air. We can help them stay alive and grow.</p>
-  <p class="instr">Read each story. Tap what you would do.</p>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Show care and concern by being responsible towards living things.</p>
+    <p class="eyebrow">Scene 7 · Care</p>
+    <h2>Looking after living things</h2>
+    <p class="instr">Read each story. Tap what you would do.</p>
+  </div>
   <div id="careHost"></div>
-  <div class="key"><b>Key idea.</b> Be gentle and responsible with living things. Look, but leave them where they live.</div>
+  <div class="key"><b>Key idea.</b> Be gentle with living things. Look, but leave them where they live.</div>
 </section>
 
-<!-- ============ Recap ============ -->
-<section class="card scene" id="s8" data-title="What you learnt" hidden>
-  <p class="sec-label">Recap</p>
-  <h2>What you learnt</h2>
+<!-- ============ Finale · Group sprint + recap ============ -->
+<section class="card scene" id="s8" data-title="Finale: group sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Classify living things into broad groups based on common observable characteristics.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Group sprint</h2>
+    <p class="instr" id="spInstr">Tap the right group before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Groups"></div>
+
+  <h3>What you learnt</h3>
   <div class="recap-grid">
     <div class="v-col">
       <h5>Characteristics of living things</h5>
       <ul>
-        <li>need <b>water</b> to survive</li>
-        <li>need <b>food</b> to survive</li>
-        <li>need <b>air</b> to survive</li>
+        <li>need <b>water</b>, <b>food</b> and <b>air</b> to survive</li>
         <li><b>grow</b></li>
         <li><b>respond</b> to changes around them</li>
         <li><b>reproduce</b>: make young of their own kind</li>
@@ -152,7 +177,7 @@
     <div class="v-col">
       <h5>Four broad groups</h5>
       <ul>
-        <li><b>Plants</b>: flowering and non-flowering</li>
+        <li><b>Plants</b>: flowering, non-flowering</li>
         <li><b>Animals</b>: mammals, birds, fish, amphibians, reptiles, insects</li>
         <li><b>Fungi</b>: mould, mushroom, yeast</li>
         <li><b>Bacteria</b></li>

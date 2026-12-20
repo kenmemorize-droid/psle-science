@@ -299,6 +299,117 @@
   ]
  },
  {
+  "id": "P3-living-things-first-look.q9",
+  "title": "The hamster's cage",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p>A hamster's cage has a lamp, toys and food.</p><p class='q-ask'>What else must it have to stay alive?</p>",
+  "key": "Living things need water, food and air to survive.",
+  "options": [
+   {
+    "text": "Water and air",
+    "correct": true,
+    "pick": "Which needs are still missing?",
+    "why": "With water, food and air, it has all three needs."
+   },
+   {
+    "text": "Soil and sunlight",
+    "mis": "LIV-18",
+    "pick": "Plants need these, so the hamster seems to need them.",
+    "why": "Soil and sunlight are not on the list. It still needs water and air."
+   },
+   {
+    "text": "A bigger wheel",
+    "mis": "LIV-18",
+    "pick": "Hamsters love running.",
+    "why": "A toy is not a need. It still needs water and air."
+   },
+   {
+    "text": "Nothing else",
+    "mis": "LIV-18",
+    "pick": "It already has food.",
+    "why": "Food is only one of three needs. It also needs water and air."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q10",
+  "title": "The plant in the box",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.C1"
+  ],
+  "stem": "<p>A plant in a box bends towards the only hole that lets light in.</p><p class='q-ask'>Which characteristic does this show?</p>",
+  "key": "Reacting to a change around it, such as light, is responding.",
+  "options": [
+   {
+    "text": "It grows.",
+    "mis": "LIV-03",
+    "pick": "The stem changes shape.",
+    "why": "Growing means getting bigger. Bending towards light is a reaction."
+   },
+   {
+    "text": "It reproduces.",
+    "mis": "LIV-03",
+    "pick": "Something changes in the plant.",
+    "why": "No new plant is made."
+   },
+   {
+    "text": "It needs air.",
+    "mis": "LIV-03",
+    "pick": "All plants need air.",
+    "why": "True, but that does not explain why it bent towards the hole."
+   },
+   {
+    "text": "It responds.",
+    "correct": true,
+    "pick": "Ask: what changed, and what did the plant do?",
+    "why": "Light from one side is a change. The plant reacts by bending."
+   }
+  ]
+ },
+ {
+  "id": "P3-living-things-first-look.q11",
+  "title": "The growing crystal",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>A salt crystal gets bigger in very salty water.</p><p class='q-ask'>Is it living?</p>",
+  "key": "Getting bigger is not enough. A living thing grows by itself, and also responds and reproduces.",
+  "options": [
+   {
+    "text": "Yes. It grows.",
+    "mis": "LIV-01",
+    "pick": "Getting bigger looks like growing.",
+    "why": "Salt from the water sticks to it. It does not grow by itself, respond or reproduce."
+   },
+   {
+    "text": "No. It does not need food, respond or reproduce.",
+    "correct": true,
+    "pick": "Check all the characteristics, not just one.",
+    "why": "It fails most of the characteristics, so it is non-living."
+   },
+   {
+    "text": "Yes. It needs water.",
+    "mis": "LIV-01",
+    "pick": "It only gets bigger in water.",
+    "why": "It does not need water to stay alive. It is not alive at all."
+   },
+   {
+    "text": "No. It is too hard to be living.",
+    "mis": "LIV-17",
+    "pick": "Hard things seem non-living.",
+    "why": "Right answer, wrong reason. A tree trunk is hard and living. Check what it does."
+   }
+  ]
+ },
+ {
   "id": "P3-living-things-first-look.r1",
   "title": "The chair and the mango tree",
   "kind": "variant",
