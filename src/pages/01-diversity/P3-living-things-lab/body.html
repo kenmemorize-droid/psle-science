@@ -10,15 +10,16 @@
 <!-- 1 · Mystery case -->
 <section class="lab-panel" id="case" data-title="Mystery case">
   <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Observe a variety of living and non-living things and infer differences between them.</p>
     <p class="eyebrow">Case file · Living or not?</p>
-    <h2>Three mystery specimens</h2>
-    <p class="instr">Pick a specimen. Run tests. Then decide.</p>
+    <h2>Four mystery specimens</h2>
+    <p class="instr">Pick a specimen. Drag a tool onto it, or tap the tool. Then decide.</p>
   </div>
   <div class="case-specs" id="caseSpecs" role="group" aria-label="Specimens"></div>
   <div class="case-grid">
-    <div class="viewer"><svg id="caseSvg" viewBox="0 0 320 200" role="img" aria-label="Specimen viewer"></svg></div>
+    <div class="viewer drop" id="caseViewer"><svg id="caseSvg" viewBox="0 0 320 200" role="img" aria-label="Specimen viewer"></svg></div>
     <div>
-      <div class="tests" id="caseTests" role="group" aria-label="Tests"></div>
+      <h4 class="mini">Lab tools</h4><div class="tests" id="caseTests" role="group" aria-label="Lab tools"></div>
       <div class="evidence" id="caseEvidence" aria-live="polite"></div>
     </div>
   </div>
@@ -29,6 +30,7 @@
 <!-- 2 · Predict, then test -->
 <section class="lab-panel" id="predict" data-title="Predict" hidden>
   <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Describe the characteristics of living things: grow, respond and reproduce.</p>
     <p class="eyebrow">Predict, then test</p>
     <h2 id="prTitle">Round 1</h2>
     <p class="setup" id="prSetup"></p>
@@ -43,6 +45,7 @@
 <!-- 3 · Simulation -->
 <section class="lab-panel" id="sim" data-title="Hamster care" hidden>
   <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Describe the characteristics of living things: need water, food and air to survive.</p>
     <p class="eyebrow">Simulation · What does it need?</p>
     <h2>Keep the hamster healthy</h2>
     <p class="instr">Choose what goes in the cage. Press Run. Change one thing at a time.</p>
@@ -64,6 +67,7 @@
 <!-- 4 · Group sprint -->
 <section class="lab-panel" id="sprint" data-title="Group sprint" hidden>
   <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise some broad groups of living things. Classify living things into broad groups based on common observable characteristics.</p>
     <p class="eyebrow">Game · 45 seconds · 3 lives</p>
     <h2>Group sprint</h2>
     <p class="instr" id="spInstr">Tap the right group before time runs out.</p>
@@ -78,7 +82,7 @@
 <section class="lab-panel" id="check" data-title="Quick check" hidden>
   <div class="panel-head">
     <p class="eyebrow">Quick check</p>
-    <h2>Four questions</h2>
+    <h2>Five questions</h2>
     <p class="instr">Choose an answer, then press Check.</p>
   </div>
   <div id="qs"></div>

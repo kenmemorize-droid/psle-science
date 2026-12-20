@@ -37,6 +37,43 @@
   ]
  },
  {
+  "id": "P3-living-things-lab.q5",
+  "title": "The wind-up beetle",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LIV.P1"
+  ],
+  "stem": "<p>A toy beetle walks across the table after you wind it up.</p><p class='q-ask'>Why is it non-living?</p>",
+  "key": "Moving is not a characteristic of living things. Check: does it need water, food and air, grow, respond and reproduce?",
+  "options": [
+   {
+    "text": "It is made of metal.",
+    "mis": "LIV-17",
+    "pick": "Metal things are not alive.",
+    "why": "Right answer, wrong reason. What a thing is made of does not decide. Check what it does."
+   },
+   {
+    "text": "It stops when it runs down.",
+    "mis": "LIV-01",
+    "pick": "Living things keep going.",
+    "why": "That is not one of the characteristics. It is non-living because it does not grow, need food or reproduce."
+   },
+   {
+    "text": "It does not need food, grow or reproduce.",
+    "correct": true,
+    "pick": "Check the characteristics of living things.",
+    "why": "It fails the characteristics, so it is non-living."
+   },
+   {
+    "text": "It is too small.",
+    "mis": "LIV-01",
+    "pick": "Small things seem less alive.",
+    "why": "Size does not decide. An ant is small and living."
+   }
+  ]
+ },
+ {
   "id": "P3-living-things-lab.q2",
   "title": "The plant in the box",
   "kind": "diag",

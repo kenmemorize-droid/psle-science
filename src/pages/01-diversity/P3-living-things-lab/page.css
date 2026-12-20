@@ -36,7 +36,8 @@ body{background:var(--lab-bg)}
 .ico{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* 1 · case */
-.case-specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.case-specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media(max-width:560px){.case-specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .spec-btn{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:10px 12px;border:1px solid var(--lab-line);border-radius:12px;background:#fff;text-align:left;color:var(--lab-ink)}
 .spec-btn.cur{border-color:var(--lab-acc);box-shadow:0 0 0 2px var(--lab-acc-soft)}
 .spec-id{font:700 18px var(--lab-mono)}
@@ -51,7 +52,8 @@ body{background:var(--lab-bg)}
 .test-btn .tick{margin-left:auto;font:600 11px var(--lab-mono);color:var(--lab-mute)}
 .evidence{margin-top:12px}
 .ev,.goals,.miss{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.ev li,.goals li{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--lab-line);border-radius:10px;font-size:14.5px;animation:slidein .35s ease both}
+.ev li,.goals li{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--lab-line);border-radius:10px;font-size:14.5px}
+.ev li.fresh{animation:slidein .35s ease both}
 .ev-badge{flex:0 0 auto;padding:2px 8px;border-radius:6px;font:700 12px var(--lab-mono);background:var(--lab-line)}
 .ev li.yes .ev-badge,.goals li.yes .ev-badge{background:#DCFCE7;color:#166534}
 .ev li.no .ev-badge{background:#FFE4E6;color:#9F1239}
@@ -185,3 +187,36 @@ body{background:var(--lab-bg)}
 @keyframes cardin{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @media (prefers-reduced-motion:reduce){.rise,.hop{animation:none}.draw{animation-duration:.01s}}
+
+/* upgrades: syllabus line, tools, report, sprint art */
+.lo-line{display:flex;gap:8px;align-items:baseline;margin:0 0 8px;font-size:13.5px;color:var(--lab-mute)}
+.lo-line span{flex:0 0 auto;padding:2px 8px;border-radius:6px;background:var(--lab-acc-soft);color:#115E59;font:700 11px var(--lab-mono);letter-spacing:.06em;text-transform:uppercase}
+.tool{display:flex;align-items:center;gap:8px;min-height:56px;padding:8px 10px;border:1px dashed #94A3B8;border-radius:12px;background:#fff;color:var(--lab-ink);text-align:left;font:600 14.5px system-ui,sans-serif;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.tool .ico{color:var(--lab-acc);width:26px;height:26px;flex-basis:26px}
+.tool.ran{border-style:solid;background:var(--lab-bg)}
+.tool .tick{margin-left:auto;color:var(--lab-green);font-weight:700}
+.ghost-tool{position:fixed;z-index:50;width:150px;pointer-events:none;box-shadow:0 12px 28px rgba(15,23,42,.25);transform:rotate(-3deg);border-style:solid}
+.viewer.drop.drop-hot{outline:3px dashed var(--lab-acc);outline-offset:-6px;background:#F0FDFA}
+.badge{fill:#0F172A}.badgetxt{font:700 11px ui-monospace,Menlo,monospace;fill:#fff;letter-spacing:.06em}
+.c-beetle{fill:#0F766E}.c-bline{stroke:#134E4A;stroke-width:2}.c-bhead{fill:#134E4A}.c-shine{fill:#5EEAD4;opacity:.7}
+.c-bleg{fill:none;stroke:#1E293B;stroke-width:3;stroke-linecap:round}
+.c-key path,.c-key circle{fill:none;stroke:#D97706;stroke-width:3}
+.walk{animation:walk 2.2s ease-in-out forwards}
+@keyframes walk{0%{transform:translateX(0)}20%{transform:translateX(0)}100%{transform:translateX(110px)}}
+.report{margin-top:12px;padding:12px;border:1px solid var(--lab-line);border-radius:12px}
+.rep-opts{display:grid;gap:8px}
+.heightline{stroke:#F59E0B;stroke-width:2;stroke-dasharray:5 4}
+.spin{transform-box:view-box;transform-origin:236px 128px;animation:spin .42s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.nightfx{fill:#0F172A;opacity:0;animation:night .42s ease-in-out infinite;pointer-events:none}
+@keyframes night{50%{opacity:.28}}
+.sm-sun{fill:#FBBF24;animation:night .42s ease-in-out infinite reverse}
+.sp-art{width:150px;height:112px;margin-bottom:4px}
+@media(max-width:560px){.sp-art{width:120px;height:90px}}
+.sp-card{min-height:260px}
+.sp-stage{min-height:270px}
+@media (prefers-reduced-motion:reduce){.spin,.nightfx,.sm-sun,.walk{animation:none}}
+
+.viewer,.tests{user-select:none;-webkit-user-select:none}
+
+.viewer svg,.viewer text{user-select:none;-webkit-user-select:none}
