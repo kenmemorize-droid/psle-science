@@ -946,6 +946,14 @@
    "learn": "P3-materials-float-sink-same-material.html#see-it"
   },
   {
+   "id": "MAT-15",
+   "topic": "MAT",
+   "lo": "P3.MAT.C1",
+   "label": "Names the object instead of the material it is made of",
+   "fix": "An object is the thing, such as a chair or a bottle. A material is what the object is made of, such as wood or plastic. The seven materials are wood, metal, ceramic, rubber, glass, plastic and fabric.",
+   "learn": "P3-materials-first-look.html#s1"
+  },
+  {
    "id": "MTR-01",
    "topic": "MTR",
    "lo": "P4.MTR.C1",

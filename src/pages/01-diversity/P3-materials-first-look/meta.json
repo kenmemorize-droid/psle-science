@@ -1,0 +1,19 @@
+{
+  "id": "P3-materials-first-look",
+  "type": "focus",
+  "theme": "diversity",
+  "topic": "MAT",
+  "level": "P3",
+  "title": "Materials: a first look",
+  "purpose": "Find what things are made of, test five properties on the bench, predict and test, meet seven materials, build with the right material, solve mystery materials, then race the sprint.",
+  "lo": [
+    "P3.MAT.C1",
+    "P3.MAT.P1"
+  ],
+  "fixes": "First look at Materials for a new P3 student: objects and materials, the five properties and their tests, the seven materials, and choosing a material for a job.",
+  "origin": "base",
+  "built": "2026-12-20",
+  "order": 0,
+  "uses": [],
+  "allowTerms": []
+}

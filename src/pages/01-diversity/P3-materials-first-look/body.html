@@ -1,0 +1,197 @@
+
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<!-- ============ 1 · Objects and materials ============ -->
+<section class="card scene" id="s1" data-title="What is it made of?">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Relate the use of various types of materials (wood, metal, ceramic, rubber, glass, plastic, fabric) to their physical properties.</p>
+    <p class="eyebrow">Scene 1 · Observe</p>
+    <h2>What is it made of?</h2>
+    <p class="lead">An <b>object</b> is a thing. A <b>material</b> is what the thing is made of.</p>
+    <p class="instr">Tap each object in the room. Choose the material it is made of.</p>
+  </div>
+  <div class="viewer"><svg id="roomSvg" viewBox="0 0 640 360" role="group" aria-label="A room with seven objects to tap"></svg></div>
+  <div class="row room-chips" role="group" aria-label="Objects in the room" id="roomChips"></div>
+  <div class="box room-panel" id="roomPanel" aria-live="polite"><p class="muted">Nothing chosen yet.</p></div>
+  <div class="mat-strip" id="matStrip" aria-label="Materials found"></div>
+  <p class="stage-msg" id="roomMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> Objects are made of materials. This topic has seven: <b>wood, metal, ceramic, rubber, glass, plastic, fabric</b>.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+
+<!-- ============ 2 · Five properties ============ -->
+<section class="card scene" id="s2" data-title="Five properties" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare physical properties of materials: strength, flexibility, ability to float/sink in water, waterproof, transparency.</p>
+    <p class="eyebrow">Scene 2 · Learn</p>
+    <h2>Five properties</h2>
+    <p class="lead">A <b>property</b> is what a material is like. We find each property by doing something to the material.</p>
+    <p class="instr">Tap each property. Press the button to see it.</p>
+  </div>
+  <div class="prop-grid" role="group" aria-label="Five properties" id="propBtns"></div>
+  <div class="prop-panel box" id="propPanel" aria-live="polite"><p class="muted">Tap a property to begin.</p></div>
+  <p class="stage-msg" id="propSeen"></p>
+  <div class="key"><b>Key idea.</b> <b>Strong</b>: holds a load without breaking. <b>Flexible</b>: bends without breaking. These are two different properties.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+
+<!-- ============ 3 · Test bench ============ -->
+<section class="card scene" id="s3" data-title="Test bench" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare physical properties of materials.</p>
+    <p class="eyebrow">Scene 3 · Try it · Test bench</p>
+    <h2>Test bench</h2>
+    <p class="instr">Choose a test. Tap each material to test it.</p>
+  </div>
+  <div class="bench-tabs" role="tablist" aria-label="Tests" id="benchTabs"></div>
+  <div class="bench-grid">
+    <div class="viewer"><svg id="benchSvg" viewBox="0 0 360 230" role="img" aria-label="Test bench"></svg></div>
+    <div>
+      <p class="bench-how" id="benchHow"></p>
+      <div class="bench-mats" id="benchMats" role="group" aria-label="Materials to test"></div>
+      <div id="benchMsg" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="bench-log" id="benchLog"></div>
+  <div class="note"><b>Fair test.</b> Change only the material. Keep everything else the same: the same size of strip, the same drop of water, the same torch.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+
+<!-- ============ 4 · Predict, then test ============ -->
+<section class="card scene" id="s4" data-title="Predict" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare physical properties of materials.</p>
+    <p class="eyebrow">Scene 4 · Try it · Predict, then test</p>
+    <h2 id="prTitle">Round 1</h2>
+    <p class="setup" id="prSetup"></p>
+    <p class="instr" id="prInstr">What will happen? Make your prediction.</p>
+  </div>
+  <div class="viewer wide"><svg id="prSvg" viewBox="0 0 480 220" role="img" aria-label="Experiment"></svg></div>
+  <div class="pr-opts" id="prOpts" role="group" aria-label="Predictions"></div>
+  <div id="prResult" aria-live="polite"></div>
+  <div class="pr-track" id="prTrack"></div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+
+<!-- ============ 5 · Seven materials ============ -->
+<section class="card scene" id="s5" data-title="Seven materials" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Relate the use of various types of materials to their physical properties.</p>
+    <p class="eyebrow">Scene 5 · Learn</p>
+    <h2>Seven materials</h2>
+    <p class="lead">Each material has its own properties. We use it for jobs that need those properties.</p>
+    <p class="instr">Tap each material.</p>
+  </div>
+  <div class="mat-grid" role="group" aria-label="Seven materials" id="matBtns"></div>
+  <div class="mat-panel box" id="matPanel" aria-live="polite"><p class="muted">Tap a material to begin.</p></div>
+  <p class="stage-msg" id="matSeen"></p>
+  <div class="key"><b>Key idea.</b> We choose a material because of the <b>properties the job needs</b>.</div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+
+<!-- ============ 6 · Design challenge ============ -->
+<section class="card scene" id="s6" data-title="Design challenge" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Relate the use of materials to their physical properties.</p>
+    <p class="eyebrow">Scene 6 · Try it · Design challenge</p>
+    <h2>Build it right</h2>
+    <p class="lead">First list what the job needs. Then choose a material that has <b>every</b> property on the list.</p>
+    <p class="instr">Pick a job. Choose a material. Press Test it.</p>
+  </div>
+  <div class="job-tabs" role="group" aria-label="Jobs" id="jobTabs"></div>
+  <div class="job-grid">
+    <div class="viewer"><svg id="jobSvg" viewBox="0 0 360 240" role="img" aria-label="Design test"></svg></div>
+    <div>
+      <div id="jobNeeds"></div>
+      <h4 class="mini">Choose a material</h4>
+      <div class="job-mats" id="jobMats" role="group" aria-label="Materials"></div>
+      <button type="button" class="btn primary run" id="jobRun">▶ Test it</button>
+      <div id="jobMsg" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="job-score" id="jobScore"></div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+
+<!-- ============ 7 · Mystery material ============ -->
+<section class="card scene" id="s7" data-title="Mystery material" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare physical properties of materials.</p>
+    <p class="eyebrow">Scene 7 · Mystery case</p>
+    <h2>Mystery material</h2>
+    <p class="lead">Each clue is the result of one test. Use the clues to work out the material.</p>
+    <p class="instr">Pick a case. Open a clue. Choose the material when you are sure. Fewer clues earn more stars.</p>
+  </div>
+  <div class="case-specs" id="mysCases" role="group" aria-label="Cases"></div>
+  <div class="mys-grid">
+    <div class="viewer"><svg id="mysSvg" viewBox="0 0 320 200" role="img" aria-label="Mystery sample"></svg></div>
+    <div>
+      <h4 class="mini">Clues</h4>
+      <ul class="ev" id="mysClues"></ul>
+      <button type="button" class="btn" id="mysNext">Open a clue</button>
+    </div>
+  </div>
+  <h4 class="mini mys-h">Which material is it?</h4>
+  <div class="mys-cands" id="mysCands" role="group" aria-label="Materials"></div>
+  <div id="mysMsg" aria-live="polite"></div>
+  <div class="case-score" id="mysScore"></div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+
+<!-- ============ Finale · Material sprint + recap ============ -->
+<section class="card scene" id="s8" data-title="Finale: material sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Relate the use of various types of materials to their physical properties.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Material sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid">
+    <div class="v-col">
+      <h5>Five properties</h5>
+      <ul>
+        <li><b>Strong</b>: holds a load without breaking</li>
+        <li><b>Flexible</b>: bends without breaking</li>
+        <li><b>Floats</b>: stays on or near the surface of water. <b>Sinks</b>: goes to the bottom</li>
+        <li><b>Waterproof</b>: does not soak up water</li>
+        <li><b>Light</b>: lets most, some or no light through</li>
+      </ul>
+    </div>
+    <div class="v-col">
+      <h5>Seven materials</h5>
+      <ul>
+        <li><b>Wood</b>: strong; most wood floats</li>
+        <li><b>Metal</b>: strong; sinks</li>
+        <li><b>Ceramic</b>: breaks when bent; sinks</li>
+        <li><b>Rubber</b>: flexible; waterproof</li>
+        <li><b>Glass</b>: clear glass lets most light through; breaks when bent</li>
+        <li><b>Plastic</b>: waterproof</li>
+        <li><b>Fabric</b>: flexible; soaks up water</li>
+      </ul>
+    </div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions">
+    <a class="btn primary" href="P3-materials.html">Next: the full Materials page</a>
+    <a class="btn" href="../index.html#recap">Open recap</a>
+  </div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>
