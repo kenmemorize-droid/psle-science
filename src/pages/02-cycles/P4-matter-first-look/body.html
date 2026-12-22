@@ -1,0 +1,188 @@
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<!-- ============ 1 · Matter or not? ============ -->
+<section class="card scene" id="s1" data-title="Matter or not?">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>State that matter is anything that has mass and occupies space.</p>
+    <p class="eyebrow">Scene 1 · Predict, then scan</p>
+    <h2>Matter or not?</h2>
+    <p class="lead"><b>Matter</b> has <b>mass</b> and <b>takes up space</b>.</p>
+    <p class="instr">Tap a thing. Guess first. Then the scanner checks it.</p>
+  </div>
+  <div class="tiles four" id="scanTiles" role="group" aria-label="Eight things"></div>
+  <div class="viewer wide"><svg id="scanSvg" viewBox="0 0 480 200" role="img" aria-label="A scanner with two lamps: has mass, takes up space"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="scanYes">It is matter</button><button type="button" class="btn primary" id="scanNo">It is not matter</button><span class="muted small" id="scanCount"></span></div>
+  <p class="stage-msg" id="scanMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> Matter needs <b>both</b>: it has mass <b>and</b> takes up space. Light, sound and shadows are not matter.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+
+<!-- ============ 2 · Does air have mass? ============ -->
+<section class="card scene" id="s2" data-title="Does air have mass?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>State that matter is anything that has mass and occupies space.</p>
+    <p class="eyebrow">Scene 2 · Predict, then test</p>
+    <h2>Does air have mass?</h2>
+    <p class="lead">Two balloons balance on a stick. They are the same, with the same amount of air.</p>
+    <p class="instr">Guess what happens when the air is let out of balloon B.</p>
+  </div>
+  <div class="viewer wide"><svg id="beamSvg" viewBox="0 0 480 250" role="img" aria-label="Two balloons hanging from the ends of a balanced stick"></svg></div>
+  <div class="ctl" id="beamPick" role="group" aria-label="Your guess">
+    <button type="button" class="chip-btn" data-g="up">End B goes up</button>
+    <button type="button" class="chip-btn" data-g="same">It stays level</button>
+    <button type="button" class="chip-btn" data-g="down">End B goes down</button>
+  </div>
+  <div class="ctl"><button type="button" class="btn primary" id="beamGo">Let the air out of B ▶</button><button type="button" class="btn" id="beamReset">Start again</button></div>
+  <p class="stage-msg" id="beamMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> Air has <b>mass</b>. The end with more air is heavier.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+
+<!-- ============ 3 · Does air take up space? ============ -->
+<section class="card scene" id="s3" data-title="Does air take up space?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>State that matter is anything that has mass and occupies space.</p>
+    <p class="eyebrow">Scene 3 · Try it · Cup in water</p>
+    <h2>Does air take up space?</h2>
+    <p class="lead">Dry paper is stuck at the bottom of a cup. The cup looks empty.</p>
+    <p class="instr">Push the cup straight down. Then tilt it.</p>
+  </div>
+  <div class="viewer wide"><svg id="cupSvg" viewBox="0 0 480 270" role="img" aria-label="An upside-down cup with paper inside, above a tank of water"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="cupDown">Push down ▼</button><button type="button" class="btn" id="cupTilt">Tilt the cup</button><button type="button" class="btn" id="cupReset">Start again</button></div>
+  <p class="stage-msg" id="cupMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> Air <b>takes up space</b>. Water can only go in when the air gets out.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+
+<!-- ============ 4 · Shape and volume ============ -->
+<section class="card scene" id="s4" data-title="Shape and volume" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Differentiate among the three states of matter (solid, liquid, gas) in terms of shape and volume.</p>
+    <p class="eyebrow">Scene 4 · Try it · Pour lab</p>
+    <h2>Shape and volume</h2>
+    <p class="lead"><b>Volume</b> is the amount of space something takes up.</p>
+    <p class="instr">Pick a thing. Pour it into all three containers. Watch its shape and volume.</p>
+  </div>
+  <div class="ctl" role="group" aria-label="Thing"><button type="button" class="chip-btn" data-s="block" aria-pressed="true">Wooden block</button><button type="button" class="chip-btn" data-s="water" aria-pressed="false">200 mL of water</button><button type="button" class="chip-btn" data-s="gas" aria-pressed="false">A gas (coloured)</button></div>
+  <div class="ctl" role="group" aria-label="Container"><button type="button" class="chip-btn" data-c="tall" aria-pressed="true">Tall jar</button><button type="button" class="chip-btn" data-c="wide" aria-pressed="false">Wide dish</button><button type="button" class="chip-btn" data-c="box" aria-pressed="false">Big box</button></div>
+  <div class="viewer wide"><svg id="pourSvg" viewBox="0 0 540 240" role="img" aria-label="A thing inside a closed container"></svg></div>
+  <p class="stage-msg" id="pourMsg" aria-live="polite"></p>
+  <div class="scroll"><table class="data" aria-label="Shape and volume of the three states">
+    <thead><tr><th scope="col">State</th><th scope="col">Definite shape?</th><th scope="col">Definite volume?</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Solid (block)</th><td><b>Yes</b></td><td><b>Yes</b></td></tr>
+      <tr><th scope="row">Liquid (water)</th><td>No</td><td><b>Yes</b></td></tr>
+      <tr><th scope="row">Gas (air)</th><td>No</td><td>No</td></tr>
+    </tbody></table></div>
+  <div class="key"><b>Key idea.</b> Solids, liquids and gases are all matter. They differ in <b>shape</b> and <b>volume</b>.</div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+
+<!-- ============ 5 · Find the mass ============ -->
+<section class="card scene" id="s5" data-title="Find the mass" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Measure mass and volume using appropriate apparatus.</p>
+    <p class="eyebrow">Scene 5 · Measure it · Balance</p>
+    <h2>Find the mass</h2>
+    <p class="lead"><b>Mass</b> is measured with an <b>electronic balance</b>, in <b>g</b> or <b>kg</b>. 1 kg = 1000 g.</p>
+    <p class="instr">Weigh all five things. Then answer the mission.</p>
+  </div>
+  <div class="ctl" id="balBtns" role="group" aria-label="Things to weigh"></div>
+  <div class="viewer wide"><svg id="balSvg" viewBox="0 0 480 220" role="img" aria-label="An electronic balance"></svg></div>
+  <div class="bench-log" id="balLog"></div>
+  <div id="balMission" aria-live="polite"></div>
+  <div class="key"><b>Key idea.</b> Put the object on the balance and read the number <b>and</b> the unit.</div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+
+<!-- ============ 6 · Big or heavy? ============ -->
+<section class="card scene" id="s6" data-title="Big or heavy?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Measure mass and volume using appropriate apparatus.</p>
+    <p class="eyebrow">Scene 6 · Predict, then weigh</p>
+    <h2>Big or heavy?</h2>
+    <p class="lead">Does a bigger thing always have more mass?</p>
+    <p class="instr">Tap the one you think has more mass. The balances will show you.</p>
+  </div>
+  <div class="viewer wide"><svg id="bigSvg" viewBox="0 0 480 240" role="img" aria-label="Two things, each on a balance"></svg></div>
+  <div class="ctl" id="bigPick" role="group" aria-label="Which has more mass?"></div>
+  <p class="stage-msg" id="bigMsg" aria-live="polite"></p>
+  <div class="ctl"><button type="button" class="btn" id="bigNext">Next pair</button><span class="muted small" id="bigCount"></span></div>
+  <div class="key"><b>Key idea.</b> Size tells you <b>volume</b> (space). Only a balance tells you <b>mass</b>.</div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+
+<!-- ============ 7 · Find the volume ============ -->
+<section class="card scene" id="s7" data-title="Find the volume" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Measure mass and volume using appropriate apparatus.</p>
+    <p class="eyebrow">Scene 7 · Measure it · Cylinder</p>
+    <h2>Find the volume</h2>
+    <p class="lead">A <b>measuring cylinder</b> measures the volume of a liquid, in <b>mL</b>.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" role="group" aria-label="Volume activities" id="volTabs"></div>
+  <div id="volA">
+    <p class="instr">Pick the right tool for each job.</p>
+    <p class="stage-msg" id="toolAsk"></p>
+    <div class="ctl" id="toolBtns" role="group" aria-label="Tools"></div>
+    <p class="stage-msg" id="toolMsg" aria-live="polite"></p>
+  </div>
+  <div id="volB" hidden>
+    <p class="instr">Move your eye until the line of sight is flat. Then read the water.</p>
+    <div class="viewer wide"><svg id="eyeSvg" viewBox="0 0 480 270" role="img" aria-label="A measuring cylinder and an eye"></svg></div>
+    <div class="ctl" role="group" aria-label="Your eye"><button type="button" class="chip-btn" data-eye="above">Eye above</button><button type="button" class="chip-btn" data-eye="level">Eye level</button><button type="button" class="chip-btn" data-eye="below">Eye below</button></div>
+    <div class="ctl" id="readChips" role="group" aria-label="Your reading"></div>
+    <p class="stage-msg" id="readMsg" aria-live="polite"></p>
+    <div class="ctl"><button type="button" class="btn" id="readNext">Next cylinder</button></div>
+  </div>
+  <div class="key"><b>Key idea.</b> Stand the cylinder on a flat table and read with your <b>eye level</b> with the water.</div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+
+<!-- ============ Finale · Matter sprint + recap ============ -->
+<section class="card scene" id="s8" data-title="Finale: matter sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>State that matter is anything that has mass and occupies space. Differentiate among the three states of matter (solid, liquid, gas) in terms of shape and volume. Measure mass and volume using appropriate apparatus.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Matter sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid">
+    <div class="v-col"><h5>Matter</h5><ul>
+      <li>Has <b>mass</b> and <b>takes up space</b></li>
+      <li><b>Air</b> is matter too</li>
+      <li>Light, sound and shadows are not matter</li>
+      <li><b>Solid</b>: definite shape and volume</li>
+      <li><b>Liquid</b>: definite volume, no definite shape</li>
+      <li><b>Gas</b>: no definite shape or volume</li>
+    </ul></div>
+    <div class="v-col"><h5>Measuring</h5><ul>
+      <li><b>Mass</b>: electronic balance, g or kg</li>
+      <li><b>Volume of a liquid</b>: measuring cylinder, mL</li>
+      <li>Read at <b>eye level</b></li>
+      <li>Bigger does not always mean more mass</li>
+    </ul></div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions"><a class="btn primary" href="../index.html#recap">Open recap</a></div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>

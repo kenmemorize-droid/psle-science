@@ -1,0 +1,891 @@
+[
+ {
+  "id": "P4-matter-first-look.q1",
+  "title": "Which one is matter?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one of these is matter?</p>",
+  "key": "Matter has mass and takes up space.",
+  "options": [
+   {
+    "text": "The light from a lamp",
+    "mis": "MTR-12",
+    "pick": "Light fills the room, so it seems to take up space.",
+    "why": "Light has no mass and takes up no space."
+   },
+   {
+    "text": "The shadow of a chair",
+    "mis": "MTR-12",
+    "pick": "You can see its shape and size.",
+    "why": "A shadow is only where light is blocked. It has no mass."
+   },
+   {
+    "text": "The air in a room",
+    "correct": true,
+    "pick": "Ask: does it have mass and take up space?",
+    "why": "Air has mass and takes up space, even though you cannot see it."
+   },
+   {
+    "text": "The sound of a drum",
+    "mis": "MTR-12",
+    "pick": "You can hear it, so it seems to be something.",
+    "why": "Sound has no mass and takes up no space."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q2",
+  "title": "Water, air and stone",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<table class='data'><thead><tr><th scope='col'></th><th scope='col'>Thing</th></tr></thead><tbody><tr><th scope='row'>A</th><td>water in a cup</td></tr><tr><th scope='row'>B</th><td>air in a tyre</td></tr><tr><th scope='row'>C</th><td>a stone</td></tr></tbody></table><p class='q-ask'>Which of these are matter?</p>",
+  "key": "Matter has mass and takes up space, even when you cannot see it.",
+  "options": [
+   {
+    "text": "A, B and C",
+    "correct": true,
+    "pick": "Check each one for mass and space.",
+    "why": "All three have mass and take up space."
+   },
+   {
+    "text": "A and C only",
+    "mis": "MTR-10",
+    "pick": "Air cannot be seen, so it seems to be nothing.",
+    "why": "Air is matter. It has mass and takes up space."
+   },
+   {
+    "text": "C only",
+    "mis": "MTR-10",
+    "pick": "A stone is hard and easy to hold.",
+    "why": "Liquids and gases are matter too."
+   },
+   {
+    "text": "A and B only",
+    "mis": "MTR-13",
+    "pick": "Matter seems to mean things that can flow.",
+    "why": "A solid such as a stone is matter too."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q3",
+  "title": "The football",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>Ben weighs a flat football. He pumps more air into it and weighs it again.</p><p class='q-ask'>What will Ben find?</p>",
+  "key": "Air is matter, so it has mass.",
+  "options": [
+   {
+    "text": "The mass stays the same.",
+    "mis": "MTR-11",
+    "pick": "Air feels like it weighs nothing.",
+    "why": "Air has mass. More air means more mass."
+   },
+   {
+    "text": "The mass is smaller.",
+    "mis": "MTR-11",
+    "pick": "Balloons with air float about, so air seems to make things lighter.",
+    "why": "Adding air adds mass."
+   },
+   {
+    "text": "The ball has no mass now.",
+    "mis": "MTR-11",
+    "pick": "A ball full of air seems light.",
+    "why": "The ball and the air inside it both have mass."
+   },
+   {
+    "text": "The mass is greater.",
+    "correct": true,
+    "pick": "He added more of something. Is that thing matter?",
+    "why": "Air has mass, so adding air makes the mass of the ball greater."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q4",
+  "title": "A fair balance",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>Mia hangs two balloons at the two ends of a stick to show that air has mass. She lets the air out of one balloon.</p><p class='q-ask'>At the start, what must be the same?</p>",
+  "key": "In a fair test only one thing is different. Here it is whether a balloon still has its air.",
+  "options": [
+   {
+    "text": "Only the colour of the balloons",
+    "mis": "MTR-11",
+    "pick": "It is easy to see that colours match.",
+    "why": "Colour does not change the mass. Size and amount of air do."
+   },
+   {
+    "text": "The balloons and how much air is in them",
+    "correct": true,
+    "pick": "Only one thing should change.",
+    "why": "If the balloons start the same, only the air let out can tip the stick."
+   },
+   {
+    "text": "Nothing needs to be the same",
+    "mis": "MTR-11",
+    "pick": "Air seems to have no mass, so it seems not to matter.",
+    "why": "Air has mass, so the start must be the same for a fair test."
+   },
+   {
+    "text": "Only the length of the balloon strings",
+    "mis": "MTR-11",
+    "pick": "Equal strings look neat.",
+    "why": "The balloons and their air must also be the same."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q5",
+  "title": "The dry paper",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>Sam pushes dry paper to the bottom of a cup. He turns the cup upside down and pushes it straight into a tank of water. The paper stays dry.</p><p class='q-ask'>Why does the paper stay dry?</p>",
+  "key": "Air takes up space, so water cannot go where the air already is.",
+  "options": [
+   {
+    "text": "Air in the cup takes up space.",
+    "correct": true,
+    "pick": "What is inside the \"empty\" cup?",
+    "why": "The air already fills that space, so the water cannot reach the paper."
+   },
+   {
+    "text": "The cup is empty, so water stays out.",
+    "mis": "MTR-10",
+    "pick": "The cup looks empty.",
+    "why": "The cup is full of air. Air takes up space."
+   },
+   {
+    "text": "The paper pushes the water away.",
+    "mis": "MTR-10",
+    "pick": "The paper is the thing that stays dry.",
+    "why": "Paper soaks up water. It stays dry because water never reaches it."
+   },
+   {
+    "text": "Water cannot move upwards.",
+    "mis": "MTR-10",
+    "pick": "Water usually flows down.",
+    "why": "Water would go into the cup if the air could get out."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q6",
+  "title": "Juice in a bowl",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C2"
+  ],
+  "stem": "<p>Ali pours 200 mL of juice from a tall glass into a wide bowl.</p><p class='q-ask'>Which statement is correct?</p>",
+  "key": "A liquid takes the shape of its container. Its volume stays the same.",
+  "options": [
+   {
+    "text": "Its volume becomes less.",
+    "mis": "MTR-13",
+    "pick": "The level is lower in the bowl.",
+    "why": "The juice is spread wider. It is still 200 mL."
+   },
+   {
+    "text": "Its shape and volume stay the same.",
+    "mis": "MTR-13",
+    "pick": "It is still the same juice.",
+    "why": "A liquid takes the shape of its container."
+   },
+   {
+    "text": "Its shape changes. Its volume stays 200 mL.",
+    "correct": true,
+    "pick": "Was any juice added or taken away?",
+    "why": "A liquid has no definite shape but has a definite volume."
+   },
+   {
+    "text": "Its volume becomes more.",
+    "mis": "MTR-13",
+    "pick": "It covers more space in the bowl.",
+    "why": "Spreading out changes the shape, not the volume."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q7",
+  "title": "Three substances",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C2"
+  ],
+  "stem": "<table class='data'><thead><tr><th scope='col'>Substance</th><th scope='col'>Definite shape?</th><th scope='col'>Definite volume?</th></tr></thead><tbody><tr><th scope='row'>X</th><td>Yes</td><td>Yes</td></tr><tr><th scope='row'>Y</th><td>No</td><td>Yes</td></tr><tr><th scope='row'>Z</th><td>No</td><td>No</td></tr></tbody></table><p class='q-ask'>What are X, Y and Z?</p>",
+  "key": "Solid: definite shape and volume. Liquid: definite volume only. Gas: neither.",
+  "options": [
+   {
+    "text": "X liquid, Y solid, Z gas",
+    "mis": "MTR-13",
+    "pick": "X and Y both have \"Yes\" answers.",
+    "why": "A solid has a definite shape. Y does not."
+   },
+   {
+    "text": "X solid, Y gas, Z liquid",
+    "mis": "MTR-13",
+    "pick": "Gas and liquid both flow.",
+    "why": "A liquid has a definite volume, so Y is the liquid."
+   },
+   {
+    "text": "X gas, Y liquid, Z solid",
+    "mis": "MTR-13",
+    "pick": "The order of the letters looks like a pattern.",
+    "why": "A gas has no definite shape or volume, so Z is the gas."
+   },
+   {
+    "text": "X solid, Y liquid, Z gas",
+    "correct": true,
+    "pick": "Read one row at a time.",
+    "why": "Only a solid has both. A liquid has a definite volume. A gas has neither."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q8",
+  "title": "Mass of an apple",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p class='q-ask'>What should you use to find the mass of an apple?</p>",
+  "key": "Mass: electronic balance. Volume of a liquid: measuring cylinder.",
+  "options": [
+   {
+    "text": "A measuring cylinder",
+    "mis": "MTR-15",
+    "pick": "It is used to measure things in science.",
+    "why": "A measuring cylinder measures volume, not mass."
+   },
+   {
+    "text": "An electronic balance",
+    "correct": true,
+    "pick": "Mass is found by weighing.",
+    "why": "An electronic balance measures mass in g or kg."
+   },
+   {
+    "text": "A ruler",
+    "mis": "MTR-15",
+    "pick": "A bigger apple seems to have more mass.",
+    "why": "A ruler measures length, not mass."
+   },
+   {
+    "text": "A thermometer",
+    "mis": "MTR-15",
+    "pick": "It is a measuring tool.",
+    "why": "A thermometer measures temperature."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q9",
+  "title": "Which unit?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p class='q-ask'>Which is a mass?</p>",
+  "key": "g and kg are for mass. mL is for volume.",
+  "options": [
+   {
+    "text": "300 mL",
+    "mis": "MTR-15",
+    "pick": "The number is the same.",
+    "why": "mL is a unit of volume."
+   },
+   {
+    "text": "30 cm",
+    "mis": "MTR-15",
+    "pick": "It is a measurement.",
+    "why": "cm is a unit of length."
+   },
+   {
+    "text": "300 g",
+    "correct": true,
+    "pick": "Look at the unit.",
+    "why": "g (grams) is a unit of mass."
+   },
+   {
+    "text": "30 °C",
+    "mis": "MTR-15",
+    "pick": "It is a reading from a tool.",
+    "why": "°C is a unit of temperature."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q10",
+  "title": "Balloon and marble",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.C1",
+   "P4.MTR.P1"
+  ],
+  "stem": "<p>A balloon blown up with air is much bigger than a glass marble.</p><p class='q-ask'>What can you be sure of?</p>",
+  "key": "Volume is the space something takes up. Size does not tell you mass.",
+  "options": [
+   {
+    "text": "The balloon has more mass.",
+    "mis": "MTR-14",
+    "pick": "Bigger things seem heavier.",
+    "why": "Size does not tell you mass."
+   },
+   {
+    "text": "The marble takes up more space.",
+    "mis": "MTR-14",
+    "pick": "The marble feels heavier.",
+    "why": "Heavier does not mean bigger."
+   },
+   {
+    "text": "The balloon has no mass.",
+    "mis": "MTR-11",
+    "pick": "Balloons seem to float.",
+    "why": "The balloon and its air both have mass."
+   },
+   {
+    "text": "The balloon takes up more space.",
+    "correct": true,
+    "pick": "What does size tell you?",
+    "why": "Bigger means more volume. To compare mass you need a balance."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q11",
+  "title": "Three boxes",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p>Three boxes and their readings:</p><table class='data'><thead><tr><th scope='col'>Box</th><th scope='col'>Size</th><th scope='col'>Mass</th></tr></thead><tbody><tr><th scope='row'>P</th><td>small</td><td>900 g</td></tr><tr><th scope='row'>Q</th><td>big</td><td>200 g</td></tr><tr><th scope='row'>R</th><td>middle</td><td>500 g</td></tr></tbody></table><p class='q-ask'>Which box has the greatest mass?</p>",
+  "key": "Read the mass on the balance, not the size.",
+  "options": [
+   {
+    "text": "P",
+    "correct": true,
+    "pick": "Compare the mass column.",
+    "why": "900 g is the greatest mass, even though P is small."
+   },
+   {
+    "text": "Q",
+    "mis": "MTR-14",
+    "pick": "Q is the biggest box.",
+    "why": "Q is biggest but has the smallest mass."
+   },
+   {
+    "text": "R",
+    "mis": "MTR-14",
+    "pick": "R is in the middle of both.",
+    "why": "900 g is more than 500 g."
+   },
+   {
+    "text": "All the same",
+    "mis": "MTR-14",
+    "pick": "They are all boxes.",
+    "why": "Their readings are different."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.q12",
+  "title": "Volume of milk",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p class='q-ask'>How should you read the volume of milk in a measuring cylinder?</p>",
+  "key": "Put the cylinder on a flat table and read with your eye level with the milk.",
+  "options": [
+   {
+    "text": "Looking down from above",
+    "mis": "MTR-15",
+    "pick": "It is easy to look down.",
+    "why": "From above, the reading looks wrong."
+   },
+   {
+    "text": "With your eye level with the top of the milk",
+    "correct": true,
+    "pick": "Where must your eye be to line it up?",
+    "why": "At eye level, the milk lines up with the correct mark."
+   },
+   {
+    "text": "Looking up from below",
+    "mis": "MTR-15",
+    "pick": "The marks are easy to see from below.",
+    "why": "From below, the reading looks wrong."
+   },
+   {
+    "text": "Holding the cylinder tilted",
+    "mis": "MTR-15",
+    "pick": "Tilting brings it closer to your eye.",
+    "why": "The cylinder must stand upright on a flat surface."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r1",
+  "title": "The empty bottle",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>A bottle has nothing you can see inside it.</p><p class='q-ask'>What is true?</p>",
+  "key": "Air is matter and fills an \"empty\" bottle.",
+  "options": [
+   {
+    "text": "It has nothing in it at all.",
+    "mis": "MTR-10",
+    "pick": "It looks empty.",
+    "why": "It is full of air."
+   },
+   {
+    "text": "It is full of air, which takes up space.",
+    "correct": true,
+    "pick": "What fills a bottle you call empty?",
+    "why": "Air is all around us and fills the bottle."
+   },
+   {
+    "text": "It has air, but air takes up no space.",
+    "mis": "MTR-10",
+    "pick": "Air seems too thin to fill anything.",
+    "why": "Air is matter, so it takes up space."
+   },
+   {
+    "text": "It has no matter until water is added.",
+    "mis": "MTR-10",
+    "pick": "Water is easy to see.",
+    "why": "The air inside is already matter."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r2",
+  "title": "Funnel and bottle",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>A funnel fits tightly in the mouth of a bottle, with no gap. Water poured into the funnel goes in very slowly or stops.</p><p class='q-ask'>Why?</p>",
+  "key": "Air takes up space. It must get out before water can go in.",
+  "options": [
+   {
+    "text": "The bottle is empty, so water waits.",
+    "mis": "MTR-10",
+    "pick": "The bottle looks empty.",
+    "why": "It is full of air."
+   },
+   {
+    "text": "Water does not like funnels.",
+    "mis": "MTR-10",
+    "pick": "The funnel seems to be the cause.",
+    "why": "Water flows through a funnel when the air can get out."
+   },
+   {
+    "text": "Air has no space, so it blocks nothing.",
+    "mis": "MTR-10",
+    "pick": "Air cannot be seen.",
+    "why": "Air takes up space."
+   },
+   {
+    "text": "The air in the bottle takes up space.",
+    "correct": true,
+    "pick": "What is already in the bottle?",
+    "why": "With no way out, the air stays in that space."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r3",
+  "title": "Two bags",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>Two bags are the same. One is filled with air and sealed. One is flat with no air.</p><p class='q-ask'>Which statement is correct?</p>",
+  "key": "Air has mass.",
+  "options": [
+   {
+    "text": "The bag with air has more mass.",
+    "correct": true,
+    "pick": "What extra thing does one bag have?",
+    "why": "It has the bag and the air, and air has mass."
+   },
+   {
+    "text": "Both have the same mass.",
+    "mis": "MTR-11",
+    "pick": "Air seems to weigh nothing.",
+    "why": "Air has mass."
+   },
+   {
+    "text": "The flat bag has more mass.",
+    "mis": "MTR-11",
+    "pick": "A puffy bag looks light.",
+    "why": "The puffy bag holds extra matter: air."
+   },
+   {
+    "text": "The bag with air has no mass.",
+    "mis": "MTR-11",
+    "pick": "It might bounce and float about.",
+    "why": "Both the bag and the air have mass."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r4",
+  "title": "Letting air out",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>A ball full of air is weighed. Some air is let out and it is weighed again.</p><p class='q-ask'>What happens to the reading?</p>",
+  "key": "Air has mass, so less air means less mass.",
+  "options": [
+   {
+    "text": "It stays the same.",
+    "mis": "MTR-11",
+    "pick": "Air seems to have no mass.",
+    "why": "Air has mass."
+   },
+   {
+    "text": "It becomes greater.",
+    "mis": "MTR-11",
+    "pick": "A soft ball looks heavy and saggy.",
+    "why": "Nothing was added."
+   },
+   {
+    "text": "It becomes smaller.",
+    "correct": true,
+    "pick": "Something with mass left the ball.",
+    "why": "Less air in the ball means less mass."
+   },
+   {
+    "text": "It becomes 0 g.",
+    "mis": "MTR-11",
+    "pick": "Without air the ball seems to be nothing.",
+    "why": "The ball itself still has mass."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r5",
+  "title": "In the dark room",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p>In a room there is a torch, a chair and the light from the torch. The chair makes a shadow.</p><p class='q-ask'>Which of these are matter?</p>",
+  "key": "Light and shadows have no mass and take up no space.",
+  "options": [
+   {
+    "text": "The torch, the chair and the light",
+    "mis": "MTR-12",
+    "pick": "Light fills the room.",
+    "why": "Light has no mass and takes up no space."
+   },
+   {
+    "text": "The chair and the shadow",
+    "mis": "MTR-12",
+    "pick": "The shadow has a shape.",
+    "why": "A shadow is not matter."
+   },
+   {
+    "text": "All four",
+    "mis": "MTR-12",
+    "pick": "You can see all of them.",
+    "why": "Seeing something does not make it matter."
+   },
+   {
+    "text": "The torch and the chair only",
+    "correct": true,
+    "pick": "Which ones have mass and take up space?",
+    "why": "The torch and chair are matter."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r6",
+  "title": "At the concert",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one is NOT matter?</p>",
+  "key": "Matter has mass and takes up space.",
+  "options": [
+   {
+    "text": "The drum",
+    "mis": "MTR-12",
+    "pick": "It makes the sound.",
+    "why": "The drum has mass and takes up space."
+   },
+   {
+    "text": "The music you hear",
+    "correct": true,
+    "pick": "Which one has no mass?",
+    "why": "Music is sound. Sound has no mass and takes up no space."
+   },
+   {
+    "text": "The air in the hall",
+    "mis": "MTR-10",
+    "pick": "Air cannot be seen.",
+    "why": "Air is matter."
+   },
+   {
+    "text": "The water in a bottle",
+    "mis": "MTR-13",
+    "pick": "Water has no shape of its own.",
+    "why": "Water is a liquid, and liquids are matter."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r7",
+  "title": "Stone in a new box",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C2"
+  ],
+  "stem": "<p>A stone is moved from a small box into a big box.</p><p class='q-ask'>What happens to the stone?</p>",
+  "key": "A solid has a definite shape and volume.",
+  "options": [
+   {
+    "text": "Its shape and volume stay the same.",
+    "correct": true,
+    "pick": "Is a stone a solid, liquid or gas?",
+    "why": "A solid keeps its own shape and volume."
+   },
+   {
+    "text": "It takes the shape of the big box.",
+    "mis": "MTR-13",
+    "pick": "Things poured into boxes do that.",
+    "why": "Liquids and gases do that. A stone is a solid."
+   },
+   {
+    "text": "Its volume becomes bigger.",
+    "mis": "MTR-13",
+    "pick": "The box is bigger.",
+    "why": "The stone does not grow."
+   },
+   {
+    "text": "Its shape stays but its volume changes.",
+    "mis": "MTR-13",
+    "pick": "The space around it changed.",
+    "why": "Its own volume is the same."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r8",
+  "title": "Gas in a box",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.C2"
+  ],
+  "stem": "<p>A coloured gas is let out in one corner of a closed box.</p><p class='q-ask'>After some time, where is the gas?</p>",
+  "key": "A gas fills its whole container.",
+  "options": [
+   {
+    "text": "Lying at the bottom like water",
+    "mis": "MTR-13",
+    "pick": "Liquids settle at the bottom.",
+    "why": "A gas is not a liquid. It fills the box."
+   },
+   {
+    "text": "Still in the same corner",
+    "mis": "MTR-13",
+    "pick": "Nothing pushed it.",
+    "why": "A gas does not keep a shape or place."
+   },
+   {
+    "text": "Spread through the whole box",
+    "correct": true,
+    "pick": "Does a gas have a definite shape or volume?",
+    "why": "A gas has neither, so it fills the box."
+   },
+   {
+    "text": "Gone",
+    "mis": "MTR-10",
+    "pick": "It is harder to see.",
+    "why": "The gas is still there. It has spread out."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r9",
+  "title": "Sponge and iron ball",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p>A big sponge is 20 g. A small iron ball is 500 g.</p><p class='q-ask'>Which statement is correct?</p>",
+  "key": "Size does not tell you mass.",
+  "options": [
+   {
+    "text": "The sponge has more mass as it is bigger.",
+    "mis": "MTR-14",
+    "pick": "Big things seem heavier.",
+    "why": "The readings show the ball has more mass."
+   },
+   {
+    "text": "The small ball has more mass.",
+    "correct": true,
+    "pick": "Compare the readings.",
+    "why": "500 g is more than 20 g."
+   },
+   {
+    "text": "The ball takes up more space.",
+    "mis": "MTR-14",
+    "pick": "It is heavier.",
+    "why": "The sponge is bigger, so it takes up more space."
+   },
+   {
+    "text": "They have the same mass.",
+    "mis": "MTR-14",
+    "pick": "Big and light may seem to balance small and heavy.",
+    "why": "20 g and 500 g are different."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r10",
+  "title": "Same size, two blocks",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p>Two blocks are the same size. Block A is 40 g and Block B is 90 g.</p><p class='q-ask'>Which statement is correct?</p>",
+  "key": "Volume is space taken up. Mass is read on a balance.",
+  "options": [
+   {
+    "text": "They take up the same space, but B has more mass.",
+    "correct": true,
+    "pick": "Size tells volume. The balance tells mass.",
+    "why": "Same size means same volume. 90 g is more than 40 g."
+   },
+   {
+    "text": "They must have the same mass.",
+    "mis": "MTR-14",
+    "pick": "They are the same size.",
+    "why": "The readings are different."
+   },
+   {
+    "text": "B takes up more space.",
+    "mis": "MTR-14",
+    "pick": "B is heavier.",
+    "why": "They are the same size."
+   },
+   {
+    "text": "A has more mass.",
+    "mis": "MTR-14",
+    "pick": "40 might look like the bigger reading.",
+    "why": "90 g is more than 40 g."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r11",
+  "title": "Volume of juice",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<p class='q-ask'>What should you use to measure the volume of some juice?</p>",
+  "key": "A measuring cylinder measures the volume of a liquid.",
+  "options": [
+   {
+    "text": "An electronic balance",
+    "mis": "MTR-15",
+    "pick": "It is a science measuring tool.",
+    "why": "A balance measures mass."
+   },
+   {
+    "text": "A ruler",
+    "mis": "MTR-15",
+    "pick": "You could measure how high the juice is.",
+    "why": "A ruler measures length."
+   },
+   {
+    "text": "A thermometer",
+    "mis": "MTR-15",
+    "pick": "It goes into liquids.",
+    "why": "It measures temperature."
+   },
+   {
+    "text": "A measuring cylinder",
+    "correct": true,
+    "pick": "Which tool has mL marks?",
+    "why": "It measures the volume of a liquid in mL."
+   }
+  ]
+ },
+ {
+  "id": "P4-matter-first-look.r12",
+  "title": "Reading the balance",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.MTR.P1"
+  ],
+  "stem": "<table class='data'><thead><tr><th scope='col'>Object</th><th scope='col'>Balance reading</th></tr></thead><tbody><tr><th scope='row'>key</th><td>15 g</td></tr><tr><th scope='row'>book</th><td>400 g</td></tr><tr><th scope='row'>bag of rice</th><td>2 kg</td></tr></tbody></table><p class='q-ask'>Which object has the greatest mass?</p>",
+  "key": "1 kg is 1000 g.",
+  "options": [
+   {
+    "text": "The book",
+    "mis": "MTR-15",
+    "pick": "400 is a bigger number than 2.",
+    "why": "2 kg is 2000 g. Check the units."
+   },
+   {
+    "text": "The key",
+    "mis": "MTR-15",
+    "pick": "Metal seems heavy.",
+    "why": "15 g is the smallest reading."
+   },
+   {
+    "text": "The bag of rice",
+    "correct": true,
+    "pick": "Change kg to g before comparing.",
+    "why": "2 kg is 2000 g, which is more than 400 g."
+   },
+   {
+    "text": "All the same",
+    "mis": "MTR-15",
+    "pick": "They are all on a balance.",
+    "why": "The readings are different."
+   }
+  ]
+ }
+]

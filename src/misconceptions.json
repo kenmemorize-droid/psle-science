@@ -1240,6 +1240,54 @@
    "label": "Leaves out a part of the electrical method",
    "fix": "The electrical method needs an iron nail, wire coiled around it, and a battery joined to both ends of the wire. If one part is missing, the nail does not become a magnet.",
    "learn": "P3-magnets-first-look.html#s5"
+  },
+  {
+   "id": "MTR-10",
+   "topic": "MTR",
+   "lo": "P4.MTR.C1",
+   "label": "Thinks air is nothing, so it does not count or take up space",
+   "fix": "Air is matter. It takes up space, even in a cup or bottle that looks empty.",
+   "learn": "P4-matter-first-look.html#s3"
+  },
+  {
+   "id": "MTR-11",
+   "topic": "MTR",
+   "lo": "P4.MTR.C1",
+   "label": "Thinks air has no mass",
+   "fix": "Air is matter, so it has mass. More air means more mass.",
+   "learn": "P4-matter-first-look.html#s2"
+  },
+  {
+   "id": "MTR-12",
+   "topic": "MTR",
+   "lo": "P4.MTR.C1",
+   "label": "Thinks light, sound or a shadow is matter",
+   "fix": "Matter has mass and takes up space. Light, sound and shadows do not.",
+   "learn": "P4-matter-first-look.html#s1"
+  },
+  {
+   "id": "MTR-13",
+   "topic": "MTR",
+   "lo": "P4.MTR.C2",
+   "label": "Mixes up which states have a definite shape or volume",
+   "fix": "Solid: definite shape and volume. Liquid: definite volume only. Gas: neither.",
+   "learn": "P4-matter-first-look.html#s4"
+  },
+  {
+   "id": "MTR-14",
+   "topic": "MTR",
+   "lo": "P4.MTR.P1",
+   "label": "Thinks a bigger object must have more mass",
+   "fix": "Size shows how much space something takes up. Use a balance to find its mass.",
+   "learn": "P4-matter-first-look.html#s6"
+  },
+  {
+   "id": "MTR-15",
+   "topic": "MTR",
+   "lo": "P4.MTR.P1",
+   "label": "Uses the wrong tool or unit, or reads it wrongly",
+   "fix": "Mass: electronic balance, g or kg. Liquid volume: measuring cylinder, mL, read at eye level.",
+   "learn": "P4-matter-first-look.html#s7"
   }
  ]
 }
