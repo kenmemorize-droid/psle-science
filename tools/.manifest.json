@@ -1,11 +1,11 @@
 {
  "01-diversity/P3-materials-strong-vs-flexible.html": "1aca4cc41c929bb41cff7d5ce199c08876699f9bf5193a0ce867b762f584ac9a",
- "index.html": "55f0f4384b2f05f74cccfaac559f3cc555c270a1c12c235360298bca4711e467",
+ "index.html": "4f37fa4d4e561a0e036791e46bb24034d8404ffc2c5bac03a1161591496b3b1d",
  "assets/_theme.css": "f1a9bcf31306ad57a54741612e89828cc1346be4e685e8649bebeed82775a5ad",
  "01-diversity/P3-materials-match-part-to-property.html": "4f52c44d4960923a1ab66b55046187bb2c4b3d6f6ea192f12faf588c00ce0654",
  "01-diversity/P3-materials-waterproof-vs-absorbent.html": "75d56a63e3fd5f65db944b0073e8faf1d0cbd3956576002e499468f0c99c5946",
  "04-interactions/P3-magnets-compass-needle.html": "26a4454b30f74b4bc6052722858ef90c1a19fa07fce6d840c3c332fd8fb5a66a",
- "04-interactions/P3-magnets-magnet-vs-magnetic-material.html": "e92cb9d1293547719a24a1ca3503e461ae0ed2140807509116c7967d0b67284e",
+ "04-interactions/P3-magnets-magnet-vs-magnetic-material.html": "94e83eaf3796ffc916492401889d6370930a2230e417eb5a633be81d8ad877b9",
  "02-cycles/P4-matter-air-occupies-space.html": "18beb7d7d47068e0e7afceaebd1867a12e0350a976a4ddf131098524fdc45c25",
  "05-energy/P4-light-shadow-length.html": "70c5c857ecff76efb6c5a65ae211fb16cac2ca2944254a6a33b484acf116edc0",
  "03-systems/P4-digestive-system-food-journey.html": "d4b40b70721bd568add7064c79d0cc79a46463404adedfb153311a70341076c4",
@@ -15,7 +15,7 @@
  "03-systems/P4-plant-parts.html": "a31fcd4ce80667eb4d6168ad128e5449f768cb7d61ccbb669774497b9f4b7730",
  "03-systems/P4-digestive-system.html": "83687e5578fa8742ae5b41f3066de4d7495ed1e765207148eafd63bc60a12f39",
  "01-diversity/P3-materials.html": "eb08e75858a9c2d78456eb0b25c23d1f32768785cd0ab0e8d319b5e6b3bb5bae",
- "04-interactions/P3-magnets.html": "e78d10878946f842e628d61f25539caabdc2f5084523cda2e45834b367f1fabd",
+ "04-interactions/P3-magnets.html": "77cb226725eeb2ad198a27a4a89d1ec8a9968330cd510f6f8319ec99528fbbbd",
  "01-diversity/P3-living-things.html": "8a0489eafd151b70ebc85dde09a034a63acf595a341f39d2bdaad41f399cd7d1",
  "02-cycles/P3-life-cycles.html": "fb82b1dc5c7556a1df73cbc3a9fa45cd8249c1597731441609c9bb350d7e7c2e",
  "01-diversity/P3-living-things-fungi-on-feet.html": "03c51793403a2315ff718b231570e8ff5f75e0dac029d90bdd5038ca2172128e",
@@ -30,5 +30,6 @@
  "04-interactions/P3-magnets-stroke-poles.html": "ae6bc7a573a5f51161585eec18d2e1279126462ad716c3cb603ca1ff2a55a721",
  "01-diversity/P3-living-things-first-look.html": "c9d2a91f94440067191a9ba33f55799fe08e16f0b7ee46ba0fb35c721c68a34c",
  "01-diversity/P3-materials-first-look.html": "4b928901bbde2a7e5947594d40d7db27ea9c3e968322ddb37bf306b35a4dba48",
- "02-cycles/P3-life-cycles-first-look.html": "385dce8d441fec13aa6f8016097fe8e855defd233611ee17c5619fe2a493e65a"
+ "02-cycles/P3-life-cycles-first-look.html": "385dce8d441fec13aa6f8016097fe8e855defd233611ee17c5619fe2a493e65a",
+ "04-interactions/P3-magnets-first-look.html": "f12c562227f80e7842b8d76ece762641274ba9db4859d0a2714a33c0d983c3a8"
 }

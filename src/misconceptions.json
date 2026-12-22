@@ -1216,6 +1216,30 @@
    "label": "Does not link stagnant water to the mosquito's life cycle",
    "fix": "A mosquito lays its eggs on stagnant water. The larva and the pupa live in the water. Removing the water stops the young from becoming adults, so the life cycle is broken.",
    "learn": "P3-life-cycles-first-look.html#s7"
+  },
+  {
+   "id": "MAG-24",
+   "topic": "MAG",
+   "lo": "P3.MAG.C3",
+   "label": "Mixes up what the magnet does in an everyday object",
+   "fix": "Ask what the object needs. To hold something shut or lift it, the magnet attracts a magnetic material. To make something float, two magnets repel. To show a direction, a magnet turns freely and rests North-South.",
+   "learn": "P3-magnets-first-look.html#s6"
+  },
+  {
+   "id": "MAG-25",
+   "topic": "MAG",
+   "lo": "P3.MAG.P1",
+   "label": "Thinks anything attracted by a magnet must be a magnet",
+   "fix": "A magnet attracts other magnets and also magnetic materials such as iron and steel. Only a magnet can be repelled. To prove that a bar is a magnet, look for one end that is repelled.",
+   "learn": "P3-magnets-first-look.html#s7"
+  },
+  {
+   "id": "MAG-26",
+   "topic": "MAG",
+   "lo": "P3.MAG.P2",
+   "label": "Leaves out a part of the electrical method",
+   "fix": "The electrical method needs an iron nail, wire coiled around it, and a battery joined to both ends of the wire. If one part is missing, the nail does not become a magnet.",
+   "learn": "P3-magnets-first-look.html#s5"
   }
  ]
 }

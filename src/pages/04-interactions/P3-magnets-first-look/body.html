@@ -1,0 +1,250 @@
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<!-- ============ 1 · Push or pull ============ -->
+<section class="card scene" id="s1" data-title="Push or pull?">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise that a magnet can exert a push or a pull.</p>
+    <p class="eyebrow">Scene 1 · Try it · Magnet car</p>
+    <h2>Push or pull?</h2>
+    <p class="lead">The toy car carries a magnet. You hold another magnet.</p>
+    <p class="instr">Slide your magnet towards the car. Then flip your magnet and try again.</p>
+  </div>
+  <div class="viewer wide"><svg id="carSvg" class="dragx" viewBox="0 0 640 220" role="img" aria-label="A hand magnet beside a toy car that carries a magnet"></svg></div>
+  <div class="ctl" role="group" aria-label="Move your magnet">
+    <button type="button" class="btn" id="carL" aria-label="Move my magnet left">◀ Left</button>
+    <button type="button" class="btn" id="carR" aria-label="Move my magnet right">Right ▶</button>
+    <button type="button" class="btn primary" id="carFlip">Flip my magnet</button>
+    <button type="button" class="btn" id="carReset">Start again</button>
+  </div>
+  <ul class="tasks" id="carTasks"></ul>
+  <p class="stage-msg" id="carMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> A magnet can <b>push</b> or <b>pull</b>. It can do this without touching.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+
+<!-- ============ 2 · What does a magnet attract ============ -->
+<section class="card scene" id="s2" data-title="What does a magnet attract?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Magnets attract magnetic materials. Compare non-magnetic materials and magnetic materials.</p>
+    <p class="eyebrow">Scene 2 · Predict, then test</p>
+    <h2>What does a magnet attract?</h2>
+    <p class="lead"><b>Attract</b> means pull closer.</p>
+    <p class="instr">Tap every object you think the magnet will attract. Then start the belt.</p>
+  </div>
+  <div class="tiles" id="beltTiles" role="group" aria-label="Ten objects"></div>
+  <div class="ctl"><button type="button" class="btn primary" id="beltGo">Start the belt ▶</button><span class="muted small" id="beltCount"></span></div>
+  <div class="viewer wide"><svg id="beltSvg" viewBox="0 0 480 250" role="img" aria-label="Objects on a moving belt pass under a big magnet"></svg></div>
+  <div id="beltMsg" aria-live="polite"></div>
+  <div class="recap-grid">
+    <div class="v-col"><h5>Magnetic materials</h5><ul><li>A magnet attracts them.</li><li><b>Iron</b> and <b>steel</b></li></ul></div>
+    <div class="v-col"><h5>Non-magnetic materials</h5><ul><li>A magnet does not attract them.</li><li>Wood, plastic, glass, rubber, <b>aluminium</b>, <b>copper</b></li></ul></div>
+  </div>
+  <div class="key"><b>Key idea.</b> Not every metal is magnetic. Iron and steel are. Magnets can be made of iron or steel too.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+
+<!-- ============ 3 · Two poles ============ -->
+<section class="card scene" id="s3" data-title="Two poles" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Magnets have two poles. Unlike poles attract and like poles repel.</p>
+    <p class="eyebrow">Scene 3 · Try it · Pole lab</p>
+    <h2>Two poles</h2>
+    <p class="lead">Every magnet has two poles: a <b>North pole (N)</b> and a <b>South pole (S)</b>. <b>Repel</b> means push away.</p>
+  </div>
+  <div class="lab-tabs" role="group" aria-label="Pole activities" id="poleTabs"></div>
+  <div id="poleA">
+    <p class="instr">Test all four pairs. Flip a magnet, then bring them together.</p>
+    <div class="viewer wide"><svg id="poleSvg" viewBox="0 0 480 170" role="img" aria-label="Two bar magnets"></svg></div>
+    <div class="ctl">
+      <button type="button" class="btn" id="flipA">Flip A</button>
+      <button type="button" class="btn" id="flipB">Flip B</button>
+      <button type="button" class="btn primary" id="bring">Bring together ▶</button>
+    </div>
+    <div class="pairs" id="polePairs"></div>
+    <p class="stage-msg" id="poleMsg" aria-live="polite"></p>
+  </div>
+  <div id="poleB" hidden>
+    <p class="instr">Make both loose rings float. Flip the rings, then drop them on the stick.</p>
+    <div class="viewer wide"><svg id="ringSvg" viewBox="0 0 480 290" role="img" aria-label="Three ring magnets and a stick"></svg></div>
+    <div class="ctl">
+      <button type="button" class="btn" id="flipR3">Flip top ring</button>
+      <button type="button" class="btn" id="flipR2">Flip middle ring</button>
+      <button type="button" class="btn primary" id="dropR">Drop them ▼</button>
+    </div>
+    <div id="ringMsg" aria-live="polite"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> <b>Unlike poles attract</b>: N and S. <b>Like poles repel</b>: N and N, or S and S.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+
+<!-- ============ 4 · North-South ============ -->
+<section class="card scene" id="s4" data-title="Which way does it point?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>A freely suspended bar magnet comes to rest pointing in a North-South direction.</p>
+    <p class="eyebrow">Scene 4 · Observe · Hang and spin</p>
+    <h2>Which way does it point?</h2>
+    <p class="lead"><b>Freely suspended</b> means hung up so that it can turn easily.</p>
+  </div>
+  <div class="lab-tabs" role="group" aria-label="North-South activities" id="nsTabs"></div>
+  <div id="nsA">
+    <p class="instr">Spin the bar magnet three times. Then spin the steel bar.</p>
+    <div class="viewer wide"><svg id="spinSvg" viewBox="0 0 480 306" role="img" aria-label="A bar hanging from a thread, and the same bar seen from above"></svg></div>
+    <div class="ctl">
+      <button type="button" class="chip-btn" data-bar="mag" aria-pressed="true">Bar magnet</button>
+      <button type="button" class="chip-btn" data-bar="steel" aria-pressed="false">Steel bar, not a magnet</button>
+      <button type="button" class="btn primary" id="spinGo">Spin it ↻</button>
+    </div>
+    <div class="bench-log" id="spinLog"></div>
+    <p class="stage-msg" id="spinMsg" aria-live="polite"></p>
+  </div>
+  <div id="nsB" hidden>
+    <p class="lead">A <b>compass</b> has a small magnet inside, called the needle. The needle is free to turn.</p>
+    <p class="instr" id="walkAsk"></p>
+    <div class="viewer wide"><svg id="walkSvg" viewBox="0 0 480 330" role="img" aria-label="A park with four places around you, and a compass in the middle"></svg></div>
+    <div class="ctl four" id="walkBtns" role="group" aria-label="Places"></div>
+    <div id="walkMsg" aria-live="polite"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> A magnet that hangs freely comes to rest pointing <b>North-South</b>. Its N pole points north.</div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+
+<!-- ============ 5 · Make a magnet ============ -->
+<section class="card scene" id="s5" data-title="Make a magnet" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Make a magnet by the stroke method and the electrical method.</p>
+    <p class="eyebrow">Scene 5 · Make it · Magnet workshop</p>
+    <h2>Make a magnet</h2>
+    <p class="lead">Iron and steel can be made into magnets. There are two ways.</p>
+  </div>
+  <div class="lab-tabs" role="group" aria-label="Two methods" id="makeTabs"></div>
+  <div id="mkA">
+    <p class="instr">Drag the magnet along the bar, from one end to the other. Lift it, go back to the start and stroke again.</p>
+    <div class="ctl" role="group" aria-label="What to stroke" id="strokeObj"></div>
+    <div class="viewer wide"><svg id="strokeSvg" class="dragx" viewBox="0 0 480 280" role="img" aria-label="A magnet stroking a bar, with steel paper clips below"></svg></div>
+    <div class="ctl">
+      <button type="button" class="btn primary" id="stR">Stroke once →</button>
+      <button type="button" class="btn" id="stL">← Stroke back</button>
+      <button type="button" class="btn" id="stFlip">Use the other pole</button>
+      <button type="button" class="btn" id="stNew">New bar</button>
+    </div>
+    <p class="stage-msg" id="strokeMsg" aria-live="polite"></p>
+    <ul class="tasks" id="strokeTasks"></ul>
+    <div class="key"><b>Stroke method.</b> Stroke an iron or steel bar <b>many times</b>, in the <b>same direction</b>, with the <b>same pole</b>.</div>
+  </div>
+  <div id="mkB" hidden>
+    <p class="instr">Build it: add coils of wire, add a battery, then switch on.</p>
+    <div class="ctl" role="group" aria-label="Coils of wire"><span class="g-lab">Coils of wire</span><span id="emCoils" class="ctl tight"></span></div>
+    <div class="ctl" role="group" aria-label="Batteries"><span class="g-lab">Batteries</span><span id="emBatt" class="ctl tight"></span></div>
+    <div class="viewer wide"><svg id="emSvg" viewBox="0 0 480 280" role="img" aria-label="An iron nail, wire, batteries and a switch"></svg></div>
+    <div class="ctl"><button type="button" class="btn primary" id="emGo">Switch on</button></div>
+    <div id="emMsg" aria-live="polite"></div>
+    <div class="bench-log" id="emLog"></div>
+    <div class="key"><b>Electrical method.</b> Coil wire around an <b>iron nail</b>. Join both ends of the wire to a <b>battery</b>. The nail becomes a magnet.</div>
+    <div class="note"><b>Fair test.</b> Does the number of coils matter? Change only the coils. Keep the batteries the same.</div>
+    <div class="note"><b>Stay safe.</b> Try this only with an adult. Use a battery, never a wall socket. The wire can get hot, so switch off quickly.</div>
+  </div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+
+<!-- ============ 6 · Magnets around us ============ -->
+<section class="card scene" id="s6" data-title="Magnets around us" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise uses of magnets in everyday objects.</p>
+    <p class="eyebrow">Scene 6 · Learn · Look inside</p>
+    <h2>Magnets around us</h2>
+    <p class="lead">You now know three things a magnet can do. Everyday objects use them.</p>
+    <p class="instr">Tap an object. Choose what its magnet does. Then watch it work.</p>
+  </div>
+  <div class="use-grid" id="useBtns" role="group" aria-label="Six objects that use magnets"></div>
+  <div class="box" id="usePanel" aria-live="polite"><p class="muted">Tap an object to begin.</p></div>
+  <p class="stage-msg" id="useSeen"></p>
+  <div class="key"><b>Key idea.</b> Magnets are useful because they attract magnetic materials, repel other magnets, and point North-South.</div>
+  <div class="note"><b>At home.</b> <span class="instr">Find three things that use a magnet.</span> Never put a magnet in your mouth.</div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+
+<!-- ============ 7 · Mystery bars ============ -->
+<section class="card scene" id="s7" data-title="Mystery bars" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare magnets, non-magnetic materials and magnetic materials.</p>
+    <p class="eyebrow">Scene 7 · Mystery case</p>
+    <h2>Mystery bars</h2>
+    <p class="lead">Six bars are wrapped in paper. Each one is a magnet, a magnetic material or a non-magnetic material.</p>
+    <p class="instr">Pick a bar. Test its ends with your magnet. Choose an answer when your tests prove it.</p>
+  </div>
+  <div class="case-specs" id="mysCases" role="group" aria-label="Bars"></div>
+  <div class="viewer wide"><svg id="mysSvg" viewBox="0 0 480 170" role="img" aria-label="Your magnet and a wrapped bar"></svg></div>
+  <div class="ctl four" id="mysTests" role="group" aria-label="Tests"></div>
+  <h4 class="mini mys-h">Your evidence</h4>
+  <ul class="ev" id="mysEv"></ul>
+  <h4 class="mini mys-h">What is the bar?</h4>
+  <div class="verdicts" id="mysCands" role="group" aria-label="Answers"></div>
+  <div id="mysMsg" aria-live="polite"></div>
+  <div class="case-score" id="mysScore"></div>
+  <div class="scroll"><table class="data tri" aria-label="How to tell the three groups apart">
+    <thead><tr><th scope="col">Bring the N pole near</th><th scope="col">One end</th><th scope="col">Other end</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Magnet</th><td>attracts</td><td><b>repels</b></td></tr>
+      <tr><th scope="row">Magnetic material</th><td>attracts</td><td>attracts</td></tr>
+      <tr><th scope="row">Non-magnetic material</th><td>nothing</td><td>nothing</td></tr>
+    </tbody></table></div>
+  <div class="key"><b>Key idea.</b> Only a magnet can be <b>repelled</b> by another magnet. Attract is not enough to prove that something is a magnet.</div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+
+<!-- ============ Finale · Magnet sprint + recap ============ -->
+<section class="card scene" id="s8" data-title="Finale: magnet sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Compare magnets, non-magnetic materials and magnetic materials.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Magnet sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid">
+    <div class="v-col">
+      <h5>What magnets do</h5>
+      <ul>
+        <li>They push or pull without touching</li>
+        <li>They have two poles, <b>N</b> and <b>S</b></li>
+        <li><b>Unlike poles attract. Like poles repel</b></li>
+        <li>Hung freely, they rest pointing <b>North-South</b></li>
+        <li>They attract <b>iron</b> and <b>steel</b>, not every metal</li>
+      </ul>
+    </div>
+    <div class="v-col">
+      <h5>Making and testing</h5>
+      <ul>
+        <li><b>Stroke method</b>: many times, same direction, same pole</li>
+        <li><b>Electrical method</b>: iron nail, coil of wire, battery</li>
+        <li><b>Magnet</b>: one end is repelled</li>
+        <li><b>Magnetic material</b>: both ends are attracted</li>
+        <li><b>Non-magnetic material</b>: nothing happens</li>
+      </ul>
+    </div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions">
+    <a class="btn primary" href="P3-magnets.html">Next: the full Magnets page</a>
+    <a class="btn" href="P3-magnets-magnet-vs-magnetic-material.html">More mystery objects</a>
+    <a class="btn" href="../index.html#recap">Open recap</a>
+  </div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>

@@ -1,0 +1,712 @@
+[
+ {
+  "id": "P3-magnets-first-look.q1",
+  "title": "The toy car",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C1"
+  ],
+  "stem": "<p>A toy car has a magnet on it. Mei brings another magnet near. The car rolls away before the magnets touch.</p><p class='q-ask'>What does this show?</p>",
+  "key": "A magnet can push or pull, and it can do this without touching.",
+  "options": [
+   {
+    "text": "The two magnets must have touched first.",
+    "mis": "MAG-10",
+    "pick": "Most pushes need a touch.",
+    "why": "The car moved before they touched. A magnet can push without touching."
+   },
+   {
+    "text": "A magnet can push without touching.",
+    "correct": true,
+    "pick": "The car moved away, and nothing touched it.",
+    "why": "The magnets pushed each other apart across the gap."
+   },
+   {
+    "text": "A magnet pushes plastic toys away.",
+    "mis": "MAG-04",
+    "pick": "Many toy cars are plastic.",
+    "why": "A magnet does nothing to plastic. It pushed the magnet on the car."
+   },
+   {
+    "text": "A magnet pushes steel objects away.",
+    "mis": "MAG-01",
+    "pick": "Many toy cars have steel parts.",
+    "why": "A magnet only attracts steel. The push came from the magnet on the car."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q2",
+  "title": "Pick the object",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C2",
+   "P3.MAG.P1"
+  ],
+  "stem": "<p class='q-ask'>Which object will a magnet attract?</p>",
+  "key": "A magnet attracts magnetic materials: iron and steel.",
+  "options": [
+   {
+    "text": "An aluminium drink can",
+    "mis": "MAG-12",
+    "pick": "It is a metal can.",
+    "why": "Aluminium is a metal, but it is not a magnetic material."
+   },
+   {
+    "text": "A copper wire",
+    "mis": "MAG-12",
+    "pick": "It is made of metal.",
+    "why": "Copper is a metal, but it is not a magnetic material."
+   },
+   {
+    "text": "A plastic ruler",
+    "mis": "MAG-04",
+    "pick": "It is light, so it should be easy to pull.",
+    "why": "Plastic is a non-magnetic material, light or not."
+   },
+   {
+    "text": "An iron nail",
+    "correct": true,
+    "pick": "Look for iron or steel.",
+    "why": "Iron is a magnetic material, so a magnet attracts it."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q3",
+  "title": "Ravi's results",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P1"
+  ],
+  "stem": "<p>Ravi held a magnet close to four metal objects.</p><p class='q-ask'>What can he conclude?</p>",
+  "key": "Not every metal is magnetic.",
+  "figure": "<table class='data'><thead><tr><th scope='col'>Object</th><th scope='col'>Result</th></tr></thead><tbody><tr><td>Iron nail</td><td>attracted</td></tr><tr><td>Steel paper clip</td><td>attracted</td></tr><tr><td>Aluminium foil</td><td>not attracted</td></tr><tr><td>Copper wire</td><td>not attracted</td></tr></tbody></table>",
+  "options": [
+   {
+    "text": "A magnet attracts some metals, but not all.",
+    "correct": true,
+    "pick": "Two were attracted and two were not.",
+    "why": "Iron and steel were attracted. Aluminium and copper were not."
+   },
+   {
+    "text": "A magnet attracts every metal.",
+    "mis": "MAG-12",
+    "pick": "All four are metals, and two were attracted.",
+    "why": "The aluminium foil and copper wire are metals, but they were not attracted."
+   },
+   {
+    "text": "The magnet pushed the foil and the wire away.",
+    "mis": "MAG-12",
+    "pick": "They did not come closer.",
+    "why": "Not attracted does not mean pushed away. The magnet did nothing to them."
+   },
+   {
+    "text": "The magnet had to touch the foil and the wire to attract them.",
+    "mis": "MAG-10",
+    "pick": "The magnet was only held close.",
+    "why": "The nail and the clip were attracted without touching. Foil and wire are not magnetic materials."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q4",
+  "title": "Face to face",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C2"
+  ],
+  "stem": "<p>Two bar magnets are moved close together, as shown.</p><p class='q-ask'>What happens?</p>",
+  "key": "Like poles repel. Unlike poles attract.",
+  "figure": "<svg viewBox='0 0 360 90' role='img' aria-label='Magnet A on the left with its S pole on the left and N pole on the right. Magnet B on the right with its N pole on the left and S pole on the right.' style='max-width:420px;width:100%'><rect x='20' y='14' width='60.0' height='34' fill='#2563EB'/><rect x='80.0' y='14' width='60.0' height='34' fill='#DC2626'/><text x='50.0' y='37' font-family='system-ui,sans-serif' font-weight='800' font-size='17' fill='#fff' text-anchor='middle'>S</text><text x='110.0' y='37' font-family='system-ui,sans-serif' font-weight='800' font-size='17' fill='#fff' text-anchor='middle'>N</text><rect x='220' y='14' width='60.0' height='34' fill='#DC2626'/><rect x='280.0' y='14' width='60.0' height='34' fill='#2563EB'/><text x='250.0' y='37' font-family='system-ui,sans-serif' font-weight='800' font-size='17' fill='#fff' text-anchor='middle'>N</text><text x='310.0' y='37' font-family='system-ui,sans-serif' font-weight='800' font-size='17' fill='#fff' text-anchor='middle'>S</text><text x='80' y='72' text-anchor='middle' font-family='system-ui,sans-serif' font-size='15' fill='currentColor'>magnet A</text><text x='280' y='72' text-anchor='middle' font-family='system-ui,sans-serif' font-size='15' fill='currentColor'>magnet B</text></svg>",
+  "options": [
+   {
+    "text": "They attract.",
+    "mis": "MAG-08",
+    "pick": "Magnets often stick together.",
+    "why": "N and N are like poles. Like poles repel."
+   },
+   {
+    "text": "Nothing happens until they touch.",
+    "mis": "MAG-10",
+    "pick": "There is still a gap between them.",
+    "why": "Magnets push or pull across a gap."
+   },
+   {
+    "text": "They repel.",
+    "correct": true,
+    "pick": "Look at the two poles facing each other: N and N.",
+    "why": "N and N are like poles, so the magnets push apart."
+   },
+   {
+    "text": "Nothing happens. Magnets act only on iron and steel.",
+    "mis": "MAG-06",
+    "pick": "Magnets attract iron and steel.",
+    "why": "Two magnets always attract or repel each other."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q5",
+  "title": "The floating ring",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C2"
+  ],
+  "stem": "<p>Two ring magnets are on a stick. The top ring floats.</p><p class='q-ask'>Which pole is on the underside of the top ring?</p>",
+  "key": "A ring floats when like poles face each other.",
+  "figure": "<svg viewBox='0 0 360 190' role='img' aria-label='Two ring magnets on a stick. The bottom ring has its S pole on top. The top ring floats above it. The underside of the top ring is marked with a question mark.' style='max-width:380px;width:100%'><rect x='125' y='10' width='10' height='160' fill='#C2691B'/><rect x='60' y='168' width='140' height='12' rx='3' fill='#92400E'/><rect x='75' y='128' width='110' height='20' fill='#2563EB'/><rect x='75' y='148' width='110' height='20' fill='#DC2626'/><text x='130' y='144' font-family='system-ui,sans-serif' font-weight='800' font-size='16' fill='#fff' text-anchor='middle'>S</text><text x='130' y='164' font-family='system-ui,sans-serif' font-weight='800' font-size='16' fill='#fff' text-anchor='middle'>N</text><rect x='75' y='48' width='110' height='20' fill='#CBD5E1'/><rect x='75' y='68' width='110' height='20' fill='#475569'/><text x='130' y='84' font-family='system-ui,sans-serif' font-weight='800' font-size='16' fill='#fff' text-anchor='middle'>?</text><text x='196' y='72' text-anchor='start' font-family='system-ui,sans-serif' font-size='15' fill='currentColor'>top ring floats</text><text x='196' y='152' text-anchor='start' font-family='system-ui,sans-serif' font-size='15' fill='currentColor'>bottom ring</text></svg>",
+  "options": [
+   {
+    "text": "N pole",
+    "mis": "MAG-08",
+    "pick": "N and S go together.",
+    "why": "N and S attract. The top ring would drop and stick."
+   },
+   {
+    "text": "S pole",
+    "correct": true,
+    "pick": "It floats, so the rings repel. Which poles repel?",
+    "why": "S faces S. Like poles repel, so the ring floats."
+   },
+   {
+    "text": "It has no pole there.",
+    "mis": "MAG-11",
+    "pick": "It is a ring, so it has no ends.",
+    "why": "Every magnet has two poles. Here they are on its top and its underside."
+   },
+   {
+    "text": "It could be N or S. Both would float.",
+    "mis": "MAG-08",
+    "pick": "Any two magnets might push apart.",
+    "why": "Only like poles repel. With N there, the ring would be attracted."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q6",
+  "title": "Hang it up",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C2"
+  ],
+  "stem": "<p>A bar magnet hangs from a thread and can turn freely. No other magnet is near.</p><p class='q-ask'>How does it come to rest?</p>",
+  "key": "A freely suspended magnet comes to rest pointing North-South.",
+  "options": [
+   {
+    "text": "Pointing North-South",
+    "correct": true,
+    "pick": "Think of what a compass needle does.",
+    "why": "A freely suspended bar magnet always comes to rest pointing North-South."
+   },
+   {
+    "text": "Pointing East-West",
+    "mis": "MAG-09",
+    "pick": "It has to point somewhere.",
+    "why": "It points North-South, with its N pole towards the north."
+   },
+   {
+    "text": "Pointing in any direction",
+    "mis": "MAG-09",
+    "pick": "It can turn freely, so it could stop anywhere.",
+    "why": "A steel bar could stop anywhere. A magnet always rests North-South."
+   },
+   {
+    "text": "It never stops turning.",
+    "mis": "MAG-09",
+    "pick": "Nothing seems to stop it.",
+    "why": "It swings less and less, then rests pointing North-South."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q7",
+  "title": "The stroke method",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P2"
+  ],
+  "stem": "<p class='q-ask'>Which way makes a magnet?</p>",
+  "key": "Stroke iron or steel many times, in the same direction, with the same pole.",
+  "options": [
+   {
+    "text": "Stroke an <b>aluminium rod</b> many times, in one direction, with the same pole.",
+    "mis": "MAG-13",
+    "pick": "The stroking is done the right way.",
+    "why": "Aluminium is not a magnetic material. It cannot be made into a magnet."
+   },
+   {
+    "text": "Stroke a <b>steel needle</b> many times, back and forth, with the same pole.",
+    "mis": "MAG-13",
+    "pick": "It is steel and it is stroked many times.",
+    "why": "Stroking back undoes the work. Keep to one direction."
+   },
+   {
+    "text": "Stroke a <b>steel needle</b> with the N pole, then the S pole, in turns.",
+    "mis": "MAG-13",
+    "pick": "It is steel, and two poles seem better than one.",
+    "why": "The second pole undoes the work of the first. Use the same pole."
+   },
+   {
+    "text": "Stroke a <b>steel needle</b> many times, in one direction, with the same pole.",
+    "correct": true,
+    "pick": "Check the object first, then the way it is stroked.",
+    "why": "Steel can be made into a magnet, and the stroking is done the right way."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q8",
+  "title": "The electrical method",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P2"
+  ],
+  "stem": "<p>Devi wants to make a magnet by the electrical method.</p><p class='q-ask'>Which set-up works?</p>",
+  "key": "Coil wire around an iron nail and join both ends of the wire to a battery.",
+  "options": [
+   {
+    "text": "Rest an iron nail on a battery. Use no wire.",
+    "mis": "MAG-26",
+    "pick": "There is an iron nail and a battery.",
+    "why": "The coil of wire is missing."
+   },
+   {
+    "text": "Coil wire around an iron nail. Use no battery.",
+    "mis": "MAG-26",
+    "pick": "There is an iron nail and a coil.",
+    "why": "The battery is missing."
+   },
+   {
+    "text": "Coil wire around an iron nail. Join both ends of the wire to a battery.",
+    "correct": true,
+    "pick": "Check for all three: iron nail, coil, battery.",
+    "why": "All three parts are there, so the nail becomes a magnet."
+   },
+   {
+    "text": "Coil wire around a plastic rod. Join both ends of the wire to a battery.",
+    "mis": "MAG-13",
+    "pick": "There is a coil and a battery.",
+    "why": "Plastic cannot be made into a magnet. Use an iron nail."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q9",
+  "title": "Kim's test",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P2"
+  ],
+  "stem": "<p>Kim made a magnet with an iron nail, wire and a battery. Her results are shown.</p><p class='q-ask'>What did she keep the <b>same</b>?</p>",
+  "key": "In a fair test, change only one thing.",
+  "figure": "<table class='data'><thead><tr><th scope='col'>Coils</th><th scope='col'>Batteries</th><th scope='col'>Paper clips picked up</th></tr></thead><tbody><tr><td>10</td><td>1</td><td>3</td></tr><tr><td>20</td><td>1</td><td>6</td></tr><tr><td>30</td><td>1</td><td>9</td></tr></tbody></table>",
+  "options": [
+   {
+    "text": "The number of coils",
+    "mis": "MAG-14",
+    "pick": "Coils are part of every test.",
+    "why": "The coils went from 10 to 20 to 30. That is what she changed."
+   },
+   {
+    "text": "The number of paper clips picked up",
+    "mis": "MAG-14",
+    "pick": "Every test has paper clips.",
+    "why": "The clips are what she counted. They went from 3 to 6 to 9."
+   },
+   {
+    "text": "Nothing",
+    "mis": "MAG-14",
+    "pick": "The numbers in the table keep going up.",
+    "why": "Look at the batteries. There was 1 each time."
+   },
+   {
+    "text": "The number of batteries",
+    "correct": true,
+    "pick": "Look for the column that never changes.",
+    "why": "She used 1 battery every time. So the coils made the difference."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q10",
+  "title": "The pencil case",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.C3"
+  ],
+  "stem": "<p>A pencil case has a magnet in its lid and a steel strip in its box. The lid stays shut.</p><p class='q-ask'>Why does it stay shut?</p>",
+  "key": "Many everyday objects use a magnet to attract steel.",
+  "options": [
+   {
+    "text": "The magnet attracts the steel strip.",
+    "correct": true,
+    "pick": "What does a magnet do to steel?",
+    "why": "Steel is a magnetic material, so the magnet attracts it."
+   },
+   {
+    "text": "The magnet repels the steel strip.",
+    "mis": "MAG-24",
+    "pick": "Magnets can repel.",
+    "why": "A magnet repels only another magnet. Repelling would push the lid open."
+   },
+   {
+    "text": "The magnet points North-South.",
+    "mis": "MAG-24",
+    "pick": "That is something magnets do.",
+    "why": "A magnet points North-South only when it can turn freely. That does not hold a lid shut."
+   },
+   {
+    "text": "The magnet attracts the plastic box.",
+    "mis": "MAG-04",
+    "pick": "The whole box seems to hold the lid.",
+    "why": "Plastic is a non-magnetic material."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q11",
+  "title": "Bar X",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P1"
+  ],
+  "stem": "<p>Ali brings the N pole of a magnet near each end of bar X. Both ends are attracted.</p><p class='q-ask'>What could bar X be?</p>",
+  "key": "Both ends attracted by the same pole: a magnetic material, not a magnet.",
+  "options": [
+   {
+    "text": "A bar magnet",
+    "mis": "MAG-25",
+    "pick": "It was attracted, so it seems to be a magnet.",
+    "why": "A magnet has an N pole at one end. That end would be repelled."
+   },
+   {
+    "text": "An aluminium bar",
+    "mis": "MAG-12",
+    "pick": "Aluminium is a metal.",
+    "why": "A magnet does not attract aluminium."
+   },
+   {
+    "text": "A steel bar that is not a magnet",
+    "correct": true,
+    "pick": "No end was repelled. What is attracted but never repelled?",
+    "why": "Steel is a magnetic material. Both its ends are attracted."
+   },
+   {
+    "text": "A wooden bar",
+    "mis": "MAG-04",
+    "pick": "Bars can be made of wood.",
+    "why": "Wood is a non-magnetic material. It is not attracted."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.q12",
+  "title": "Find the magnet",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAG.P1",
+   "P3.MAG.C2"
+  ],
+  "stem": "<p>Three bars are wrapped in paper. Siti brings the N pole of a magnet near each end.</p><p class='q-ask'>Which bar is a magnet?</p>",
+  "key": "Only a magnet can be repelled.",
+  "figure": "<table class='data'><thead><tr><th scope='col'>Bar</th><th scope='col'>One end</th><th scope='col'>Other end</th></tr></thead><tbody><tr><td>P</td><td>attracted</td><td>attracted</td></tr><tr><td>Q</td><td>attracted</td><td>repelled</td></tr><tr><td>R</td><td>nothing</td><td>nothing</td></tr></tbody></table>",
+  "options": [
+   {
+    "text": "Bar P only",
+    "mis": "MAG-25",
+    "pick": "Both its ends are attracted.",
+    "why": "A magnetic material does that too. No end of P was repelled."
+   },
+   {
+    "text": "Bar Q only",
+    "correct": true,
+    "pick": "Look for a bar that was repelled.",
+    "why": "One end of Q was repelled. Only a magnet can be repelled."
+   },
+   {
+    "text": "Bar R only",
+    "mis": "MAG-06",
+    "pick": "It is different from the others.",
+    "why": "Two magnets always attract or repel. Nothing happened to R, so it is not a magnet."
+   },
+   {
+    "text": "Bars P and Q",
+    "mis": "MAG-25",
+    "pick": "Both of them were attracted.",
+    "why": "Attract is not enough. P was never repelled, so it is not a magnet."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r1",
+  "title": "The hiker",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.C3"
+  ],
+  "stem": "<p>A hiker uses a compass to find her way.</p><p class='q-ask'>What does the magnet in the compass do?</p>",
+  "key": "A compass needle is a magnet that is free to turn, so it rests North-South.",
+  "options": [
+   {
+    "text": "It attracts the steel parts of the compass.",
+    "mis": "MAG-24",
+    "pick": "Magnets attract steel.",
+    "why": "That would not show a direction. The needle must turn freely."
+   },
+   {
+    "text": "It repels another magnet inside the compass.",
+    "mis": "MAG-24",
+    "pick": "Magnets can repel.",
+    "why": "There is only one magnet: the needle."
+   },
+   {
+    "text": "It turns freely and comes to rest pointing North-South.",
+    "correct": true,
+    "pick": "What does a hiker need to know? A direction.",
+    "why": "The needle always rests North-South, so she can tell which way is north."
+   },
+   {
+    "text": "It attracts any metal nearby.",
+    "mis": "MAG-12",
+    "pick": "Magnets attract metal.",
+    "why": "A magnet does not attract every metal, and that would not show a direction."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r2",
+  "title": "The floating pen",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.C3"
+  ],
+  "stem": "<p>A pen floats above its stand. There are magnets in the pen and in the stand.</p><p class='q-ask'>Why does the pen float?</p>",
+  "key": "Like poles repel. This can make an object float.",
+  "options": [
+   {
+    "text": "The magnets attract each other.",
+    "mis": "MAG-24",
+    "pick": "Magnets attract.",
+    "why": "Then the pen would stick to the stand."
+   },
+   {
+    "text": "The magnets repel each other.",
+    "correct": true,
+    "pick": "The pen is held up and away from the stand.",
+    "why": "Like poles face each other, so they push apart."
+   },
+   {
+    "text": "The magnets point North-South.",
+    "mis": "MAG-24",
+    "pick": "That is something magnets do.",
+    "why": "Pointing North-South does not hold anything up."
+   },
+   {
+    "text": "The steel in the stand pushes the pen away.",
+    "mis": "MAG-01",
+    "pick": "Something in the stand pushes it.",
+    "why": "Steel is only attracted by a magnet. It never pushes one away."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r3",
+  "title": "Tom's key",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.P1"
+  ],
+  "stem": "<p>A magnet attracts a key. Tom says, “The key is a magnet.”</p><p class='q-ask'>Which reply is best?</p>",
+  "key": "Attract does not prove that something is a magnet.",
+  "options": [
+   {
+    "text": "“Yes. Only magnets are attracted by a magnet.”",
+    "mis": "MAG-25",
+    "pick": "The key was attracted.",
+    "why": "Iron and steel are attracted too, even when they are not magnets."
+   },
+   {
+    "text": "“Yes. Every metal is a magnet.”",
+    "mis": "MAG-12",
+    "pick": "The key is made of metal.",
+    "why": "Most metal objects are not magnets, and many metals are not attracted at all."
+   },
+   {
+    "text": "“No. A magnet never attracts another magnet.”",
+    "mis": "MAG-05",
+    "pick": "Two magnets push each other away.",
+    "why": "Two magnets do attract when unlike poles face each other."
+   },
+   {
+    "text": "“We cannot tell yet. The key may just be made of steel.”",
+    "correct": true,
+    "pick": "What else does a magnet attract?",
+    "why": "Magnetic materials are attracted too. Check if one end is repelled."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r4",
+  "title": "Test the bar",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.P1"
+  ],
+  "stem": "<p>Lina finds a metal bar. She wants to prove that it is a magnet.</p><p class='q-ask'>What should she look for?</p>",
+  "key": "Repelling is the sure test for a magnet.",
+  "options": [
+   {
+    "text": "One end is repelled by a magnet.",
+    "correct": true,
+    "pick": "What can happen only between two magnets?",
+    "why": "Only a magnet can be repelled by another magnet."
+   },
+   {
+    "text": "Both ends are attracted by a magnet.",
+    "mis": "MAG-25",
+    "pick": "Magnets attract.",
+    "why": "A steel bar does this too, even when it is not a magnet."
+   },
+   {
+    "text": "It is made of metal.",
+    "mis": "MAG-12",
+    "pick": "Magnets are made of metal.",
+    "why": "Not every metal bar is a magnet."
+   },
+   {
+    "text": "It attracts a plastic ruler.",
+    "mis": "MAG-04",
+    "pick": "Magnets attract things.",
+    "why": "No magnet attracts plastic."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r5",
+  "title": "It does not work",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.P2"
+  ],
+  "stem": "<p>Jun coils wire around an iron nail. He joins only one end of the wire to a battery. The nail picks up no paper clips.</p><p class='q-ask'>What should he do?</p>",
+  "key": "Both ends of the wire must be joined to the battery.",
+  "options": [
+   {
+    "text": "Take the wire off and rest the nail on the battery.",
+    "mis": "MAG-26",
+    "pick": "The nail would be closer to the battery.",
+    "why": "The nail needs the coil of wire around it."
+   },
+   {
+    "text": "Use a copper rod instead of the nail.",
+    "mis": "MAG-13",
+    "pick": "Copper is a metal too.",
+    "why": "Copper cannot be made into a magnet. Iron can."
+   },
+   {
+    "text": "Join the other end of the wire to the battery too.",
+    "correct": true,
+    "pick": "Check each part: nail, coil, battery, both ends joined.",
+    "why": "The method works only when both ends of the wire are joined to the battery."
+   },
+   {
+    "text": "Take the battery away and add more coils.",
+    "mis": "MAG-26",
+    "pick": "More coils make a stronger magnet.",
+    "why": "With no battery, the nail does not become a magnet."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r6",
+  "title": "What do you need?",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.P2"
+  ],
+  "stem": "<p class='q-ask'>Which list has everything for the electrical method?</p>",
+  "key": "Electrical method: iron nail, wire and battery.",
+  "options": [
+   {
+    "text": "Iron nail and battery",
+    "mis": "MAG-26",
+    "pick": "The battery gives the electricity.",
+    "why": "The wire is missing. It must be coiled around the nail."
+   },
+   {
+    "text": "Iron nail and bar magnet",
+    "mis": "MAG-26",
+    "pick": "A magnet can make another magnet.",
+    "why": "That is the stroke method."
+   },
+   {
+    "text": "Plastic rod, wire and battery",
+    "mis": "MAG-13",
+    "pick": "It has wire and a battery.",
+    "why": "Plastic cannot be made into a magnet."
+   },
+   {
+    "text": "Iron nail, wire and battery",
+    "correct": true,
+    "pick": "Name the three parts.",
+    "why": "Coil the wire around the iron nail and join both ends to the battery."
+   }
+  ]
+ },
+ {
+  "id": "P3-magnets-first-look.r7",
+  "title": "Two hanging bars",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.MAG.C2"
+  ],
+  "stem": "<p>Bars Y and Z look the same. One is a magnet and one is plain steel. Each hangs from a thread, far from other magnets, and is spun four times. Y rests North-South every time. Z stops in a different direction each time.</p><p class='q-ask'>Which bar is the magnet?</p>",
+  "key": "A freely suspended magnet always comes to rest pointing North-South.",
+  "options": [
+   {
+    "text": "Bar Z, because a magnet can point anywhere",
+    "mis": "MAG-09",
+    "pick": "It turns freely, so it could stop anywhere.",
+    "why": "A magnet does not stop just anywhere. It rests North-South."
+   },
+   {
+    "text": "Bar Y, because a magnet rests North-South",
+    "correct": true,
+    "pick": "Which bar did the same thing every time?",
+    "why": "Y came to rest North-South every time, as a magnet does."
+   },
+   {
+    "text": "Both, because both are made of steel",
+    "mis": "MAG-25",
+    "pick": "Magnets can be made of steel.",
+    "why": "Steel is attracted by magnets, but a plain steel bar is not a magnet."
+   },
+   {
+    "text": "We cannot tell unless the bars touch.",
+    "mis": "MAG-10",
+    "pick": "Magnets are often tested by touching.",
+    "why": "They do not need to touch. Hanging them freely shows which one is the magnet."
+   }
+  ]
+ }
+]
