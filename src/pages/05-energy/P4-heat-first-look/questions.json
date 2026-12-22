@@ -1,0 +1,749 @@
+[
+ {
+  "id": "P4-heat-first-look.q1",
+  "title": "In the kitchen",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one is a source of heat?</p>",
+  "key": "A source of heat gives out heat.",
+  "options": [
+   {
+    "text": "A kettle that is switched off",
+    "mis": "HEA-10",
+    "pick": "A kettle is used to heat water.",
+    "why": "It gives out heat only when it is switched on and heating."
+   },
+   {
+    "text": "A cube of ice",
+    "mis": "HEA-11",
+    "pick": "Ice gives a strong feeling, so it seems to give something out.",
+    "why": "Ice gives out no heat. It feels cold because it takes heat from your hand."
+   },
+   {
+    "text": "A lit candle",
+    "correct": true,
+    "pick": "Ask: does it give out heat now?",
+    "why": "A burning candle gives out heat."
+   },
+   {
+    "text": "A metal spoon on the table",
+    "mis": "HEA-10",
+    "pick": "Metal spoons can get very hot.",
+    "why": "A spoon does not make heat. It gets hot only when a source heats it."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q2",
+  "title": "What is heat?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C3"
+  ],
+  "stem": "<p>Tom rubs his hands together. The rubbing gives out heat.</p><p class='q-ask'>What is heat?</p>",
+  "key": "Heat is a form of energy.",
+  "options": [
+   {
+    "text": "A form of energy",
+    "correct": true,
+    "pick": "Think about what heat is, not how hot it feels.",
+    "why": "Heat is a form of energy."
+   },
+   {
+    "text": "The number shown on a thermometer",
+    "mis": "HEA-01",
+    "pick": "A thermometer is used with hot things.",
+    "why": "That number is the temperature. It tells how hot something is."
+   },
+   {
+    "text": "Another word for temperature",
+    "mis": "HEA-01",
+    "pick": "Both words are about hot things.",
+    "why": "Temperature is how hot something is. Heat is energy."
+   },
+   {
+    "text": "Something that cold objects give out",
+    "mis": "HEA-11",
+    "pick": "Cold things seem to send out coldness.",
+    "why": "Cold objects do not send out coldness. Heat is energy that moves from hotter to colder."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q3",
+  "title": "Read the thermometer",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.P1",
+   "P4.HEA.C2"
+  ],
+  "stem": "<p class='q-ask'>What temperature does the thermometer show?</p>",
+  "key": "Find what one small mark is worth first.",
+  "options": [
+   {
+    "text": "60 °C",
+    "mis": "HEA-08",
+    "pick": "60 is the nearest big number below.",
+    "why": "The liquid is above 60. Count the small marks too."
+   },
+   {
+    "text": "64 °C",
+    "correct": true,
+    "pick": "There are 5 small steps from 60 to 70, so each is 2 °C.",
+    "why": "The liquid is 2 small marks above 60: 60 + 2 + 2 = 64 °C."
+   },
+   {
+    "text": "62 °C",
+    "mis": "HEA-08",
+    "pick": "Each small mark was counted as 1 °C.",
+    "why": "Each small mark is 2 °C here, so 2 marks are 4 °C."
+   },
+   {
+    "text": "74 °C",
+    "mis": "HEA-08",
+    "pick": "Read from the number 70 above.",
+    "why": "The liquid is below 70, so the answer is less than 70."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 200 250\" role=\"img\" aria-label=\"A thermometer marked from 40 to 90 degrees Celsius\" style=\"max-width:200px\"><rect x=\"70\" y=\"14\" width=\"18\" height=\"204\" rx=\"9\" fill=\"#FFFFFF\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"75\" y=\"118.4\" width=\"8\" height=\"103.6\" fill=\"#E11D48\"/><circle cx=\"79\" cy=\"226\" r=\"16\" fill=\"#E11D48\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"88\" y1=\"200.0\" x2=\"106\" y2=\"200.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"205.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">40</text><line x1=\"88\" y1=\"193.2\" x2=\"97\" y2=\"193.2\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"186.4\" x2=\"97\" y2=\"186.4\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"179.6\" x2=\"97\" y2=\"179.6\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"172.8\" x2=\"97\" y2=\"172.8\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"166.0\" x2=\"106\" y2=\"166.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"171.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">50</text><line x1=\"88\" y1=\"159.2\" x2=\"97\" y2=\"159.2\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"152.4\" x2=\"97\" y2=\"152.4\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"145.6\" x2=\"97\" y2=\"145.6\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"138.8\" x2=\"97\" y2=\"138.8\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"132.0\" x2=\"106\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"137.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">60</text><line x1=\"88\" y1=\"125.2\" x2=\"97\" y2=\"125.2\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"118.4\" x2=\"97\" y2=\"118.4\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"111.6\" x2=\"97\" y2=\"111.6\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"104.8\" x2=\"97\" y2=\"104.8\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"98.0\" x2=\"106\" y2=\"98.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"103.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">70</text><line x1=\"88\" y1=\"91.2\" x2=\"97\" y2=\"91.2\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"84.4\" x2=\"97\" y2=\"84.4\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"77.6\" x2=\"97\" y2=\"77.6\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"70.8\" x2=\"97\" y2=\"70.8\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"64.0\" x2=\"106\" y2=\"64.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"69.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">80</text><line x1=\"88\" y1=\"57.2\" x2=\"97\" y2=\"57.2\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"50.4\" x2=\"97\" y2=\"50.4\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"43.6\" x2=\"97\" y2=\"43.6\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"36.8\" x2=\"97\" y2=\"36.8\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"88\" y1=\"30.0\" x2=\"106\" y2=\"30.0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"112\" y=\"35.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">90</text><text x=\"140\" y=\"35.0\" font-size=\"14\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">°C</text></svg>"
+ },
+ {
+  "id": "P4-heat-first-look.q4",
+  "title": "Small cup, big cup",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C4"
+  ],
+  "stem": "<p>Cup A has 100 mL of water. Cup B has 300 mL of water. Both are at 70 °C.</p><p class='q-ask'>Why does cup B have more heat?</p>",
+  "key": "Same temperature, more water: more heat.",
+  "options": [
+   {
+    "text": "Cup B is hotter than cup A.",
+    "mis": "HEA-01",
+    "pick": "More water seems to mean hotter water.",
+    "why": "Both are at 70 °C, so they are equally hot."
+   },
+   {
+    "text": "It does not. The same temperature means the same heat.",
+    "mis": "HEA-01",
+    "pick": "The two numbers are the same.",
+    "why": "Temperature does not tell the amount of heat. More water holds more heat."
+   },
+   {
+    "text": "A bigger cup always has a higher temperature.",
+    "mis": "HEA-01",
+    "pick": "Big things seem to have more of everything.",
+    "why": "Size does not change the reading. Both show 70 °C."
+   },
+   {
+    "text": "It has more water at the same temperature.",
+    "correct": true,
+    "pick": "Compare the amounts of water.",
+    "why": "More heat was needed to warm more water to 70 °C."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q5",
+  "title": "The hot egg",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5",
+   "P4.HEA.C6"
+  ],
+  "stem": "<p>A hot boiled egg is put into a bowl of tap water.</p><p class='q-ask'>Why does the egg cool down?</p>",
+  "key": "Heat flows from hotter to colder.",
+  "options": [
+   {
+    "text": "Cold moves from the water into the egg.",
+    "mis": "HEA-11",
+    "pick": "The water feels cool, so its coolness seems to move in.",
+    "why": "Cold does not move. The egg cools because it loses heat."
+   },
+   {
+    "text": "Heat flows from the egg to the water.",
+    "correct": true,
+    "pick": "Which is hotter: the egg or the water?",
+    "why": "The hot egg loses heat to the colder water, so its temperature falls."
+   },
+   {
+    "text": "Heat flows from the water into the egg.",
+    "mis": "HEA-04",
+    "pick": "Heat moves between them, but which way?",
+    "why": "If the egg gained heat, it would get hotter."
+   },
+   {
+    "text": "The egg keeps all its heat. Only its temperature drops.",
+    "mis": "HEA-01",
+    "pick": "Heat and temperature seem to be two separate things.",
+    "why": "The temperature drops because the egg loses heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q6",
+  "title": "The cold can",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5"
+  ],
+  "stem": "<p>Siti holds a cold can of drink in her warm hand.</p><p class='q-ask'>Why does her hand feel cold?</p>",
+  "key": "Her hand loses heat to the can.",
+  "options": [
+   {
+    "text": "Her hand gains coldness from the can.",
+    "mis": "HEA-11",
+    "pick": "The cold seems to come out of the can.",
+    "why": "Nothing called cold moves. Her hand loses heat."
+   },
+   {
+    "text": "Her hand gains heat from the can.",
+    "mis": "HEA-04",
+    "pick": "Something moves between the hand and the can.",
+    "why": "The can is colder, so heat cannot flow from it to her warm hand."
+   },
+   {
+    "text": "Her hand loses heat to the can.",
+    "correct": true,
+    "pick": "Heat flows from the hotter thing to the colder thing.",
+    "why": "Heat flows from her warm hand to the cold can, so her hand feels cold."
+   },
+   {
+    "text": "No heat moves, because a can is made of metal.",
+    "mis": "HEA-07",
+    "pick": "Metal feels cold, so it seems to block heat.",
+    "why": "Metal is a good conductor. Heat passes into the can easily."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q7",
+  "title": "The tight lid",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A metal lid is stuck on a glass jar. Mum runs hot water over the lid. Now she can open it.</p><p class='q-ask'>Why?</p>",
+  "key": "Gaining heat makes things expand.",
+  "options": [
+   {
+    "text": "The lid gains heat and contracts.",
+    "mis": "HEA-12",
+    "pick": "Heating seems to tighten or shrink things.",
+    "why": "A lid that contracts would grip the jar even more."
+   },
+   {
+    "text": "The lid loses heat and expands.",
+    "mis": "HEA-04",
+    "pick": "Water running over it seems to take heat away.",
+    "why": "The water is hot, so the lid gains heat."
+   },
+   {
+    "text": "The jar gains coldness and gets smaller.",
+    "mis": "HEA-11",
+    "pick": "Something must get smaller to free the lid.",
+    "why": "Nothing gains coldness. The hot water gives heat to the lid."
+   },
+   {
+    "text": "The lid gains heat and expands.",
+    "correct": true,
+    "pick": "What does heat gain do to the size of a solid?",
+    "why": "The lid gets a little bigger, so it becomes loose."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q8",
+  "title": "Water in the straw",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A bottle is full of coloured water. A thin straw sticks out of the top. The bottle is put into hot water.</p><p class='q-ask'>What happens to the water in the straw?</p>",
+  "key": "Liquids expand when they gain heat.",
+  "options": [
+   {
+    "text": "It rises, because the water gains heat and expands.",
+    "correct": true,
+    "pick": "A liquid that gains heat takes up more room.",
+    "why": "The water expands, and the only way to go is up the straw."
+   },
+   {
+    "text": "It falls, because the water gains heat and contracts.",
+    "mis": "HEA-12",
+    "pick": "Heat seems to dry up or shrink water.",
+    "why": "Gaining heat makes a liquid expand, not contract."
+   },
+   {
+    "text": "It stays the same, because liquids cannot expand.",
+    "mis": "HEA-12",
+    "pick": "Water does not look as if it can grow.",
+    "why": "Solids, liquids and gases all expand when they gain heat."
+   },
+   {
+    "text": "It falls, because the water loses heat.",
+    "mis": "HEA-04",
+    "pick": "Something is happening to the heat in the bottle.",
+    "why": "The water in the pot is hotter, so the bottle gains heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q9",
+  "title": "The soft chocolate",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A bar of chocolate is left in a hot car. It becomes runny.</p><p class='q-ask'>What happened?</p>",
+  "key": "A solid gains heat and melts.",
+  "options": [
+   {
+    "text": "The chocolate lost heat and melted.",
+    "mis": "HEA-13",
+    "pick": "Melting looks like something being lost.",
+    "why": "Melting needs heat gain."
+   },
+   {
+    "text": "The chocolate gained heat and melted.",
+    "correct": true,
+    "pick": "Is the car hotter or colder than the chocolate?",
+    "why": "The hot car gives heat to the chocolate, so the solid melts."
+   },
+   {
+    "text": "The chocolate gained heat and froze.",
+    "mis": "HEA-13",
+    "pick": "Freeze and melt are easy to mix up.",
+    "why": "Freezing is a liquid turning solid. It happens when heat is lost."
+   },
+   {
+    "text": "The chocolate lost its coldness.",
+    "mis": "HEA-11",
+    "pick": "It is not cold any more.",
+    "why": "Cold is not something to lose. The chocolate gained heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q10",
+  "title": "The wooden spoon",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>Dad stirs hot soup with a wooden spoon.</p><p class='q-ask'>Why does the handle not get hot quickly?</p>",
+  "key": "Poor conductors let heat through slowly.",
+  "options": [
+   {
+    "text": "Wood is a good conductor of heat.",
+    "mis": "HEA-07",
+    "pick": "Good sounds like good for cooking.",
+    "why": "A good conductor would let heat reach his hand quickly."
+   },
+   {
+    "text": "Wood gives out coldness.",
+    "mis": "HEA-11",
+    "pick": "The handle feels cool, so it seems to make cold.",
+    "why": "Wood gives out no cold."
+   },
+   {
+    "text": "Wood is a poor conductor of heat.",
+    "correct": true,
+    "pick": "Does heat pass through wood easily?",
+    "why": "Heat moves through wood slowly, so the handle stays cool for longer."
+   },
+   {
+    "text": "Wood can never gain heat.",
+    "mis": "HEA-07",
+    "pick": "A poor conductor seems to block all heat.",
+    "why": "A poor conductor can gain heat. The heat just passes through slowly."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q11",
+  "title": "Which rod is metal?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>Three rods are the same size. Each has a bead stuck on one end with wax. The other ends go into the same hot water.</p><table class='data'><thead><tr><th scope='col'>Rod</th><th scope='col'>After 3 minutes</th></tr></thead><tbody><tr><td>P</td><td>wax melted, bead fell</td></tr><tr><td>Q</td><td>bead still stuck</td></tr><tr><td>R</td><td>bead still stuck</td></tr></tbody></table><p class='q-ask'>Which rod is most likely made of metal?</p>",
+  "key": "Metal is a good conductor of heat.",
+  "options": [
+   {
+    "text": "P",
+    "correct": true,
+    "pick": "Which rod let the heat reach the wax?",
+    "why": "Heat passed through P easily and melted the wax, so P is a good conductor."
+   },
+   {
+    "text": "Q",
+    "mis": "HEA-07",
+    "pick": "The bead stayed on, which seems like a good result.",
+    "why": "Heat did not reach the wax quickly, so Q is a poor conductor."
+   },
+   {
+    "text": "R",
+    "mis": "HEA-07",
+    "pick": "Its bead is still stuck firmly.",
+    "why": "R did not pass heat on quickly, so it is a poor conductor."
+   },
+   {
+    "text": "Q and R",
+    "mis": "HEA-07",
+    "pick": "Two rods behaved the same way.",
+    "why": "These two are the poor conductors. Metal is a good conductor."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.q12",
+  "title": "The flat line",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5",
+   "P4.HEA.C6",
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>A cup of cold water is left in a room at 28 °C. A datalogger records its temperature.</p><table class='data'><thead><tr><th scope='col'>Time (min)</th><th scope='col'>Temperature (°C)</th></tr></thead><tbody><tr><td>0</td><td>8</td></tr><tr><td>10</td><td>17</td></tr><tr><td>20</td><td>24</td></tr><tr><td>30</td><td>28</td></tr><tr><td>40</td><td>28</td></tr></tbody></table><p class='q-ask'>Why did the temperature stop rising at 28 °C?</p>",
+  "key": "Heat flow stops when both temperatures are the same.",
+  "options": [
+   {
+    "text": "The water had no more space for heat.",
+    "mis": "HEA-03",
+    "pick": "The water seems to be full.",
+    "why": "Heat stopped flowing because the two temperatures became the same."
+   },
+   {
+    "text": "All the cold in the water was used up.",
+    "mis": "HEA-11",
+    "pick": "The water was cold and now it is not.",
+    "why": "Cold is not stored in water. The water gained heat."
+   },
+   {
+    "text": "The water began to lose heat to stay cool.",
+    "mis": "HEA-04",
+    "pick": "Something must be stopping the rise.",
+    "why": "Losing heat would make the temperature fall below 28 °C."
+   },
+   {
+    "text": "The water reached the same temperature as the room.",
+    "correct": true,
+    "pick": "Compare the last readings with the room.",
+    "why": "Heat stops flowing when both are at 28 °C."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r1",
+  "title": "Two sources",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C1"
+  ],
+  "stem": "<p class='q-ask'>Which pair are BOTH sources of heat?</p>",
+  "key": "A source of heat gives out heat now.",
+  "options": [
+   {
+    "text": "An ice pack and a burning candle",
+    "mis": "HEA-11",
+    "pick": "An ice pack changes how things feel.",
+    "why": "An ice pack gives out no heat."
+   },
+   {
+    "text": "Burning charcoal and an oven that is switched on",
+    "correct": true,
+    "pick": "Check both things in each pair.",
+    "why": "Both give out heat."
+   },
+   {
+    "text": "A switched-off iron and the Sun",
+    "mis": "HEA-10",
+    "pick": "An iron is a heating tool.",
+    "why": "A switched-off iron does not make heat."
+   },
+   {
+    "text": "A woollen blanket and a toaster that is switched on",
+    "mis": "HEA-10",
+    "pick": "A blanket feels warm.",
+    "why": "A blanket makes no heat. It only slows heat leaving your body."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r2",
+  "title": "Ice in a drink",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C5",
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>Ice cubes in a glass of syrup drink get smaller and smaller.</p><p class='q-ask'>Why?</p>",
+  "key": "The ice gains heat from the drink.",
+  "options": [
+   {
+    "text": "Cold leaves the ice, so the ice shrinks.",
+    "mis": "HEA-11",
+    "pick": "The drink gets colder, so cold seems to move into it.",
+    "why": "Cold does not move. Heat moves into the ice."
+   },
+   {
+    "text": "The ice loses heat to the drink and melts.",
+    "mis": "HEA-04",
+    "pick": "Something passes between the ice and the drink.",
+    "why": "Heat flows from the warmer drink to the colder ice."
+   },
+   {
+    "text": "The ice gains heat from the drink and melts.",
+    "correct": true,
+    "pick": "Which is hotter: the drink or the ice?",
+    "why": "The ice gains heat from the drink and changes into water."
+   },
+   {
+    "text": "The ice gains heat and freezes harder.",
+    "mis": "HEA-13",
+    "pick": "Ice is linked with freezing.",
+    "why": "Gaining heat melts ice. It does not freeze it."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r3",
+  "title": "Loose cables",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>Cables between two poles are hung a little loosely.</p><p class='q-ask'>Why?</p>",
+  "key": "Losing heat makes things contract.",
+  "options": [
+   {
+    "text": "So they have room to contract on a cool night without snapping.",
+    "correct": true,
+    "pick": "What does heat loss do to the length of a cable?",
+    "why": "Cables lose heat and contract. A loose cable can get shorter safely."
+   },
+   {
+    "text": "So they have room to expand on a cool night.",
+    "mis": "HEA-12",
+    "pick": "Cables change length, but which way?",
+    "why": "Losing heat makes things contract, not expand."
+   },
+   {
+    "text": "So they have room to contract on a hot day.",
+    "mis": "HEA-12",
+    "pick": "Hot days are when cables change most.",
+    "why": "On a hot day cables gain heat and expand."
+   },
+   {
+    "text": "So that cold can run along them.",
+    "mis": "HEA-11",
+    "pick": "Cold weather seems to travel.",
+    "why": "Cold does not flow. The cables lose heat and contract."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r4",
+  "title": "The dented ball",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A table tennis ball has a dent. It is put into hot water and becomes round again.</p><p class='q-ask'>Why?</p>",
+  "key": "Gases expand when they gain heat.",
+  "options": [
+   {
+    "text": "The air inside contracts and pulls the dent out.",
+    "mis": "HEA-12",
+    "pick": "The ball changes shape, so the air must change.",
+    "why": "Air that contracts takes up less room and cannot push the dent out."
+   },
+   {
+    "text": "The air inside loses heat and expands.",
+    "mis": "HEA-04",
+    "pick": "The air does expand.",
+    "why": "The water is hot, so the air gains heat."
+   },
+   {
+    "text": "The cold leaves the ball, so the dent goes away.",
+    "mis": "HEA-11",
+    "pick": "The ball was cooler before.",
+    "why": "Cold does not move. The ball and air gain heat."
+   },
+   {
+    "text": "The air inside gains heat and expands.",
+    "correct": true,
+    "pick": "What is inside the ball, and what does heat do to it?",
+    "why": "The air expands and pushes the dent out."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r5",
+  "title": "Into the freezer",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>Water in an ice tray is put into the freezer. It becomes ice.</p><p class='q-ask'>What happened to the water?</p>",
+  "key": "A liquid loses heat and freezes.",
+  "options": [
+   {
+    "text": "It gained heat and froze.",
+    "mis": "HEA-13",
+    "pick": "A freezer is a machine that does work, so it seems to give something.",
+    "why": "Freezing happens when heat is lost."
+   },
+   {
+    "text": "It lost heat and froze.",
+    "correct": true,
+    "pick": "Is the freezer colder or hotter than the water?",
+    "why": "Heat flows out of the water, so it freezes."
+   },
+   {
+    "text": "It gained coldness and froze.",
+    "mis": "HEA-11",
+    "pick": "The freezer is full of cold.",
+    "why": "There is no coldness to gain. The water lost heat."
+   },
+   {
+    "text": "It lost heat and melted.",
+    "mis": "HEA-13",
+    "pick": "Melt and freeze are easy to mix up.",
+    "why": "Melting is solid to liquid. This change is liquid to solid."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r6",
+  "title": "The boiling pot",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C7",
+   "P4.HEA.C6"
+  ],
+  "stem": "<p>A pot of water on a stove starts to boil. Some of the water changes into a gas.</p><p class='q-ask'>Why?</p>",
+  "key": "A liquid gains heat and boils.",
+  "options": [
+   {
+    "text": "The water loses heat and boils.",
+    "mis": "HEA-13",
+    "pick": "The pot gets emptier, so something seems to be lost.",
+    "why": "Boiling needs heat gain."
+   },
+   {
+    "text": "The water gains heat and freezes.",
+    "mis": "HEA-13",
+    "pick": "Freeze and boil are both changes.",
+    "why": "Freezing turns a liquid solid, and it needs heat loss."
+   },
+   {
+    "text": "The water gains heat and boils.",
+    "correct": true,
+    "pick": "Where does the heat come from?",
+    "why": "The stove gives heat to the water, so it boils and becomes a gas."
+   },
+   {
+    "text": "The water gains heat and contracts into gas.",
+    "mis": "HEA-12",
+    "pick": "A smaller amount is left in the pot.",
+    "why": "Gaining heat makes things expand, not contract."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r7",
+  "title": "The metal bench",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>A metal bench and a plastic bench have been in the same shady spot all morning.</p><p class='q-ask'>Why does the metal bench feel colder to sit on?</p>",
+  "key": "Metal takes heat from your body faster.",
+  "options": [
+   {
+    "text": "The metal bench is at a lower temperature.",
+    "mis": "HEA-07",
+    "pick": "It feels colder, so it seems to be colder.",
+    "why": "Both have been in the same spot, so they are at the same temperature."
+   },
+   {
+    "text": "The plastic bench gives out heat.",
+    "mis": "HEA-10",
+    "pick": "The plastic feels warmer.",
+    "why": "A plastic bench is not a source of heat."
+   },
+   {
+    "text": "Metal gives out coldness.",
+    "mis": "HEA-11",
+    "pick": "The cold feeling seems to come from the metal.",
+    "why": "Nothing gives out coldness. Heat leaves your body."
+   },
+   {
+    "text": "Metal is a better conductor, so it takes heat from you faster.",
+    "correct": true,
+    "pick": "Think about where the heat goes.",
+    "why": "Heat flows from your body into the metal quickly, so you feel cold."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-first-look.r8",
+  "title": "The lunch box",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>A lunch box has two walls with air trapped between them. It keeps rice warm for a long time.</p><p class='q-ask'>Why?</p>",
+  "key": "Air is a poor conductor of heat.",
+  "options": [
+   {
+    "text": "Air is a poor conductor, so heat escapes slowly.",
+    "correct": true,
+    "pick": "Is air on the list of good or poor conductors?",
+    "why": "Heat passes through the trapped air slowly, so the rice stays warm for longer."
+   },
+   {
+    "text": "Air is a good conductor, so heat stays inside.",
+    "mis": "HEA-07",
+    "pick": "Good sounds like good at keeping food warm.",
+    "why": "A good conductor would let heat out quickly."
+   },
+   {
+    "text": "The air stops cold from getting in.",
+    "mis": "HEA-11",
+    "pick": "Cold air outside seems to be the problem.",
+    "why": "Cold does not get in. The air slows the heat going out."
+   },
+   {
+    "text": "The air is a source of heat.",
+    "mis": "HEA-10",
+    "pick": "The food stays warm, so something seems to heat it.",
+    "why": "Trapped air makes no heat. It only slows heat loss."
+   }
+  ]
+ }
+]

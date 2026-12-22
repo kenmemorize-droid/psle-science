@@ -330,6 +330,30 @@
    "learn": "P4-heat.html#e1"
   },
   {
+   "id": "HEA-11",
+   "topic": "HEA",
+   "lo": "P4.HEA.C5",
+   "label": "Thinks cold moves from one thing to another",
+   "fix": "Only heat flows, from hotter to colder. A thing gets colder because it loses heat.",
+   "learn": "P4-heat-first-look.html#s4"
+  },
+  {
+   "id": "HEA-12",
+   "topic": "HEA",
+   "lo": "P4.HEA.C7",
+   "label": "Mixes up expanding and contracting",
+   "fix": "Solids, liquids and gases expand when they gain heat and contract when they lose heat.",
+   "learn": "P4-heat-first-look.html#s5"
+  },
+  {
+   "id": "HEA-13",
+   "topic": "HEA",
+   "lo": "P4.HEA.C7",
+   "label": "Mixes up whether a change of state needs heat gain or heat loss",
+   "fix": "Melting and boiling need heat gain. Freezing, and a gas turning back into water, happen when heat is lost.",
+   "learn": "P4-heat-first-look.html#s5"
+  },
+  {
    "id": "HRC-01",
    "topic": "HRC",
    "lo": "P5.HRC.C2",
