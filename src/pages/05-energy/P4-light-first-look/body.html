@@ -1,0 +1,192 @@
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<!-- ============ 1 · Night campsite ============ -->
+<section class="card scene" id="s1" data-title="Night campsite">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise that an object can be seen when it reflects light or when it is a source of light.</p>
+    <p class="eyebrow">Scene 1 · Observe</p>
+    <h2>Where does light come from?</h2>
+    <p class="lead">A <b>source of light</b> gives off its own light. Other things only <b>reflect</b> light.</p>
+    <p class="instr">Tap each thing at the campsite. Is it a source of light?</p>
+  </div>
+  <div class="viewer"><svg id="campSvg" viewBox="0 0 640 360" role="group" aria-label="A campsite at night with eight things to tap"></svg></div>
+  <div class="row room-chips" role="group" aria-label="Things at the campsite" id="campChips"></div>
+  <div class="box room-panel" id="campPanel" aria-live="polite"><p class="muted">Nothing chosen yet.</p></div>
+  <p class="stage-msg" id="campMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> A bright thing is not always a source. The <b>Moon</b> only reflects light from the Sun.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+
+<!-- ============ 2 · How we see ============ -->
+<section class="card scene" id="s2" data-title="How we see" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise that an object can be seen when it reflects light or when it is a source of light.</p>
+    <p class="eyebrow">Scene 2 · Try it · Follow the light</p>
+    <h2>How do we see things?</h2>
+    <p class="lead">We see a thing when <b>light from it enters our eyes</b>.</p>
+    <p class="instr">Change the lamp, what he looks at, and the blindfold. Follow the arrows.</p>
+  </div>
+  <div class="bench-grid">
+    <div class="viewer"><svg id="seeSvg" viewBox="0 0 400 270" role="img" aria-label="A boy, a lamp and a ball on a table"></svg></div>
+    <div>
+      <div id="seeCtl">
+        <div class="ctl" role="group" aria-label="Lamp"><button type="button" class="chip-btn" data-l="on">Lamp on</button><button type="button" class="chip-btn" data-l="off">Lamp off</button></div>
+        <div class="ctl" role="group" aria-label="Look at"><button type="button" class="chip-btn" data-at="ball">Look at the ball</button><button type="button" class="chip-btn" data-at="lamp">Look at the lamp</button></div>
+        <div class="ctl" role="group" aria-label="Blindfold"><button type="button" class="chip-btn" data-f="no">No blindfold</button><button type="button" class="chip-btn" data-f="yes">Blindfold</button></div>
+      </div>
+      <ul class="tasks" id="seeTasks"></ul>
+    </div>
+  </div>
+  <p class="stage-msg" id="seeMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> <b>Source</b>: its own light enters our eyes. <b>Other things</b>: they reflect light from a source into our eyes.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+
+<!-- ============ 3 · Three cards ============ -->
+<section class="card scene" id="s3" data-title="Three cards" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise that light travels in straight lines and thus a shadow is formed when light is completely or partially blocked by an object.</p>
+    <p class="eyebrow">Scene 3 · Try it · Three cards</p>
+    <h2>How does light travel?</h2>
+    <p class="lead">Each card has one small hole. A girl looks for the flame.</p>
+    <p class="instr">Move the cards until she can see the flame.</p>
+  </div>
+  <div class="viewer wide"><svg id="cardSvg" viewBox="0 0 640 230" role="img" aria-label="A candle, three cards with holes and a girl looking"></svg></div>
+  <div class="ctl" id="cardBtns" role="group" aria-label="Move the cards"></div>
+  <p class="stage-msg" id="cardMsg" aria-live="polite"></p>
+  <ul class="tasks" id="cardTasks"></ul>
+  <div class="key"><b>Key idea.</b> Light travels in <b>straight lines</b>.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+
+<!-- ============ 4 · Test bench ============ -->
+<section class="card scene" id="s4" data-title="Test bench" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Recognise that light travels in straight lines and thus a shadow is formed when light is completely or partially blocked by an object.</p>
+    <p class="eyebrow">Scene 4 · Try it · Test bench</p>
+    <h2>How is a shadow formed?</h2>
+    <p class="lead">Light travels in straight lines. When an object <b>blocks</b> it, a shadow forms on the side away from the light.</p>
+    <p class="instr">Tap each object to test it. How dark is its shadow?</p>
+  </div>
+  <div class="viewer wide"><svg id="shSvg" viewBox="0 0 480 230" role="img" aria-label="A torch, an object and a screen"></svg></div>
+  <div class="sh-mats" id="shBtns" role="group" aria-label="Objects to test"></div>
+  <div id="shMsg" aria-live="polite"></div>
+  <div class="bench-log" id="shLog"></div>
+  <div class="key"><b>Key idea.</b> The <b>more light</b> an object blocks, the <b>darker</b> its shadow.</div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+
+<!-- ============ 5 · Predict ============ -->
+<section class="card scene" id="s5" data-title="Predict" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Investigate the variables that affect shadows formed.</p>
+    <p class="eyebrow">Scene 5 · Try it · Predict, then test</p>
+    <h2 id="prTitle">Round 1</h2>
+    <p class="setup" id="prSetup"></p>
+    <p class="instr" id="prInstr">What will happen? Make your prediction.</p>
+  </div>
+  <div class="viewer wide"><svg id="prSvg" viewBox="0 0 480 230" role="img" aria-label="Shadow experiment"></svg></div>
+  <div class="pr-opts" id="prOpts" role="group" aria-label="Predictions"></div>
+  <div id="prResult" aria-live="polite"></div>
+  <div class="pr-track" id="prTrack"></div>
+  <div class="key"><b>Key idea.</b> The <b>distances</b>, and the <b>size, shape and position</b> of the object, all change a shadow.</div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+
+<!-- ============ 6 · Shadow lab ============ -->
+<section class="card scene" id="s6" data-title="Shadow lab" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Investigate the variables that affect shadows formed.</p>
+    <p class="eyebrow">Scene 6 · Try it · Shadow lab</p>
+    <h2>Shadow lab</h2>
+    <p class="lead">Change the ball and the distances. Watch the height of the shadow.</p>
+    <p class="instr">Do the three missions.</p>
+  </div>
+  <div class="viewer wide"><svg id="labSvg" viewBox="0 0 560 270" role="img" aria-label="A torch, a ball and a screen on a ruler"></svg></div>
+  <div class="bench-grid" style="margin-top:12px">
+    <div>
+      <div class="ctl" id="labBall" role="group" aria-label="Ball"><button type="button" class="chip-btn" data-ball="5">Small ball (5 cm)</button><button type="button" class="chip-btn" data-ball="10">Big ball (10 cm)</button></div>
+      <label class="lab-row"><span>Torch to ball</span><input type="range" id="labD" min="20" max="50" step="10"><output id="labDv"></output></label>
+      <label class="lab-row"><span>Torch to screen</span><input type="range" id="labS" min="60" max="100" step="10"><output id="labSv"></output></label>
+      <div class="ctl"><span id="labOut" aria-live="polite"></span><button type="button" class="btn primary" id="labRec">Record result</button></div>
+      <p class="stage-msg" id="labMsg" aria-live="polite"></p>
+    </div>
+    <ul class="tasks" id="labTasks" style="margin-top:0"></ul>
+  </div>
+  <div class="bench-log" id="labLog"></div>
+  <div class="note"><b>Fair test.</b> Change only one thing. Keep everything else the same.</div>
+  <div class="key"><b>Key idea.</b> Object <b>closer to the torch</b>, or screen <b>further from the object</b>: bigger shadow.</div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+
+<!-- ============ 7 · Mystery shadow ============ -->
+<section class="card scene" id="s7" data-title="Mystery shadow" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Investigate the variables that affect shadows formed.</p>
+    <p class="eyebrow">Scene 7 · Mystery case</p>
+    <h2>Mystery shadow</h2>
+    <p class="lead">One object can make two different shadows when it is turned.</p>
+    <p class="instr">Pick a case. Turn the object. Which object made both shadows?</p>
+  </div>
+  <div class="case-specs four" id="mysCases" role="group" aria-label="Cases"></div>
+  <div class="mys-grid">
+    <div class="viewer"><svg id="mysSvg" viewBox="0 0 320 200" role="img" aria-label="Two shadows of one object"></svg></div>
+    <div>
+      <h4 class="mini">Clues</h4>
+      <ul class="ev" id="mysClues"></ul>
+      <button type="button" class="btn" id="mysNext">Turn the object</button>
+    </div>
+  </div>
+  <h4 class="mini mys-h">Which object is it?</h4>
+  <div class="mys-cands" id="mysCands" role="group" aria-label="Objects"></div>
+  <div id="mysMsg" aria-live="polite"></div>
+  <div class="case-score" id="mysScore"></div>
+  <div class="key"><b>Key idea.</b> The <b>shape</b> of a shadow depends on the object and which way it faces the light.</div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+
+<!-- ============ Finale · Light sprint + recap ============ -->
+<section class="card scene" id="s8" data-title="Finale: light sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Sources of light, how shadows form, and the variables that affect them.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Light sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid">
+    <div class="v-col"><h5>Light</h5><ul>
+      <li>A <b>source</b> gives off its own light</li>
+      <li>We see other things because they <b>reflect</b> light into our eyes</li>
+      <li>The Moon is not a source of light</li>
+      <li>Light travels in <b>straight lines</b></li>
+    </ul></div>
+    <div class="v-col"><h5>Shadows</h5><ul>
+      <li>Form when an object <b>blocks</b> light</li>
+      <li>More light blocked: <b>darker</b></li>
+      <li>Object closer to the torch: <b>bigger</b></li>
+      <li>Screen further from the object: <b>bigger</b></li>
+      <li>Turn the object: the <b>shape</b> can change</li>
+    </ul></div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions"><a class="btn primary" href="../index.html#recap">Open recap</a></div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>

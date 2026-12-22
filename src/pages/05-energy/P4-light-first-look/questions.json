@@ -1,0 +1,742 @@
+[
+ {
+  "id": "P4-light-first-look.q1",
+  "title": "At the campsite",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one gives off its own light?</p>",
+  "key": "A source of light gives off its own light.",
+  "options": [
+   {
+    "text": "A firefly",
+    "correct": true,
+    "pick": "Ask: does it make its own light?",
+    "why": "A firefly gives off its own light, so it is a source of light."
+   },
+   {
+    "text": "The Moon",
+    "mis": "LGT-07",
+    "pick": "The Moon looks bright at night.",
+    "why": "The Moon reflects light from the Sun."
+   },
+   {
+    "text": "A shiny spoon",
+    "mis": "LGT-07",
+    "pick": "A shiny spoon looks bright.",
+    "why": "It only reflects light from a source."
+   },
+   {
+    "text": "A white tent",
+    "mis": "LGT-07",
+    "pick": "White things are easy to see.",
+    "why": "The tent only reflects light from a source."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q2",
+  "title": "The torch",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p>Lina switches off her torch.</p><p class='q-ask'>Is the torch a source of light now?</p>",
+  "key": "A source of light gives off its own light.",
+  "options": [
+   {
+    "text": "Yes. A torch is always a source of light.",
+    "mis": "LGT-07",
+    "pick": "A torch is made to give light.",
+    "why": "When it is off, it gives off no light."
+   },
+   {
+    "text": "Yes. We can still see the torch.",
+    "mis": "LGT-08",
+    "pick": "If we can see it, it seems to give off light.",
+    "why": "We see it because it reflects light from another source."
+   },
+   {
+    "text": "No. It gives off no light now.",
+    "correct": true,
+    "pick": "Is any light coming out of it?",
+    "why": "A torch is a source of light only while it is switched on."
+   },
+   {
+    "text": "No. A torch only reflects light.",
+    "mis": "LGT-07",
+    "pick": "The shiny part inside a torch reflects light.",
+    "why": "When it is on, the bulb gives off its own light."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q3",
+  "title": "Reading a book",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p>Mei reads a book under a lamp.</p><p class='q-ask'>How does she see the book?</p>",
+  "key": "We see an object when light from it enters our eyes.",
+  "options": [
+   {
+    "text": "Light goes from her eyes to the book.",
+    "mis": "LGT-08",
+    "pick": "We point our eyes at what we want to see.",
+    "why": "Eyes do not give off light. Light must enter them."
+   },
+   {
+    "text": "Light from the lamp hits the book. The book reflects light into her eyes.",
+    "correct": true,
+    "pick": "Follow the light. Where does it start? Where must it end?",
+    "why": "The book reflects light from the lamp into her eyes."
+   },
+   {
+    "text": "The book gives off its own light.",
+    "mis": "LGT-07",
+    "pick": "The page looks bright under the lamp.",
+    "why": "The book is not a source. It reflects light from the lamp."
+   },
+   {
+    "text": "Light from the lamp hits the book and stays there.",
+    "mis": "LGT-08",
+    "pick": "The lamp lights up the book.",
+    "why": "If no light went from the book to her eyes, she could not see it."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q4",
+  "title": "The blindfold",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p>The lamp is on. Tom puts on a thick blindfold. He cannot see the ball on the table.</p><p class='q-ask'>Why not?</p>",
+  "key": "We see an object when light from it enters our eyes.",
+  "options": [
+   {
+    "text": "The ball stops reflecting light.",
+    "mis": "LGT-08",
+    "pick": "He cannot see it, so it seems the light is gone.",
+    "why": "The lamp is still on, so the ball still reflects light."
+   },
+   {
+    "text": "Light from his eyes cannot reach the ball.",
+    "mis": "LGT-08",
+    "pick": "The blindfold covers his eyes.",
+    "why": "Eyes do not give off light. Light must enter them."
+   },
+   {
+    "text": "The ball is not a source of light.",
+    "mis": "LGT-08",
+    "pick": "Sources of light are easy to see.",
+    "why": "We can also see objects that reflect light."
+   },
+   {
+    "text": "Light from the ball cannot enter his eyes.",
+    "correct": true,
+    "pick": "What does the blindfold block?",
+    "why": "The ball still reflects light, but the blindfold stops it from entering his eyes."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q5",
+  "title": "Straight tube, bent tube",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C2"
+  ],
+  "stem": "<p>Raj looks at a lit torch through a straight tube. He sees the light. He bends the tube. Now he cannot see the light.</p><p class='q-ask'>Why?</p>",
+  "key": "Light travels in straight lines.",
+  "options": [
+   {
+    "text": "Light travels in straight lines, so the bent tube blocks it.",
+    "correct": true,
+    "pick": "Can light turn a corner by itself?",
+    "why": "The light hits the side of the bent tube. It does not reach his eyes."
+   },
+   {
+    "text": "Light bends too slowly to get through.",
+    "mis": "LGT-03",
+    "pick": "The tube bends, so the light seems to need time to bend.",
+    "why": "Light does not bend along the tube. It travels in straight lines."
+   },
+   {
+    "text": "The torch stops being a source of light.",
+    "mis": "LGT-07",
+    "pick": "He cannot see the light any more.",
+    "why": "The torch is still on, so it still gives off light."
+   },
+   {
+    "text": "Light from his eyes cannot reach the torch.",
+    "mis": "LGT-08",
+    "pick": "He is the one looking.",
+    "why": "We see when light enters our eyes, not when it leaves them."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q6",
+  "title": "A shadow on the wall",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C2"
+  ],
+  "stem": "<p>A torch shines on a ball. There is a dark shape on the wall behind the ball.</p><p class='q-ask'>How is the dark shape formed?</p>",
+  "key": "A shadow forms when an object blocks light.",
+  "options": [
+   {
+    "text": "The ball reflects its picture onto the wall.",
+    "mis": "LGT-03",
+    "pick": "The dark shape looks like the ball.",
+    "why": "A shadow is not a reflection. It is where light is blocked."
+   },
+   {
+    "text": "Light bends around the ball and turns dark.",
+    "mis": "LGT-03",
+    "pick": "The shadow is behind the ball.",
+    "why": "Light does not bend around the ball."
+   },
+   {
+    "text": "The ball blocks some of the light from the torch.",
+    "correct": true,
+    "pick": "What is missing from that part of the wall?",
+    "why": "Light travels in straight lines. The ball blocks it, so less light reaches that part of the wall."
+   },
+   {
+    "text": "The ball gives off dark light.",
+    "mis": "LGT-07",
+    "pick": "The dark shape seems to come from the ball.",
+    "why": "There is no dark light. The ball only blocks the light."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q7",
+  "title": "Three sheets",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.C2"
+  ],
+  "stem": "<p>Three sheets are the same size. A torch shines on each one.</p><table class='data'><thead><tr><th scope='col'>Sheet</th><th scope='col'>Light it lets through</th></tr></thead><tbody><tr><td>cardboard</td><td>none</td></tr><tr><td>tracing paper</td><td>some</td></tr><tr><td>clear plastic</td><td>most</td></tr></tbody></table><p class='q-ask'>Which sheet makes the darkest shadow?</p>",
+  "key": "The more light an object blocks, the darker its shadow.",
+  "options": [
+   {
+    "text": "Tracing paper",
+    "mis": "LGT-09",
+    "pick": "You cannot see clearly through it.",
+    "why": "Some light gets through, so its shadow is lighter."
+   },
+   {
+    "text": "Cardboard",
+    "correct": true,
+    "pick": "Which sheet blocks the most light?",
+    "why": "Cardboard lets no light through, so its shadow is the darkest."
+   },
+   {
+    "text": "Clear plastic",
+    "mis": "LGT-09",
+    "pick": "Most light goes in, so it seems to do the most.",
+    "why": "It blocks very little light, so it makes almost no shadow."
+   },
+   {
+    "text": "All the shadows are equally dark",
+    "mis": "LGT-09",
+    "pick": "The sheets are the same size.",
+    "why": "Size does not decide how dark a shadow is. The light blocked does."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q8",
+  "title": "The toy car",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>A toy car is between a torch and a screen. Only the car is moved. It is now closer to the torch.</p><p class='q-ask'>What happens to its shadow?</p>",
+  "key": "Closer to the torch: bigger shadow. Closer to the screen: smaller shadow.",
+  "options": [
+   {
+    "text": "It becomes bigger.",
+    "correct": true,
+    "pick": "Closer to the torch, does the car block more light or less?",
+    "why": "Closer to the torch, the car blocks more of the light, so the shadow is bigger."
+   },
+   {
+    "text": "It becomes smaller.",
+    "mis": "LGT-04",
+    "pick": "Moving away from the screen seems to shrink the shadow.",
+    "why": "The shadow gets smaller when the car moves closer to the screen."
+   },
+   {
+    "text": "It stays the same size.",
+    "mis": "LGT-05",
+    "pick": "The car is still the same size.",
+    "why": "The distances also change the size of a shadow."
+   },
+   {
+    "text": "It disappears.",
+    "mis": "LGT-03",
+    "pick": "The car is now far from the screen.",
+    "why": "The car still blocks light, so there is still a shadow."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q9",
+  "title": "Moving the screen",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>A torch shines on a cup. Only the screen is moved. It is now further from the cup.</p><p class='q-ask'>What happens to the shadow?</p>",
+  "key": "Screen further from the object: bigger shadow.",
+  "options": [
+   {
+    "text": "It becomes smaller.",
+    "mis": "LGT-11",
+    "pick": "Things that are far away look smaller.",
+    "why": "The shadow becomes bigger when the screen is further."
+   },
+   {
+    "text": "It stays the same size.",
+    "mis": "LGT-05",
+    "pick": "The cup did not change.",
+    "why": "The distance from the cup to the screen also matters."
+   },
+   {
+    "text": "It turns into a different object.",
+    "mis": "LGT-10",
+    "pick": "A bigger shadow may look different.",
+    "why": "The cup was not turned, so the outline is still a cup."
+   },
+   {
+    "text": "It becomes bigger.",
+    "correct": true,
+    "pick": "The light keeps spreading out in straight lines.",
+    "why": "The further the screen, the more the light has spread out, so the shadow is bigger."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q10",
+  "title": "Plan a fair test",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>Siti wants to find out if the distance between the torch and the ball changes the size of the shadow.</p><p class='q-ask'>What should she change?</p>",
+  "key": "In a fair test, change only one thing.",
+  "options": [
+   {
+    "text": "The ball and the distance",
+    "mis": "LGT-06",
+    "pick": "Both can change the shadow.",
+    "why": "If two things change, she cannot tell which one made the difference."
+   },
+   {
+    "text": "Only the distance between the torch and the ball",
+    "correct": true,
+    "pick": "What is she testing?",
+    "why": "She changes only the distance she is testing and keeps the ball, torch and screen the same."
+   },
+   {
+    "text": "Only the size of the ball",
+    "mis": "LGT-06",
+    "pick": "Size also changes a shadow.",
+    "why": "That tests the size of the ball, not the distance."
+   },
+   {
+    "text": "Nothing at all",
+    "mis": "LGT-06",
+    "pick": "A fair test sounds like keeping everything the same.",
+    "why": "She must change the one thing she is testing."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q11",
+  "title": "Read the results",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>The torch and the screen stay in place. Only the ball is moved.</p><table class='data'><thead><tr><th scope='col'>Distance from torch to ball</th><th scope='col'>Height of shadow</th></tr></thead><tbody><tr><td>10 cm</td><td>60 cm</td></tr><tr><td>20 cm</td><td>30 cm</td></tr><tr><td>30 cm</td><td>20 cm</td></tr></tbody></table><p class='q-ask'>What do the results show?</p>",
+  "key": "Closer to the torch: bigger shadow. Closer to the screen: smaller shadow.",
+  "options": [
+   {
+    "text": "The closer the ball is to the torch, the smaller the shadow.",
+    "mis": "LGT-04",
+    "pick": "Small distance seems to go with small shadow.",
+    "why": "The smallest distance, 10 cm, has the biggest shadow."
+   },
+   {
+    "text": "The distance does not change the shadow.",
+    "mis": "LGT-05",
+    "pick": "It is the same ball each time.",
+    "why": "The heights are 60, 30 and 20 cm. They are different."
+   },
+   {
+    "text": "The closer the ball is to the torch, the bigger the shadow.",
+    "correct": true,
+    "pick": "Find the smallest distance. How tall is its shadow?",
+    "why": "At 10 cm the shadow is the tallest, 60 cm."
+   },
+   {
+    "text": "A bigger ball makes a bigger shadow.",
+    "mis": "LGT-06",
+    "pick": "This is true for other tests.",
+    "why": "The ball was not changed here, so the results cannot show this."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.q12",
+  "title": "Two shadows, one object",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>An object makes a <b>round</b> shadow. When it is turned, it makes a <b>thin straight</b> shadow.</p><p class='q-ask'>Which object is it?</p>",
+  "key": "Turn an object and the shape of its shadow can change.",
+  "options": [
+   {
+    "text": "A ball",
+    "mis": "LGT-10",
+    "pick": "A ball makes a round shadow.",
+    "why": "A ball makes a round shadow whichever way it is turned."
+   },
+   {
+    "text": "A cube",
+    "mis": "LGT-10",
+    "pick": "A cube has straight sides.",
+    "why": "A cube cannot make a round shadow."
+   },
+   {
+    "text": "A thick round tin",
+    "mis": "LGT-10",
+    "pick": "A tin can make a round shadow.",
+    "why": "From the side a thick tin makes a rectangle, not a thin line."
+   },
+   {
+    "text": "A plate",
+    "correct": true,
+    "pick": "Which object is round but also flat?",
+    "why": "From the front, a plate is round. From the edge, it is thin and straight."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r1",
+  "title": "In the living room",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one is a source of light?</p>",
+  "key": "A source of light gives off its own light.",
+  "options": [
+   {
+    "text": "A mirror on the wall",
+    "mis": "LGT-07",
+    "pick": "A mirror can look very bright.",
+    "why": "A mirror only reflects light."
+   },
+   {
+    "text": "A television that is switched on",
+    "correct": true,
+    "pick": "Which one makes its own light?",
+    "why": "The screen gives off its own light when it is on."
+   },
+   {
+    "text": "A window in the day",
+    "mis": "LGT-07",
+    "pick": "Light comes in through the window.",
+    "why": "The light comes from the Sun, not from the window."
+   },
+   {
+    "text": "A shiny gold cup",
+    "mis": "LGT-07",
+    "pick": "It shines.",
+    "why": "It shines because it reflects light."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r2",
+  "title": "Seeing a cat",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.C1"
+  ],
+  "stem": "<p>In the day, Ravi sees a cat in the garden.</p><p class='q-ask'>How does the light travel?</p>",
+  "key": "We see an object when light from it enters our eyes.",
+  "options": [
+   {
+    "text": "Ravi’s eyes → cat",
+    "mis": "LGT-08",
+    "pick": "He looks at the cat.",
+    "why": "Eyes do not give off light."
+   },
+   {
+    "text": "Cat → Sun → Ravi’s eyes",
+    "mis": "LGT-08",
+    "pick": "The Sun is part of it.",
+    "why": "Light starts from the source, the Sun."
+   },
+   {
+    "text": "Sun → Ravi’s eyes → cat",
+    "mis": "LGT-08",
+    "pick": "The Sun is the source.",
+    "why": "To see the cat, light must go from the cat to his eyes."
+   },
+   {
+    "text": "Sun → cat → Ravi’s eyes",
+    "correct": true,
+    "pick": "Start at the source. End at the eyes.",
+    "why": "The cat reflects light from the Sun into his eyes."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r3",
+  "title": "Behind the door",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.C2"
+  ],
+  "stem": "<p>A lamp is on in the next room. The light makes a bright patch on the floor with straight edges.</p><p class='q-ask'>What do the straight edges show?</p>",
+  "key": "Light travels in straight lines.",
+  "options": [
+   {
+    "text": "Light bends around the door.",
+    "mis": "LGT-03",
+    "pick": "Light gets into the room.",
+    "why": "If light bent around the door, there would be no clear edge."
+   },
+   {
+    "text": "The floor is a source of light.",
+    "mis": "LGT-07",
+    "pick": "The patch on the floor is bright.",
+    "why": "The floor reflects light from the lamp."
+   },
+   {
+    "text": "Light travels in straight lines.",
+    "correct": true,
+    "pick": "Can light curve around the door?",
+    "why": "The door blocks part of the light, and the edge of the patch is straight."
+   },
+   {
+    "text": "The door reflects its picture on the floor.",
+    "mis": "LGT-03",
+    "pick": "The edge looks like the edge of the door.",
+    "why": "The dark part is where the door blocks light."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r4",
+  "title": "A lighter shadow",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.C2"
+  ],
+  "stem": "<p>A sheet makes a shadow that is lighter than the shadow of a book.</p><p class='q-ask'>What does this tell you about the sheet?</p>",
+  "key": "The more light an object blocks, the darker its shadow.",
+  "options": [
+   {
+    "text": "It lets some light through.",
+    "correct": true,
+    "pick": "Why would a shadow be lighter?",
+    "why": "Some light reaches the screen, so the shadow is lighter."
+   },
+   {
+    "text": "It lets no light through.",
+    "mis": "LGT-09",
+    "pick": "It still makes a shadow.",
+    "why": "Then its shadow would be as dark as the shadow of the book."
+   },
+   {
+    "text": "It gives off its own light.",
+    "mis": "LGT-07",
+    "pick": "A light shadow seems to need more light.",
+    "why": "The light comes from the torch and passes through the sheet."
+   },
+   {
+    "text": "It must be smaller than the book.",
+    "mis": "LGT-05",
+    "pick": "Small things seem to make weak shadows.",
+    "why": "Size changes how big the shadow is, not how dark."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r5",
+  "title": "Shadow puppet",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>Ken wants the shadow of his puppet to be <b>smaller</b>. The torch and the screen stay in place.</p><p class='q-ask'>What should he do?</p>",
+  "key": "Closer to the torch: bigger shadow. Closer to the screen: smaller shadow.",
+  "options": [
+   {
+    "text": "Move the puppet closer to the torch",
+    "mis": "LGT-04",
+    "pick": "Moving it away from the screen seems to shrink the shadow.",
+    "why": "That makes the shadow bigger."
+   },
+   {
+    "text": "Move the puppet closer to the screen",
+    "correct": true,
+    "pick": "Which way makes the puppet block less light?",
+    "why": "Further from the torch and closer to the screen, the shadow is smaller."
+   },
+   {
+    "text": "Nothing. The puppet is always the same size.",
+    "mis": "LGT-05",
+    "pick": "The puppet does not change size.",
+    "why": "Its distance from the torch changes the shadow."
+   },
+   {
+    "text": "Turn to face the other way himself",
+    "mis": "LGT-02",
+    "pick": "He is the one holding the puppet.",
+    "why": "The shadow depends on the torch, puppet and screen."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r6",
+  "title": "Screen moved nearer",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>The torch and the toy stay in place. The screen is moved closer to the toy.</p><p class='q-ask'>What happens to the shadow?</p>",
+  "key": "Screen closer to the object: smaller shadow.",
+  "options": [
+   {
+    "text": "It becomes bigger.",
+    "mis": "LGT-11",
+    "pick": "Things that are nearer look bigger.",
+    "why": "The shadow is bigger when the screen is further away."
+   },
+   {
+    "text": "It stays the same size.",
+    "mis": "LGT-05",
+    "pick": "The toy is the same.",
+    "why": "The distance to the screen also matters."
+   },
+   {
+    "text": "It moves to the torch side of the toy.",
+    "mis": "LGT-02",
+    "pick": "The screen moved towards the torch.",
+    "why": "A shadow is always on the side away from the light."
+   },
+   {
+    "text": "It becomes smaller.",
+    "correct": true,
+    "pick": "The light has less distance to spread out.",
+    "why": "A nearer screen catches a smaller shadow."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r7",
+  "title": "The ice cream cone",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>An empty ice cream cone is held in front of a torch and turned in different ways.</p><p class='q-ask'>Which two shadows can it make?</p>",
+  "key": "Turn an object and the shape of its shadow can change.",
+  "options": [
+   {
+    "text": "A triangle and a round shape",
+    "correct": true,
+    "pick": "Look at it from the side. Then look at its round opening.",
+    "why": "From the side it is a triangle. From the open end it is round."
+   },
+   {
+    "text": "Only a triangle",
+    "mis": "LGT-10",
+    "pick": "A cone looks like a triangle.",
+    "why": "With the open end facing the torch, the shadow is round."
+   },
+   {
+    "text": "Only a round shape",
+    "mis": "LGT-10",
+    "pick": "The opening is round.",
+    "why": "From the side, the shadow is a triangle."
+   },
+   {
+    "text": "A square and a triangle",
+    "mis": "LGT-10",
+    "pick": "Two different shapes seem right.",
+    "why": "No side of a cone is square."
+   }
+  ]
+ },
+ {
+  "id": "P4-light-first-look.r8",
+  "title": "What went wrong?",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.LGT.P1"
+  ],
+  "stem": "<p>Ali tests if a bigger ball makes a bigger shadow.</p><table class='data'><thead><tr><th scope='col'>Test</th><th scope='col'>Ball</th><th scope='col'>Torch to ball</th></tr></thead><tbody><tr><td>1</td><td>small</td><td>30 cm</td></tr><tr><td>2</td><td>big</td><td>10 cm</td></tr></tbody></table><p class='q-ask'>Why is this not a fair test?</p>",
+  "key": "In a fair test, change only one thing.",
+  "options": [
+   {
+    "text": "He used two different balls.",
+    "mis": "LGT-06",
+    "pick": "The balls are not the same.",
+    "why": "He must change the ball. That is what he is testing."
+   },
+   {
+    "text": "He should not use a torch.",
+    "mis": "LGT-06",
+    "pick": "The torch is the same each time.",
+    "why": "He needs the same torch to make both shadows."
+   },
+   {
+    "text": "He changed the ball and the distance.",
+    "correct": true,
+    "pick": "How many things are different between the two tests?",
+    "why": "Two things changed, so he cannot tell which one changed the shadow."
+   },
+   {
+    "text": "Nothing is wrong. Only the ball matters.",
+    "mis": "LGT-05",
+    "pick": "A bigger ball does make a bigger shadow.",
+    "why": "The distance also changes the shadow, so it must stay the same."
+   }
+  ]
+ }
+]
