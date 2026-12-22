@@ -1,0 +1,783 @@
+[
+ {
+  "id": "P3-life-cycles-first-look.q1",
+  "title": "Why it is a cycle",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.C1"
+  ],
+  "stem": "<p>A hen lays eggs. Chicks hatch from the eggs and grow into adult chickens.</p><p class='q-ask'>Why do we call this a life <b>cycle</b>?</p>",
+  "key": "A life cycle goes round: the adult makes eggs or seeds, and the stages start again.",
+  "options": [
+   {
+    "text": "The chicken stops growing when it becomes an adult.",
+    "mis": "LCY-04",
+    "pick": "The adult is the last picture in the row.",
+    "why": "The adult does stop growing, but that is not what makes a cycle. A cycle has stages that start again."
+   },
+   {
+    "text": "The adult lays eggs, so the stages start again.",
+    "correct": true,
+    "pick": "Ask: what does the adult do next?",
+    "why": "The adult hen lays eggs. New chicks hatch from them, so the same stages repeat. That is why it is a cycle."
+   },
+   {
+    "text": "Every life cycle has exactly three stages.",
+    "mis": "LCY-06",
+    "pick": "The chicken has three stages.",
+    "why": "A butterfly has four stages. The number of stages is not what makes it a cycle; the stages repeating is."
+   },
+   {
+    "text": "The egg is the end of the life cycle.",
+    "mis": "LCY-04",
+    "pick": "Many pictures start or end with the egg.",
+    "why": "A cycle has no end. The egg hatches and the stages go round again."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q2",
+  "title": "Different life cycles",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.C1"
+  ],
+  "stem": "<p class='q-ask'>Which statement about life cycles is correct?</p>",
+  "key": "Different living things have different life cycles: different stages, and different lengths of time.",
+  "options": [
+   {
+    "text": "All animals have the same life cycle.",
+    "mis": "LCY-06",
+    "pick": "Many animals start as eggs.",
+    "why": "A butterfly has four stages and a chicken has three. Animals do not all have the same life cycle."
+   },
+   {
+    "text": "Plants do not have life cycles.",
+    "mis": "LCY-06",
+    "pick": "Plants do not lay eggs or hatch.",
+    "why": "Plants have a life cycle too: seed, young plant, adult plant, then seeds again."
+   },
+   {
+    "text": "Every life cycle takes the same length of time.",
+    "mis": "LCY-06",
+    "pick": "Each life cycle goes round once.",
+    "why": "Some living things go through their life cycle in a few weeks. Others take years."
+   },
+   {
+    "text": "Different living things have different life cycles.",
+    "correct": true,
+    "pick": "Compare a chicken with a butterfly.",
+    "why": "They go through different stages, and each stage lasts a different length of time."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q3",
+  "title": "A young bean plant",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>The picture shows a green bean plant. It has roots, a stem and leaves. It has no flowers yet.</p><p class='q-ask'>Which stage of its life cycle is it in?</p>",
+  "figure": "<svg viewBox='0 0 200 150' width='200' height='150' role='img' aria-label='A green bean plant with roots, a stem and four leaves, and no flowers'><rect x='0' y='104' width='200' height='46' fill='#B45309' fill-opacity='.35'/><path d='M100 104 v26 M100 112 l-14 18 M100 116 l12 16' stroke='#92400E' stroke-width='2.5' fill='none' stroke-linecap='round'/><path d='M100 104 V40' stroke='#15803D' stroke-width='4' fill='none' stroke-linecap='round'/><ellipse cx='80' cy='78' rx='18' ry='8' fill='#22C55E' transform='rotate(-20 80 78)'/><ellipse cx='120' cy='70' rx='18' ry='8' fill='#22C55E' transform='rotate(20 120 70)'/><ellipse cx='84' cy='46' rx='15' ry='7' fill='#4ADE80' transform='rotate(-30 84 46)'/><ellipse cx='116' cy='40' rx='15' ry='7' fill='#4ADE80' transform='rotate(30 116 40)'/></svg>",
+  "key": "Roots, stem and leaves but no flowers: a young plant.",
+  "options": [
+   {
+    "text": "Young plant",
+    "correct": true,
+    "pick": "Check for flowers.",
+    "why": "It has roots, a stem and leaves but no flowers, so it is a young plant."
+   },
+   {
+    "text": "Seed",
+    "mis": "LCY-05",
+    "pick": "The plant is still small.",
+    "why": "A seed has no stem or leaves. This plant has already grown leaves."
+   },
+   {
+    "text": "Adult plant",
+    "mis": "LCY-05",
+    "pick": "It has roots, a stem and leaves, like a grown plant.",
+    "why": "An adult plant has flowers, and later fruits. This plant has no flowers yet."
+   },
+   {
+    "text": "It has finished its life cycle.",
+    "mis": "LCY-04",
+    "pick": "It looks like it will not change much more.",
+    "why": "It will still grow, make flowers, and then fruits with seeds."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q4",
+  "title": "Siti’s growth record",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Siti planted a green bean seed and recorded what she saw.</p><p class='q-ask'>On which day did Siti <b>first</b> record the plant as an <b>adult plant</b>?</p>",
+  "figure": "<table class='data'><tr><th>Day</th><th>Height (cm)</th><th>What Siti saw</th></tr><tr><td>0</td><td>0</td><td>seed planted in soil</td></tr><tr><td>7</td><td>4</td><td>a stem and two leaves</td></tr><tr><td>21</td><td>15</td><td>many more leaves</td></tr><tr><td>35</td><td>28</td><td>first flowers</td></tr><tr><td>49</td><td>32</td><td>green pods (fruits)</td></tr></table>",
+  "key": "A plant is an adult plant once it has flowers. The flowers then become fruits with seeds.",
+  "options": [
+   {
+    "text": "Day 7",
+    "mis": "LCY-05",
+    "pick": "The plant had a stem and leaves.",
+    "why": "A stem and leaves but no flowers: still a young plant."
+   },
+   {
+    "text": "Day 21",
+    "mis": "LCY-05",
+    "pick": "The plant had grown a lot and had many leaves.",
+    "why": "Height and leaves do not make it an adult. On Day 21 there were still no flowers."
+   },
+   {
+    "text": "Day 35",
+    "correct": true,
+    "pick": "Look for the first day with flowers.",
+    "why": "Flowers first appear on Day 35. A plant with flowers is an adult plant."
+   },
+   {
+    "text": "Day 49",
+    "mis": "LCY-05",
+    "pick": "Fruits with seeds look like the last stage.",
+    "why": "The plant was already an adult plant on Day 35. The fruits form from the flowers of an adult plant."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q5",
+  "title": "Testing the amount of water",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Sam wants to find out if the <b>amount of water</b> given each day affects the height of a green bean plant.</p><p class='q-ask'>Which two set-ups should he compare?</p>",
+  "figure": "<table class='data'><tr><th>Set-up</th><th>Water each day</th><th>Place</th><th>Type of soil</th></tr><tr><td>A</td><td>50 ml</td><td>sunny window</td><td>garden soil</td></tr><tr><td>B</td><td>100 ml</td><td>sunny window</td><td>garden soil</td></tr><tr><td>C</td><td>100 ml</td><td>dark cupboard</td><td>garden soil</td></tr><tr><td>D</td><td>50 ml</td><td>sunny window</td><td>sand</td></tr></table>",
+  "key": "Compare two set-ups that differ only in the thing being tested.",
+  "options": [
+   {
+    "text": "A and C",
+    "mis": "LCY-11",
+    "pick": "Their amounts of water are different.",
+    "why": "The water and the place are both different. Sam could not tell which one changed the height."
+   },
+   {
+    "text": "A and B",
+    "correct": true,
+    "pick": "Find two set-ups that differ ONLY in water.",
+    "why": "A and B differ only in the amount of water. The place and the soil are the same."
+   },
+   {
+    "text": "A and D",
+    "mis": "LCY-11",
+    "pick": "Both are in the sunny place.",
+    "why": "They get the same amount of water (50 ml), so they cannot test water. The soil is different instead."
+   },
+   {
+    "text": "B and C",
+    "mis": "LCY-11",
+    "pick": "They have the same water and the same soil.",
+    "why": "They get the same amount of water, so they test the place, not the water."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q6",
+  "title": "Testing light",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Aisha wants to find out if <b>light</b> affects how tall a bean plant grows. She puts pot P near a sunny window and pot Q in a dark cupboard.</p><p class='q-ask'>Which of these must she keep the same for both pots?</p>",
+  "key": "Change only the thing you are testing. Keep everything else that could affect the plant the same.",
+  "options": [
+   {
+    "text": "Only the type of seed",
+    "mis": "LCY-11",
+    "pick": "Using the same kind of plant is important.",
+    "why": "The type of seed must be the same, but so must the water and the soil. Any of them could change the height."
+   },
+   {
+    "text": "The amount of light",
+    "mis": "LCY-11",
+    "pick": "In a fair test, things are kept the same.",
+    "why": "Light is what she is testing, so it is the one thing she changes."
+   },
+   {
+    "text": "The height of the plants after two weeks",
+    "mis": "LCY-11",
+    "pick": "She wants to compare the heights.",
+    "why": "The height is the result she measures. She cannot keep it the same."
+   },
+   {
+    "text": "The type of seed, the amount of water and the type of soil",
+    "correct": true,
+    "pick": "Keep everything except the light the same.",
+    "why": "Only the light is changed. Everything else that could affect growth is kept the same."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q7",
+  "title": "Four stages",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which group of animals all have <b>four</b> stages in their life cycles?</p>",
+  "key": "4 stages (egg, larva, pupa, adult): butterfly, beetle, mosquito.",
+  "options": [
+   {
+    "text": "butterfly, beetle, mosquito",
+    "correct": true,
+    "pick": "Which animals have a larva and a pupa?",
+    "why": "All three go through egg, larva, pupa and adult."
+   },
+   {
+    "text": "butterfly, grasshopper, mosquito",
+    "mis": "LCY-01",
+    "pick": "All three are insects that fly.",
+    "why": "A grasshopper has three stages: egg, nymph, adult."
+   },
+   {
+    "text": "cockroach, beetle, frog",
+    "mis": "LCY-01",
+    "pick": "Their young look different from what you expect.",
+    "why": "A cockroach (egg, nymph, adult) and a frog (egg, tadpole, adult) have three stages."
+   },
+   {
+    "text": "chicken, frog, butterfly",
+    "mis": "LCY-01",
+    "pick": "All of them start from eggs.",
+    "why": "A chicken and a frog have three stages. Only the butterfly has four."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q8",
+  "title": "Tadpoles in a pond",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p>Mei found tadpoles swimming in a pond.</p><p class='q-ask'>Which statement about the tadpoles is correct?</p>",
+  "key": "A tadpole is the young stage of a frog. It looks different from the adult but grows into one.",
+  "options": [
+   {
+    "text": "They are a kind of fish.",
+    "mis": "LCY-07",
+    "pick": "They swim in water and have tails.",
+    "why": "A tadpole is not a fish. It is the young stage of a frog."
+   },
+   {
+    "text": "They will grow into fish.",
+    "mis": "LCY-07",
+    "pick": "They look like small fish.",
+    "why": "Tadpoles grow into frogs, not fish."
+   },
+   {
+    "text": "They are young frogs. They will grow into adult frogs.",
+    "correct": true,
+    "pick": "A young animal can look very different from its adult.",
+    "why": "A tadpole is the young of a frog. It grows legs, loses its tail and becomes an adult frog."
+   },
+   {
+    "text": "They are adult frogs that have not grown legs.",
+    "mis": "LCY-07",
+    "pick": "Frogs live in ponds too.",
+    "why": "An adult frog has four legs and no tail. A tadpole is the young stage."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q9",
+  "title": "The stage that does not feed",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>In the life cycle of a butterfly, which stage does <b>not</b> feed?</p>",
+  "key": "The pupa does not feed. The adult forms inside it.",
+  "options": [
+   {
+    "text": "Larva",
+    "mis": "LCY-02",
+    "pick": "The larva is young and small.",
+    "why": "The larva (caterpillar) eats a lot. It eats leaves and grows quickly."
+   },
+   {
+    "text": "Pupa",
+    "correct": true,
+    "pick": "Which stage stays inside a case?",
+    "why": "The pupa does not feed. The adult butterfly forms inside it."
+   },
+   {
+    "text": "Adult",
+    "mis": "LCY-02",
+    "pick": "The adult has finished growing.",
+    "why": "The adult butterfly feeds on nectar from flowers."
+   },
+   {
+    "text": "Every stage feeds.",
+    "mis": "LCY-02",
+    "pick": "All living things need food.",
+    "why": "Living things need food, but the pupa does not feed. It uses food it stored when it was a larva."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q10",
+  "title": "Like the adult",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which young stage looks like its adult, but is smaller and has no wings?</p>",
+  "key": "A nymph looks like the adult, but it is smaller and has no wings.",
+  "options": [
+   {
+    "text": "Caterpillar",
+    "mis": "LCY-02",
+    "pick": "It is a young insect.",
+    "why": "A caterpillar is a larva. It looks very different from the adult butterfly."
+   },
+   {
+    "text": "Tadpole",
+    "mis": "LCY-07",
+    "pick": "It is a young animal.",
+    "why": "A tadpole looks very different from an adult frog: it has a tail, and no legs at first."
+   },
+   {
+    "text": "Mosquito pupa",
+    "mis": "LCY-02",
+    "pick": "It is a young insect that lives in water.",
+    "why": "A pupa looks different from the adult and does not feed."
+   },
+   {
+    "text": "Grasshopper nymph",
+    "correct": true,
+    "pick": "Which young has the same body shape as its adult?",
+    "why": "A grasshopper nymph has the same shape as the adult. It is smaller and has no wings yet."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q11",
+  "title": "A mosquito in order",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which shows the stages of a mosquito’s life cycle in the correct order?</p>",
+  "key": "4 stages in order: egg → larva → pupa → adult.",
+  "options": [
+   {
+    "text": "egg → larva → pupa → adult",
+    "correct": true,
+    "pick": "The larva eats and grows before it becomes a pupa.",
+    "why": "The larva hatches from the egg, becomes a pupa, and the adult comes out of the pupa."
+   },
+   {
+    "text": "egg → pupa → larva → adult",
+    "mis": "LCY-03",
+    "pick": "Pupa and larva are both in the middle.",
+    "why": "The larva comes before the pupa. The adult comes out of the pupa."
+   },
+   {
+    "text": "egg → nymph → adult",
+    "mis": "LCY-01",
+    "pick": "Mosquitoes are insects, and some insects have nymphs.",
+    "why": "A mosquito has four stages with a larva and a pupa. A nymph is in the life cycle of a cockroach or a grasshopper."
+   },
+   {
+    "text": "larva → egg → pupa → adult",
+    "mis": "LCY-03",
+    "pick": "The larva is the first thing you see in the water.",
+    "why": "The life cycle starts with the egg. The larva hatches from the egg."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q12",
+  "title": "The missing stage",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p>A beetle’s life cycle: egg → larva → <b>?</b> → adult</p><p class='q-ask'>Which is the missing stage, and what is it like?</p>",
+  "key": "The pupa comes between the larva and the adult. It does not feed; the adult forms inside it.",
+  "options": [
+   {
+    "text": "Nymph: it looks like the adult but is smaller",
+    "mis": "LCY-01",
+    "pick": "Many insects have a stage that looks like a small adult.",
+    "why": "A beetle has no nymph. A beetle has four stages: egg, larva, pupa, adult."
+   },
+   {
+    "text": "Pupa: it eats a lot to grow",
+    "mis": "LCY-02",
+    "pick": "You named the right stage.",
+    "why": "The stage is the pupa, but the pupa does not feed. It is the larva that eats a lot."
+   },
+   {
+    "text": "Pupa: it does not feed, and the adult forms inside it",
+    "correct": true,
+    "pick": "Which stage comes between the larva and the adult?",
+    "why": "The pupa does not feed. The adult beetle forms inside it."
+   },
+   {
+    "text": "Young beetle: it looks exactly like the adult",
+    "mis": "LCY-02",
+    "pick": "The stage just before the adult should look like the adult.",
+    "why": "The stage before the adult beetle is the pupa. It looks different from the adult."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q13",
+  "title": "Turning over pails",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p>Mosquitoes can spread diseases such as dengue. Families are asked to turn over pails and empty the water from flower-pot trays.</p><p class='q-ask'>How does this help?</p>",
+  "key": "Mosquitoes lay eggs on stagnant water, and the larva and pupa live in it. No water: the young cannot become adults.",
+  "options": [
+   {
+    "text": "It kills the adult mosquitoes that are flying around.",
+    "mis": "LCY-12",
+    "pick": "Fewer mosquitoes means fewer bites.",
+    "why": "Turning over a pail does not touch the flying adults. It removes the water that the eggs, larvae and pupae need."
+   },
+   {
+    "text": "Mosquitoes drink the water, so without it they die.",
+    "mis": "LCY-12",
+    "pick": "Living things need water.",
+    "why": "That is not how it helps. The water is where mosquitoes lay eggs and where the young live."
+   },
+   {
+    "text": "It stops mosquitoes from flying into the house.",
+    "mis": "LCY-12",
+    "pick": "The pails and trays are near the house.",
+    "why": "Emptying water does not block mosquitoes from flying in. It stops new mosquitoes from growing."
+   },
+   {
+    "text": "Mosquitoes lay eggs on stagnant water. Without the water, the young cannot grow into adults.",
+    "correct": true,
+    "pick": "Which stages of a mosquito live in water?",
+    "why": "The eggs are laid on still water, and the larva and pupa live in it. Removing the water breaks the life cycle."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.q14",
+  "title": "Fish in a pond",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p>Some fish that eat mosquito larvae are put into a pond.</p><p class='q-ask'>How does this help to reduce the number of mosquitoes?</p>",
+  "key": "Larvae that are eaten never become pupae or adults, so fewer adults lay eggs.",
+  "options": [
+   {
+    "text": "The fish eat the adult mosquitoes.",
+    "mis": "LCY-12",
+    "pick": "Fish eat insects.",
+    "why": "Adult mosquitoes fly in the air. The fish eat the larvae in the water."
+   },
+   {
+    "text": "Fewer larvae become pupae and then adults, so fewer adults lay eggs.",
+    "correct": true,
+    "pick": "Follow the life cycle after the larva.",
+    "why": "A larva that is eaten never becomes a pupa or an adult. Fewer adults means fewer eggs."
+   },
+   {
+    "text": "The mosquito eggs stop hatching when fish are in the pond.",
+    "mis": "LCY-12",
+    "pick": "The fish are in the water where the eggs are.",
+    "why": "The fish eat larvae. They do not stop eggs from hatching."
+   },
+   {
+    "text": "The larvae change into adults right away, without becoming pupae.",
+    "mis": "LCY-03",
+    "pick": "The larvae want to escape the fish.",
+    "why": "A mosquito always goes egg → larva → pupa → adult. Larvae that are eaten never become adults."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r1",
+  "title": "Testing the soil",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Ben wants to find out if the <b>type of soil</b> affects how tall a bean plant grows. Set-up X has garden soil, 50 ml of water each day, is near a window and has 1 seed.</p><p class='q-ask'>Which set-up should he compare with set-up X?</p>",
+  "key": "Change only the soil. Keep the water, the place and the number of seeds the same.",
+  "options": [
+   {
+    "text": "sand, 50 ml of water, near a window, 1 seed",
+    "correct": true,
+    "pick": "Change the soil and nothing else.",
+    "why": "Only the soil is different, so any difference in height comes from the soil."
+   },
+   {
+    "text": "sand, 100 ml of water, near a window, 1 seed",
+    "mis": "LCY-11",
+    "pick": "The soil is different, which is what he is testing.",
+    "why": "The water is also different. Ben could not tell whether the soil or the water made the difference."
+   },
+   {
+    "text": "garden soil, 50 ml of water, in a cupboard, 1 seed",
+    "mis": "LCY-11",
+    "pick": "It is a different set-up from X.",
+    "why": "The soil is the same, so it cannot test the soil. Only the place is changed."
+   },
+   {
+    "text": "sand, 50 ml of water, in a cupboard, 3 seeds",
+    "mis": "LCY-11",
+    "pick": "The soil is different, which is what he is testing.",
+    "why": "The place and the number of seeds are also different. Too many things are changed."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r2",
+  "title": "Ravi’s two pots",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Ravi gave pot A 20 ml of water each day and kept it in the shade. He gave pot B 80 ml of water each day and kept it in the sun. After two weeks, the plant in pot B was taller.</p><p class='q-ask'>Can Ravi say that more water made the plant grow taller?</p>",
+  "key": "If two things are changed, you cannot tell which one caused the result.",
+  "options": [
+   {
+    "text": "Yes, because pot B got more water and grew taller.",
+    "mis": "LCY-11",
+    "pick": "More water and a taller plant go together.",
+    "why": "Pot B also got more light. The sun could have made it taller."
+   },
+   {
+    "text": "Yes, because the plant in pot B is the taller one.",
+    "mis": "LCY-11",
+    "pick": "The result shows a difference.",
+    "why": "There is a difference, but two things were changed. Ravi cannot tell which one caused it."
+   },
+   {
+    "text": "No, because both the water and the amount of light were different.",
+    "correct": true,
+    "pick": "Count how many things were changed.",
+    "why": "The water and the light were both changed, so it is not a fair test."
+   },
+   {
+    "text": "No, because plants should not be given any water.",
+    "mis": "LCY-11",
+    "pick": "Too much water can be bad for plants.",
+    "why": "Plants need water to grow. The problem is that two things were changed at once."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r3",
+  "title": "Where larvae live",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which place is most likely to have mosquito larvae?</p>",
+  "key": "Mosquito larvae live in stagnant water: still water that is left standing.",
+  "options": [
+   {
+    "text": "A dry, empty flower pot",
+    "mis": "LCY-12",
+    "pick": "Mosquitoes are often found near plants.",
+    "why": "Mosquito larvae need water. A dry pot has none."
+   },
+   {
+    "text": "A pail with rainwater left in it for a week",
+    "correct": true,
+    "pick": "Where is there still water left standing?",
+    "why": "Rainwater left in a pail is stagnant water. Mosquitoes lay eggs on it, and the larvae live in it."
+   },
+   {
+    "text": "A fast-flowing stream",
+    "mis": "LCY-12",
+    "pick": "Larvae live in water.",
+    "why": "Larvae live in still water. Fast-flowing water is not stagnant."
+   },
+   {
+    "text": "A bag of dry rice",
+    "mis": "LCY-12",
+    "pick": "Some insects are found in food.",
+    "why": "Mosquito larvae live in water, not in dry food."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r4",
+  "title": "Changing vase water",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p>Mr Lim changes the water in his vase every few days to keep mosquitoes away.</p><p class='q-ask'>Which statement explains how this helps?</p>",
+  "key": "Throwing the old water away removes the young mosquitoes before they become adults.",
+  "options": [
+   {
+    "text": "Mosquitoes cannot lay eggs on clean water.",
+    "mis": "LCY-12",
+    "pick": "Fresh water looks clean.",
+    "why": "Mosquitoes can lay eggs on clean, still water too."
+   },
+   {
+    "text": "Adult mosquitoes cannot fly near a vase.",
+    "mis": "LCY-12",
+    "pick": "The vase is a small space.",
+    "why": "Adults can fly anywhere. Changing the water stops young ones from growing."
+   },
+   {
+    "text": "Changing the water kills the adult mosquitoes in the house.",
+    "mis": "LCY-12",
+    "pick": "Fewer mosquitoes are seen afterwards.",
+    "why": "The adults are not in the water. Changing it removes the larvae and pupae."
+   },
+   {
+    "text": "Larvae and pupae in the old water are thrown away before they can become adults.",
+    "correct": true,
+    "pick": "Which stages live in the water?",
+    "why": "The larvae and pupae live in the water. Throwing it away stops them from becoming adults."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r5",
+  "title": "From young plant to adult plant",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P1"
+  ],
+  "stem": "<p>Jun recorded a bean plant every two weeks.</p><p class='q-ask'>Between which weeks did the plant change from a young plant to an adult plant?</p>",
+  "figure": "<table class='data'><tr><th>Week</th><th>Height (cm)</th><th>What Jun saw</th></tr><tr><td>1</td><td>3</td><td>a stem and two leaves</td></tr><tr><td>3</td><td>10</td><td>more leaves</td></tr><tr><td>5</td><td>22</td><td>more leaves, no flowers</td></tr><tr><td>7</td><td>27</td><td>flowers</td></tr><tr><td>9</td><td>30</td><td>pods (fruits)</td></tr></table>",
+  "key": "The plant became an adult plant when the first flowers appeared.",
+  "options": [
+   {
+    "text": "Between Week 1 and Week 3",
+    "mis": "LCY-05",
+    "pick": "The plant grew many more leaves.",
+    "why": "More leaves do not make it an adult. There were still no flowers in Week 3."
+   },
+   {
+    "text": "Between Week 5 and Week 7",
+    "correct": true,
+    "pick": "Find when the first flowers appear.",
+    "why": "There were no flowers in Week 5 and flowers in Week 7. A plant with flowers is an adult plant."
+   },
+   {
+    "text": "Between Week 7 and Week 9",
+    "mis": "LCY-05",
+    "pick": "Fruits look like the last stage.",
+    "why": "It was already an adult plant in Week 7. The fruits come from the flowers of an adult plant."
+   },
+   {
+    "text": "Between Week 3 and Week 5",
+    "mis": "LCY-05",
+    "pick": "The plant grew the most then.",
+    "why": "A big change in height does not make a plant an adult. It needs flowers."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r6",
+  "title": "A cockroach nymph",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which describes a cockroach nymph?</p>",
+  "key": "A nymph looks like the adult, but it is smaller and has no wings.",
+  "options": [
+   {
+    "text": "It looks like the adult but is smaller and has no wings.",
+    "correct": true,
+    "pick": "A nymph has the same shape as its adult.",
+    "why": "A cockroach nymph has the adult’s body shape. It grows wings when it becomes an adult."
+   },
+   {
+    "text": "It does not feed and stays inside a case.",
+    "mis": "LCY-02",
+    "pick": "It is a young stage.",
+    "why": "That describes a pupa. A cockroach has no pupa, and its nymph feeds."
+   },
+   {
+    "text": "It has a long, soft body and looks very different from the adult.",
+    "mis": "LCY-02",
+    "pick": "Young insects can look very different.",
+    "why": "That describes a larva, like a caterpillar. A nymph looks like its adult."
+   },
+   {
+    "text": "It is an adult cockroach that has lost its wings.",
+    "mis": "LCY-07",
+    "pick": "It looks like an adult without wings.",
+    "why": "A nymph is a young cockroach. It has not grown its wings yet."
+   }
+  ]
+ },
+ {
+  "id": "P3-life-cycles-first-look.r7",
+  "title": "A nymph stage",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P3.LCY.P2"
+  ],
+  "stem": "<p class='q-ask'>Which animal has a nymph stage in its life cycle?</p>",
+  "key": "Cockroaches and grasshoppers have a nymph stage: egg → nymph → adult.",
+  "options": [
+   {
+    "text": "Butterfly",
+    "mis": "LCY-01",
+    "pick": "A butterfly is an insect.",
+    "why": "A butterfly has a larva and a pupa, not a nymph."
+   },
+   {
+    "text": "Mosquito",
+    "mis": "LCY-01",
+    "pick": "A mosquito is an insect.",
+    "why": "A mosquito has a larva and a pupa, not a nymph."
+   },
+   {
+    "text": "Grasshopper",
+    "correct": true,
+    "pick": "Which young looks like a small adult with no wings?",
+    "why": "A grasshopper goes egg → nymph → adult."
+   },
+   {
+    "text": "Frog",
+    "mis": "LCY-01",
+    "pick": "A frog has three stages.",
+    "why": "A frog has three stages, but its young is a tadpole, not a nymph."
+   }
+  ]
+ }
+]

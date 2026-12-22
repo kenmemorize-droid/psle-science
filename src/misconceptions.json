@@ -1200,6 +1200,22 @@
    "label": "Changes the wrong thing, or nothing, when testing the effect of the magnet pole",
    "fix": "To test the effect of the pole, change only the pole of the magnet and keep everything else the same: same stroke direction, same bar, same number of strokes. Two set-ups with the same pole test nothing about the pole.",
    "learn": "P3-magnets-stroke-poles.html#pairs"
+  },
+  {
+   "id": "LCY-11",
+   "topic": "LCY",
+   "lo": "P3.LCY.P1",
+   "label": "Changes more than one thing, or the wrong thing, when comparing how plants grow",
+   "fix": "To test one factor, change only that factor. Keep everything else the same (type of seed, amount of water, soil, place, pot) and measure the result, such as the height of the plant.",
+   "learn": "P3-life-cycles-first-look.html#s3"
+  },
+  {
+   "id": "LCY-12",
+   "topic": "LCY",
+   "lo": "P3.LCY.P2",
+   "label": "Does not link stagnant water to the mosquito's life cycle",
+   "fix": "A mosquito lays its eggs on stagnant water. The larva and the pupa live in the water. Removing the water stops the young from becoming adults, so the life cycle is broken.",
+   "learn": "P3-life-cycles-first-look.html#s7"
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "P3-life-cycles-first-look",
+  "type": "focus",
+  "theme": "cycles",
+  "topic": "LCY",
+  "level": "P3",
+  "title": "Life cycles: a first look",
+  "purpose": "See why a life cycle goes round, grow a bean plant day by day, set up a fair test, scrub through seven animal life cycles, compare young and adult, build each cycle, solve the mosquito cases, then race the sprint.",
+  "lo": [
+    "P3.LCY.C1",
+    "P3.LCY.P1",
+    "P3.LCY.P2"
+  ],
+  "fixes": "First look at Life cycles for a new P3 student: what makes a cycle, the plant stages, 3-stage and 4-stage animals, larva, pupa and nymph, fair tests on plant growth, and breaking the mosquito's life cycle.",
+  "origin": "base",
+  "built": "2026-12-22",
+  "order": 0,
+  "uses": [],
+  "allowTerms": []
+}
