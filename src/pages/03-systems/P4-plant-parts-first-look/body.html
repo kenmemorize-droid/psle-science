@@ -1,0 +1,186 @@
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<section class="card scene" id="s1" data-title="Garden hunt">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p><p class="lo-line"><span>Syllabus</span>Observe plant parts.</p>
+    <p class="eyebrow">Scene 1 · Observe</p>
+    <h2>Leaf, stem or root?</h2>
+    <p class="lead">Most plants have <b>leaves</b>, a <b>stem</b> and <b>roots</b>. They can look very different.</p>
+    <p class="instr">Tap each number. Is it a leaf, a stem or a root?</p>
+  </div>
+  <div class="viewer art"><svg id="gdSvg" viewBox="0 0 400 270" role="group" aria-label="A garden with eight numbered plant parts. The soil is cut away to show the roots"></svg></div>
+  <div class="row room-chips" role="group" aria-label="Numbered parts" id="gdChips"></div>
+  <div class="box room-panel" id="gdPanel" aria-live="polite"><p class="muted">Nothing chosen yet.</p></div>
+  <p class="stage-msg" id="gdMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> Look at <b>where</b> the part is. Roots are usually in the soil. The stem joins the roots to the leaves. A tree's <b>trunk</b> is its stem.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+<section class="card scene" id="s2" data-title="Look closer" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Observe plant parts.</p>
+    <p class="eyebrow">Scene 2 · Observe · Tools</p>
+    <h2>Look closer</h2>
+    <p class="lead">Scientists use tools to <b>observe</b> plant parts.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="lkTabs" role="group" aria-label="Observing"></div>
+  <div id="lkA">
+  <p class="instr">Move the hand lens to all three parts.</p>
+  <div class="ctl" id="lkBtns" role="group" aria-label="Move the hand lens"></div>
+  <div class="viewer art"><svg id="lkSvg" viewBox="0 0 400 260" role="img" aria-label="A seedling, and a hand lens showing part of it bigger"></svg></div>
+  <p class="stage-msg" id="lkMsg" aria-live="polite"></p>
+  </div>
+  <div id="lkB" hidden>
+  <p class="instr">Pick the right tool for each job.</p>
+  <p class="stage-msg" id="tlAsk"></p>
+  <div class="tiles" id="tlBtns" role="group" aria-label="Tools"></div>
+  <p class="stage-msg" id="tlMsg" aria-live="polite"></p>
+  </div>
+  <div class="key"><b>Key idea.</b> A <b>hand lens</b> makes small things look bigger. A <b>ruler</b> measures length and height.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+<section class="card scene" id="s3" data-title="Roots" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p>
+    <p class="eyebrow">Scene 3 · Try it · Two tests</p>
+    <h2>What do roots do?</h2>
+    <p class="lead">Roots have <b>two</b> jobs. Each test shows one.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="rtTabs" role="group" aria-label="Root tests"></div>
+  <div id="rtA">
+  <p class="setup">Plant A has long roots. Plant B has only a few short roots.</p>
+  <p class="instr">Which plant will stay up in a strong wind? Guess, then blow.</p>
+  <div class="viewer art"><svg id="wdSvg" viewBox="0 0 400 240" role="img" aria-label="Two plants in soil, one with long roots and one with short roots"></svg></div>
+  <div class="ctl" id="wdPick" role="group" aria-label="Your guess"><button type="button" class="chip-btn" data-g="A">Only A</button><button type="button" class="chip-btn" data-g="B">Only B</button><button type="button" class="chip-btn" data-g="AB">Both</button></div>
+  <div class="ctl"><button type="button" class="btn primary" id="wdGo">Strong wind ▶</button><button type="button" class="btn" id="wdReset">Start again</button></div>
+  <p class="stage-msg" id="wdMsg" aria-live="polite"></p>
+  </div>
+  <div id="rtB" hidden>
+  <p class="setup">Both jars have a lid, so water cannot escape. Only jar 1 has a plant.</p>
+  <p class="instr">Press Next day three times. Watch the water.</p>
+  <div class="viewer art"><svg id="jrSvg" viewBox="0 0 400 250" role="img" aria-label="Two jars of water, one with a plant whose roots are in the water"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="jrGo">Next day ▶</button><button type="button" class="btn" id="jrReset">Start again</button></div>
+  <p class="stage-msg" id="jrMsg" aria-live="polite"></p>
+  <div class="bench-log" id="jrLog"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> Roots <b>hold the plant firmly in the ground</b>. Roots <b>take in water and mineral salts</b> from the soil. Mineral salts are not food.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+<section class="card scene" id="s4" data-title="Leaves" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p>
+    <p class="eyebrow">Scene 4 · Try it · Fair test</p>
+    <h2>What do leaves do?</h2>
+    <p class="lead">Leaves <b>make food</b> for the plant. They need <b>sunlight</b> to do this.</p>
+    <p class="instr">Pick the leaves off plant B. Then watch both plants for three weeks.</p>
+  </div>
+  <div class="viewer art"><svg id="lfSvg" viewBox="0 0 400 250" role="img" aria-label="Two potted plants, A and B"></svg></div>
+  <div class="ctl"><button type="button" class="btn" id="lfPick">Pick off B's leaves</button><button type="button" class="btn primary" id="lfGo">Next week ▶</button><button type="button" class="btn" id="lfReset">Start again</button></div>
+  <p class="stage-msg" id="lfMsg" aria-live="polite"></p>
+  <div class="bench-log" id="lfLog"></div>
+  <div id="lfAsk" aria-live="polite"></div>
+  <div class="key"><b>Key idea.</b> Leaves make the plant's food. No leaves means <b>no food</b>, so the plant cannot grow.</div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+<section class="card scene" id="s5" data-title="Stem" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p>
+    <p class="eyebrow">Scene 5 · Try it · Hold and carry</p>
+    <h2>What does the stem do?</h2>
+    <p class="lead">The stem <b>holds the plant up</b> and <b>carries</b> things between the parts.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="smTabs" role="group" aria-label="Stem jobs"></div>
+  <div id="smA">
+  <p class="instr">Try both stems. Count the leaves in the sunlight.</p>
+  <div class="viewer art"><svg id="hdSvg" viewBox="0 0 400 240" role="img" aria-label="A plant growing between two bushes in sunlight"></svg></div>
+  <div class="ctl" role="group" aria-label="Stem"><button type="button" class="chip-btn" data-hd="up">Stem stands up</button><button type="button" class="chip-btn" data-hd="down">Stem bends over</button></div>
+  <p class="stage-msg" id="hdMsg" aria-live="polite"></p>
+  </div>
+  <div id="smB" hidden>
+  <div class="ctl" id="crJobs" role="group" aria-label="What to carry"></div>
+  <p class="instr" id="crAsk"></p>
+  <div class="viewer art"><svg id="crSvg" viewBox="0 0 400 270" role="img" aria-label="A plant with leaves, a stem and roots"></svg></div>
+  <div class="ctl" id="crBtns" role="group" aria-label="Plant parts"></div>
+  <p class="stage-msg" id="crMsg" aria-live="polite"></p>
+  </div>
+  <div class="key"><b>Key idea.</b> The stem <b>holds the plant upright</b> so its leaves get sunlight. It carries <b>water and mineral salts</b> up from the roots, and <b>food</b> from the leaves to all other parts.</div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+<section class="card scene" id="s6" data-title="What if?" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p>
+    <p class="eyebrow">Scene 6 · Predict, then test</p>
+    <h2>What if one part is hurt?</h2>
+    <p class="lead">The parts of a plant <b>work together</b>.</p>
+    <p class="instr">Make your guess. Then run the test.</p>
+  </div>
+  <h4 class="pr-title" id="prTitle">Round 1</h4>
+  <p class="setup" id="prSetup"></p>
+  <div class="viewer art"><svg id="prSvg" viewBox="0 0 400 230" role="img" aria-label="Plant experiment"></svg></div>
+  <div class="pr-opts" id="prOpts" role="group" aria-label="Predictions"></div>
+  <div class="ctl"><button type="button" class="btn primary" id="prRun">Run the test ▶</button><button type="button" class="btn" id="prNext" hidden>Next round →</button></div>
+  <div id="prResult" aria-live="polite"></div>
+  <div class="pr-track" id="prTrack"></div>
+  <div class="key"><b>Key idea.</b> When one part cannot do its job, the <b>other parts</b> suffer too.</div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+<section class="card scene" id="s7" data-title="Plant doctor" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p><p class="lo-line"><span>Syllabus</span>Observe plant parts.</p>
+    <p class="eyebrow">Scene 7 · Mystery case</p>
+    <h2>Plant doctor</h2>
+    <p class="lead">Four sick plants. Which part is not doing its job?</p>
+    <p class="instr">Pick a case. Check all three parts. Then choose the problem.</p>
+  </div>
+  <div class="case-specs four" id="mysCases" role="group" aria-label="Cases"></div>
+  <div class="mys-grid">
+    <div class="viewer art"><svg id="mysSvg" viewBox="0 0 400 270" role="img" aria-label="A sick plant"></svg></div>
+    <div>
+      <p class="setup" id="mysStory"></p>
+      <div class="ctl" id="mysChecks" role="group" aria-label="Check a part"></div>
+      <ul class="ev" id="mysClues"></ul>
+    </div>
+  </div>
+  <h4 class="mini mys-h">What is the problem?</h4>
+  <div class="mys-cands two" id="mysCands" role="group" aria-label="Problems"></div>
+  <div id="mysMsg" aria-live="polite"></div>
+  <div class="case-score" id="mysScore"></div>
+  <div class="key"><b>Key idea.</b> Drooping leaves are not getting enough <b>water</b>. Find where the water is stopped: at the <b>roots</b> or at the <b>stem</b>.</div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+<section class="card scene" id="s8" data-title="Finale: plant sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the different parts of plants and state their functions: leaf, stem, root.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Plant sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid three">
+    <div class="v-col"><h5>Leaves</h5><ul><li><b>Make food</b> for the plant</li><li>Need <b>sunlight</b> to make food</li></ul></div>
+    <div class="v-col"><h5>Stem</h5><ul><li>Holds the plant <b>upright</b></li><li>Carries <b>water and mineral salts</b> up from the roots</li><li>Carries <b>food</b> from the leaves to all other parts</li></ul></div>
+    <div class="v-col"><h5>Roots</h5><ul><li>Hold the plant firmly <b>in the ground</b></li><li>Take in <b>water and mineral salts</b></li><li>Do <b>not</b> take in food</li></ul></div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions"><a class="btn primary" href="../index.html#recap">Open recap</a></div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>

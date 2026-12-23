@@ -1,0 +1,749 @@
+[
+ {
+  "id": "P4-plant-parts-first-look.q1",
+  "title": "A blade of grass",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.P1",
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Mia looks at a grass plant. A long, thin, green blade grows up from the bottom.</p><p class='q-ask'>Which part of the grass plant is the blade?</p>",
+  "key": "Leaves can be long and thin too.",
+  "options": [
+   {
+    "text": "The stem",
+    "mis": "PLP-06",
+    "pick": "It is long and stands up.",
+    "why": "A blade of grass is flat and green. It is a leaf."
+   },
+   {
+    "text": "A leaf",
+    "correct": true,
+    "pick": "It is flat, green and in the sunlight.",
+    "why": "Leaves come in many shapes. A blade of grass is a long, thin leaf."
+   },
+   {
+    "text": "The root",
+    "mis": "PLP-06",
+    "pick": "It starts near the soil.",
+    "why": "Roots grow down into the soil. The blade grows up into the light."
+   },
+   {
+    "text": "It is not a plant part",
+    "mis": "PLP-06",
+    "pick": "It does not look like a round leaf.",
+    "why": "Leaves can have many shapes. The blade is a leaf."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q2",
+  "title": "Name the parts",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1",
+   "P4.PLP.P1"
+  ],
+  "stem": "<p class='q-ask'>What are A, B and C?</p>",
+  "key": "The stem joins the roots to the leaves.",
+  "options": [
+   {
+    "text": "A stem, B root, C leaf",
+    "mis": "PLP-06",
+    "pick": "The stem and the roots are joined, so they are easy to swap.",
+    "why": "A is in the soil, so it is the root. B is above the soil."
+   },
+   {
+    "text": "A leaf, B stem, C root",
+    "mis": "PLP-06",
+    "pick": "B is right, so the rest seems right.",
+    "why": "A is in the soil: the root. C is flat and green: a leaf."
+   },
+   {
+    "text": "A root, B leaf, C stem",
+    "mis": "PLP-06",
+    "pick": "A is right, so the rest seems right.",
+    "why": "B holds the plant up: the stem. C is flat and green: a leaf."
+   },
+   {
+    "text": "A root, B stem, C leaf",
+    "correct": true,
+    "pick": "Start with the part in the soil.",
+    "why": "A is in the soil, B joins the roots to the leaves, and C is flat and green."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 240 220\" role=\"img\" aria-label=\"A plant with labels: A on the part in the soil, B on the upright part, C on a flat green part\" style=\"max-width:240px\"><rect width=\"240\" height=\"220\" rx=\"10\" fill=\"#F0F9FF\"/><path d=\"M0 140H240V210a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10Z\" fill=\"#A9713F\"/><path d=\"M120 140C118 160 108 178 92 200M120 140C122 164 134 182 150 200M120 144V206M116 160L92 172M124 160L150 172\" fill=\"none\" stroke=\"#FDE7C3\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M120 142V40\" stroke=\"#16A34A\" stroke-width=\"7\" stroke-linecap=\"round\"/><g transform=\"translate(120 104) rotate(-28)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 90) rotate(208)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 66) rotate(-34)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 52) rotate(214)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 44) rotate(-88)\"><path d=\"M0 0C8 -12 26 -12 34 0C26 12 8 12 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H28\" stroke=\"#15803D\" stroke-width=\"2\"/></g><path d=\"M36 182L98 190\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><circle cx=\"36\" cy=\"182\" r=\"13\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"36\" y=\"187\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">A</text><path d=\"M200 126L124 126\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><circle cx=\"200\" cy=\"126\" r=\"13\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"200\" y=\"131\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">B</text><path d=\"M206 40L158 76\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><circle cx=\"206\" cy=\"40\" r=\"13\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"206\" y=\"45\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">C</text></svg>"
+ },
+ {
+  "id": "P4-plant-parts-first-look.q3",
+  "title": "Which seedling grew more?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.P1"
+  ],
+  "stem": "<p>Raj has two seedlings. He wants to find out which one grew taller in a week.</p><p class='q-ask'>Which tool should he use?</p>",
+  "key": "A ruler measures length and height.",
+  "options": [
+   {
+    "text": "A ruler",
+    "correct": true,
+    "pick": "Height is a kind of length.",
+    "why": "He can measure the height of each seedling before and after the week."
+   },
+   {
+    "text": "A hand lens",
+    "mis": "PLP-07",
+    "pick": "A hand lens is used to look at plants.",
+    "why": "A hand lens makes things look bigger. It does not measure height."
+   },
+   {
+    "text": "An electronic balance",
+    "mis": "PLP-07",
+    "pick": "A bigger plant seems heavier.",
+    "why": "A balance measures mass, not height."
+   },
+   {
+    "text": "A thermometer",
+    "mis": "PLP-07",
+    "pick": "It has a scale with numbers.",
+    "why": "A thermometer measures temperature."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q4",
+  "title": "Small and big",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.P1",
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Lina observes a tiny bean seedling and a tall mango tree.</p><p class='q-ask'>What is true about both plants?</p>",
+  "key": "Small or big, most plants have leaves, a stem and roots.",
+  "options": [
+   {
+    "text": "Only the tree has roots.",
+    "mis": "PLP-06",
+    "pick": "The tree needs roots to stay up.",
+    "why": "The seedling has roots too. They are small and in the soil."
+   },
+   {
+    "text": "Only the seedling has a stem.",
+    "mis": "PLP-06",
+    "pick": "A tree has a trunk, which looks different.",
+    "why": "The trunk is the stem of the tree."
+   },
+   {
+    "text": "Both have leaves, a stem and roots.",
+    "correct": true,
+    "pick": "Look for each part in both plants.",
+    "why": "The parts look different, but both plants have all three."
+   },
+   {
+    "text": "Neither has a stem.",
+    "mis": "PLP-06",
+    "pick": "One is tiny and one has a trunk.",
+    "why": "Both have a stem. The trunk is the stem of the tree."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q5",
+  "title": "Grass on a slope",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Grass grows on a slope. Heavy rain falls, but the grass is not washed away.</p><p class='q-ask'>Which part keeps the grass in place, and how?</p>",
+  "key": "Roots hold the plant firmly in the ground.",
+  "options": [
+   {
+    "text": "The roots. They hold the grass firmly in the ground.",
+    "correct": true,
+    "pick": "Which part is in the ground?",
+    "why": "The roots spread in the soil and hold the plant there."
+   },
+   {
+    "text": "The stem. It holds the grass upright.",
+    "mis": "PLP-03",
+    "pick": "The stem keeps a plant standing.",
+    "why": "The stem holds the plant up. The roots hold it in the ground."
+   },
+   {
+    "text": "The roots. They take in the rain water.",
+    "mis": "PLP-03",
+    "pick": "Roots do take in water.",
+    "why": "That is a job of roots, but it does not keep the grass in place."
+   },
+   {
+    "text": "The leaves. They hold on to the soil.",
+    "mis": "PLP-03",
+    "pick": "Grass leaves are close to the soil.",
+    "why": "Leaves make food. The roots hold the plant in the ground."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q6",
+  "title": "Two jars",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Two jars have lids, so no water can escape. Only jar 1 has a plant. Its roots are in the water.</p><table class='data'><thead><tr><th scope='col'></th><th scope='col'>Day 0</th><th scope='col'>Day 3</th></tr></thead><tbody><tr><th scope='row'>Jar 1 (plant)</th><td>200 mL</td><td>140 mL</td></tr><tr><th scope='row'>Jar 2 (no plant)</th><td>200 mL</td><td>200 mL</td></tr></tbody></table><p class='q-ask'>What does this test show?</p>",
+  "key": "Roots take in water.",
+  "options": [
+   {
+    "text": "The leaves took in water from the jar.",
+    "mis": "PLP-02",
+    "pick": "Leaves need water.",
+    "why": "The leaves were not in the water. The roots were."
+   },
+   {
+    "text": "The stem took in water from the jar.",
+    "mis": "PLP-02",
+    "pick": "The stem carries water.",
+    "why": "The stem carries water up. The roots take it in."
+   },
+   {
+    "text": "The roots took in food from the water.",
+    "mis": "PLP-01",
+    "pick": "Something left the jar and went into the plant.",
+    "why": "The plant took in water. Its food is made in the leaves."
+   },
+   {
+    "text": "The roots took in water.",
+    "correct": true,
+    "pick": "Which part was in the water?",
+    "why": "Only the jar with roots lost water, so the roots took it in."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q7",
+  "title": "Hungry caterpillars",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Caterpillars ate most of the leaves of a plant. After that, it grew very slowly.</p><p class='q-ask'>Why?</p>",
+  "key": "Fewer leaves means less food.",
+  "options": [
+   {
+    "text": "The roots took in less food from the soil.",
+    "mis": "PLP-01",
+    "pick": "Plants seem to eat from the soil.",
+    "why": "Roots take in water and mineral salts, not food."
+   },
+   {
+    "text": "The plant made less food.",
+    "correct": true,
+    "pick": "Which part makes food?",
+    "why": "Leaves make the food. With few leaves, little food was made."
+   },
+   {
+    "text": "The stem made less food.",
+    "mis": "PLP-01",
+    "pick": "The stem carries food.",
+    "why": "The stem carries food. It does not make the food here: the leaves do."
+   },
+   {
+    "text": "Only the leaves were hurt, so it was not the caterpillars.",
+    "mis": "PLP-05",
+    "pick": "The stem and roots were not eaten.",
+    "why": "The parts work together. The other parts need food from the leaves."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q8",
+  "title": "Is it a fair test?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Ali wants to find out if a plant needs its leaves to grow.</p><table class='data'><thead><tr><th scope='col'></th><th scope='col'>Plant A</th><th scope='col'>Plant B</th></tr></thead><tbody><tr><th scope='row'>Leaves</th><td>All kept</td><td>All removed</td></tr><tr><th scope='row'>Water each day</th><td>100 mL</td><td>50 mL</td></tr><tr><th scope='row'>Place</th><td>Sunny</td><td>Sunny</td></tr></tbody></table><p class='q-ask'>Why is this <b>not</b> a fair test?</p>",
+  "key": "In a fair test, only one thing is different.",
+  "options": [
+   {
+    "text": "Both plants are in a sunny place.",
+    "mis": "PLP-08",
+    "pick": "The place seems important.",
+    "why": "The place is the same, and that is fair."
+   },
+   {
+    "text": "The plants have different numbers of leaves.",
+    "mis": "PLP-08",
+    "pick": "It is a difference between the plants.",
+    "why": "This is the one thing Ali is testing. It must be different."
+   },
+   {
+    "text": "The plants get different amounts of water.",
+    "correct": true,
+    "pick": "Look for a second thing that is different.",
+    "why": "Leaves and water are both different, so Ali cannot tell which one matters."
+   },
+   {
+    "text": "It uses two plants.",
+    "mis": "PLP-08",
+    "pick": "One plant seems simpler.",
+    "why": "He needs two plants to compare."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q9",
+  "title": "Tied to a stick",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>A plant is bending over. Mei ties it to a stick to keep it up.</p><p class='q-ask'>Which part's job is the stick helping with?</p>",
+  "key": "The stem holds the plant upright.",
+  "options": [
+   {
+    "text": "The roots. They hold the plant upright.",
+    "mis": "PLP-03",
+    "pick": "Roots hold the plant, so this seems right.",
+    "why": "Roots hold the plant in the ground. The stem holds it upright."
+   },
+   {
+    "text": "The leaves. They take in water.",
+    "mis": "PLP-02",
+    "pick": "A bent plant may need water.",
+    "why": "Leaves do not take in water from the soil. The stick only holds the plant up."
+   },
+   {
+    "text": "The stem. It holds the plant upright.",
+    "correct": true,
+    "pick": "What does the stick do?",
+    "why": "The stick keeps the plant upright, which is the job of the stem."
+   },
+   {
+    "text": "The roots. They hold the plant in the ground.",
+    "mis": "PLP-03",
+    "pick": "The stick is in the ground too.",
+    "why": "The plant was not coming out of the ground. It was bending over."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q10",
+  "title": "Two arrows",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>X shows something carried from the roots to the leaves. Y shows something carried from the leaves to the roots.</p><p class='q-ask'>What are X and Y?</p>",
+  "key": "Water goes up from the roots. Food goes out from the leaves.",
+  "options": [
+   {
+    "text": "X is water. Y is food.",
+    "correct": true,
+    "pick": "Where does each one start?",
+    "why": "Water starts at the roots. Food starts at the leaves."
+   },
+   {
+    "text": "X is food. Y is water.",
+    "mis": "PLP-01",
+    "pick": "Food seems to come from the soil.",
+    "why": "Food is made in the leaves, so it starts there."
+   },
+   {
+    "text": "X is water. Y is water.",
+    "mis": "PLP-04",
+    "pick": "The stem seems to carry only water.",
+    "why": "The stem carries food as well, from the leaves to the other parts."
+   },
+   {
+    "text": "X is food. Y is food.",
+    "mis": "PLP-01",
+    "pick": "All parts need food.",
+    "why": "Roots take in water, not food. So X is water."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 240 220\" role=\"img\" aria-label=\"A plant with arrow X pointing up from the roots to the leaves and arrow Y pointing down from the leaves to the roots\" style=\"max-width:240px\"><rect width=\"240\" height=\"220\" rx=\"10\" fill=\"#F0F9FF\"/><path d=\"M0 140H240V210a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10Z\" fill=\"#A9713F\"/><path d=\"M120 140C118 160 108 178 92 200M120 140C122 164 134 182 150 200M120 144V206M116 160L92 172M124 160L150 172\" fill=\"none\" stroke=\"#FDE7C3\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M120 142V40\" stroke=\"#16A34A\" stroke-width=\"7\" stroke-linecap=\"round\"/><g transform=\"translate(120 104) rotate(-28)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 90) rotate(208)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 66) rotate(-34)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 52) rotate(214)\"><path d=\"M0 0C12 -17 34 -17 46 0C34 17 12 17 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H40\" stroke=\"#15803D\" stroke-width=\"2\"/></g><g transform=\"translate(120 44) rotate(-88)\"><path d=\"M0 0C8 -12 26 -12 34 0C26 12 8 12 0 0Z\" fill=\"#22C55E\"/><path d=\"M0 0H28\" stroke=\"#15803D\" stroke-width=\"2\"/></g><defs><marker id=\"pfa\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#0F172A\"/></marker></defs><path d=\"M36 186V70\" stroke=\"#0F172A\" stroke-width=\"4\" marker-end=\"url(#pfa)\"/><path d=\"M204 70V186\" stroke=\"#0F172A\" stroke-width=\"4\" marker-end=\"url(#pfa)\"/><circle cx=\"36\" cy=\"40\" r=\"14\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"36\" y=\"45\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">X</text><circle cx=\"204\" cy=\"40\" r=\"14\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"204\" y=\"45\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui,sans-serif\" fill=\"#0F172A\">Y</text></svg>"
+ },
+ {
+  "id": "P4-plant-parts-first-look.q11",
+  "title": "Moving a plant",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Mr Lim dug up a plant and moved it. Most of its roots were cut off by mistake. He watered it well, but the leaves drooped the next day.</p><p class='q-ask'>Why?</p>",
+  "key": "Fewer roots means less water taken in.",
+  "options": [
+   {
+    "text": "The leaves were not cut, so the roots were not the cause.",
+    "mis": "PLP-05",
+    "pick": "Only the roots were hurt.",
+    "why": "The parts work together. The leaves need water from the roots."
+   },
+   {
+    "text": "The leaves could not get food from the soil.",
+    "mis": "PLP-01",
+    "pick": "The soil seems to feed the plant.",
+    "why": "Leaves make food. They drooped because they had too little water."
+   },
+   {
+    "text": "The stem could not take in water from the soil.",
+    "mis": "PLP-02",
+    "pick": "The stem carries water.",
+    "why": "The roots take in the water. The stem only carries it."
+   },
+   {
+    "text": "Too few roots were left to take in enough water.",
+    "correct": true,
+    "pick": "Which part takes in water?",
+    "why": "With few roots, little water was taken in, so little reached the leaves."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.q12",
+  "title": "What went wrong?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.PLP.C1",
+   "P4.PLP.P1"
+  ],
+  "stem": "<p>A plant has not grown for weeks. Siti writes down what she sees.</p><table class='data'><thead><tr><th scope='col'>Part</th><th scope='col'>What Siti sees</th></tr></thead><tbody><tr><th scope='row'>Leaves</th><td>Nearly all eaten</td></tr><tr><th scope='row'>Stem</th><td>Straight, no breaks</td></tr><tr><th scope='row'>Roots</th><td>Long, in wet soil</td></tr></tbody></table><p class='q-ask'>Which job is <b>not</b> being done well?</p>",
+  "key": "Leaves make the food a plant needs to grow.",
+  "options": [
+   {
+    "text": "Taking in water",
+    "mis": "PLP-02",
+    "pick": "A plant that does not grow may need water.",
+    "why": "The roots are long and the soil is wet, so water can be taken in."
+   },
+   {
+    "text": "Making food",
+    "correct": true,
+    "pick": "Which part is damaged?",
+    "why": "The leaves make food, and nearly all of them are gone."
+   },
+   {
+    "text": "Holding the plant in the ground",
+    "mis": "PLP-03",
+    "pick": "It is a job plants need.",
+    "why": "The roots are long, so they hold the plant well."
+   },
+   {
+    "text": "Taking in food from the soil",
+    "mis": "PLP-01",
+    "pick": "No growth seems to mean no food from the soil.",
+    "why": "No part takes in food from the soil. The leaves make food."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r1",
+  "title": "The climbing bean",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.P1",
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>A bean plant has a long, thin, green part that winds around a pole. It joins the roots to the leaves.</p><p class='q-ask'>Which part is it?</p>",
+  "key": "The stem joins the roots to the leaves.",
+  "options": [
+   {
+    "text": "A root",
+    "mis": "PLP-06",
+    "pick": "It is long and thin like a root.",
+    "why": "It is above the soil and joins the roots to the leaves. It is the stem."
+   },
+   {
+    "text": "The stem",
+    "correct": true,
+    "pick": "Which part joins the roots to the leaves?",
+    "why": "A stem can be thin and winding. It still joins the roots to the leaves."
+   },
+   {
+    "text": "A leaf",
+    "mis": "PLP-06",
+    "pick": "It is green.",
+    "why": "The leaves grow from this part."
+   },
+   {
+    "text": "A bean plant has no stem",
+    "mis": "PLP-06",
+    "pick": "It cannot stand up without the pole.",
+    "why": "It has a stem. The stem is thin, so it uses the pole."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r2",
+  "title": "Use the hand lens",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.P1"
+  ],
+  "stem": "<p class='q-ask'>Which job needs a hand lens?</p>",
+  "key": "A hand lens makes small things look bigger.",
+  "options": [
+   {
+    "text": "Finding the mass of a leaf",
+    "mis": "PLP-07",
+    "pick": "A leaf is small, so a lens seems useful.",
+    "why": "Mass is measured with a balance."
+   },
+   {
+    "text": "Finding the length of a stem",
+    "mis": "PLP-07",
+    "pick": "You look closely when you measure.",
+    "why": "Length is measured with a ruler."
+   },
+   {
+    "text": "Finding the volume of water for a plant",
+    "mis": "PLP-07",
+    "pick": "It is part of caring for plants.",
+    "why": "Volume is measured with a measuring cylinder."
+   },
+   {
+    "text": "Seeing the tiny hairs on a root",
+    "correct": true,
+    "pick": "Which thing is too small to see well?",
+    "why": "The lens makes the tiny hairs look bigger."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r3",
+  "title": "Pull it out",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Plant A has many long roots. Plant B has a few short roots. Sam tries to pull out both plants.</p><p class='q-ask'>Which plant is harder to pull out, and why?</p>",
+  "key": "More roots hold a plant more firmly.",
+  "options": [
+   {
+    "text": "A. Its roots hold it more firmly in the ground.",
+    "correct": true,
+    "pick": "Which part holds the plant in the ground?",
+    "why": "Many long roots hold more soil, so A is harder to pull out."
+   },
+   {
+    "text": "A. Its roots take in more water.",
+    "mis": "PLP-03",
+    "pick": "Roots do take in water.",
+    "why": "A is right, but the reason is wrong. The roots hold it in the ground."
+   },
+   {
+    "text": "B. Its stem holds it in the ground.",
+    "mis": "PLP-03",
+    "pick": "The stem is the part you pull.",
+    "why": "The roots hold a plant in the ground, and B has few."
+   },
+   {
+    "text": "Both are the same. Stems hold plants in the ground.",
+    "mis": "PLP-03",
+    "pick": "Both plants have stems.",
+    "why": "Roots do this job, and the roots are different."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r4",
+  "title": "Food for the flower",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>A flower does not make its own food.</p><p class='q-ask'>How does it get food?</p>",
+  "key": "The stem carries food from the leaves to all other parts.",
+  "options": [
+   {
+    "text": "The roots take in food and send it up.",
+    "mis": "PLP-01",
+    "pick": "Things come up from the roots.",
+    "why": "Roots take in water and mineral salts, not food."
+   },
+   {
+    "text": "It takes in food from the soil.",
+    "mis": "PLP-01",
+    "pick": "Plants seem to feed from the soil.",
+    "why": "No part takes in food from the soil."
+   },
+   {
+    "text": "The stem carries food to it from the leaves.",
+    "correct": true,
+    "pick": "Where is food made? What carries it?",
+    "why": "Leaves make food, and the stem carries it to the flower."
+   },
+   {
+    "text": "It gets no food. The stem carries only water.",
+    "mis": "PLP-04",
+    "pick": "The stem is best known for carrying water.",
+    "why": "The stem carries both water and food."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r5",
+  "title": "The hungry rabbit",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>A rabbit bites through the stem of a plant near the ground. The roots are still in wet soil. Soon the leaves on the top part droop.</p><p class='q-ask'>Why?</p>",
+  "key": "The stem carries water from the roots to the leaves.",
+  "options": [
+   {
+    "text": "The rabbit did not bite the leaves, so it is just too hot.",
+    "mis": "PLP-05",
+    "pick": "The leaves were not touched.",
+    "why": "The parts work together. The leaves lost their water supply."
+   },
+   {
+    "text": "Water from the roots cannot reach the leaves.",
+    "correct": true,
+    "pick": "Follow the water from the roots. Where does it stop?",
+    "why": "The stem is cut, so it cannot carry water up to the leaves."
+   },
+   {
+    "text": "The leaves cannot take in food from the soil.",
+    "mis": "PLP-01",
+    "pick": "The top part is cut off from the soil.",
+    "why": "Leaves make food. They drooped because they had no water."
+   },
+   {
+    "text": "The leaves cannot take in water from the soil.",
+    "mis": "PLP-02",
+    "pick": "Leaves need water.",
+    "why": "Leaves never take in water from the soil. The roots do."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r6",
+  "title": "Taken in or made?",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p class='q-ask'>Which row is correct?</p>",
+  "key": "Roots take in water and mineral salts. Leaves make food.",
+  "options": [
+   {
+    "text": "Roots take in food and water. Leaves make nothing.",
+    "mis": "PLP-01",
+    "pick": "Roots seem to feed the plant.",
+    "why": "Roots do not take in food. The leaves make it."
+   },
+   {
+    "text": "Roots take in nothing. Leaves take in water and make food.",
+    "mis": "PLP-02",
+    "pick": "Leaves need water to stay fresh.",
+    "why": "The roots take in the water from the soil."
+   },
+   {
+    "text": "Roots take in water. Leaves make mineral salts and food.",
+    "mis": "PLP-01",
+    "pick": "Mineral salts sound like food.",
+    "why": "Mineral salts are not food. The roots take them in from the soil."
+   },
+   {
+    "text": "Roots take in water and mineral salts. Leaves make food.",
+    "correct": true,
+    "pick": "Think of the job of each part.",
+    "why": "This gives each part its correct job."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r7",
+  "title": "Set up jar 2",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Ali wants to show that roots take in water. Jar 1 has a plant with its roots in 200 mL of water. Both jars have lids.</p><p class='q-ask'>What should jar 2 be?</p>",
+  "key": "Change only one thing: the plant.",
+  "options": [
+   {
+    "text": "A bigger jar with 200 mL of water and no plant",
+    "mis": "PLP-08",
+    "pick": "The plant is gone, so it seems right.",
+    "why": "The size of the jar is different too. Change only the plant."
+   },
+   {
+    "text": "The same jar with 100 mL of water and no plant",
+    "mis": "PLP-08",
+    "pick": "The jar matches.",
+    "why": "The water is different too. Change only the plant."
+   },
+   {
+    "text": "The same jar with 200 mL of water and no plant",
+    "correct": true,
+    "pick": "Change only one thing.",
+    "why": "Only the plant is different, so the plant must be the cause."
+   },
+   {
+    "text": "The same jar with 200 mL of water and the same plant",
+    "mis": "PLP-08",
+    "pick": "Everything matches, so it looks fair.",
+    "why": "Nothing is different, so there is nothing to compare."
+   }
+  ]
+ },
+ {
+  "id": "P4-plant-parts-first-look.r8",
+  "title": "Keep it the same",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.PLP.C1"
+  ],
+  "stem": "<p>Two plants are used to find out if a plant needs its leaves to grow. All the leaves of one plant are removed.</p><p class='q-ask'>What must be kept the same?</p>",
+  "key": "In a fair test, only one thing is different.",
+  "options": [
+   {
+    "text": "The amount of water, the soil and the place",
+    "correct": true,
+    "pick": "Only the leaves should be different.",
+    "why": "If all else is the same, only the leaves can cause the difference."
+   },
+   {
+    "text": "The number of leaves",
+    "mis": "PLP-08",
+    "pick": "Fair seems to mean everything is the same.",
+    "why": "The leaves are what is being tested, so they must be different."
+   },
+   {
+    "text": "Only the colour of the pots",
+    "mis": "PLP-08",
+    "pick": "Matching pots look fair.",
+    "why": "Pot colour is not enough. Water, soil and place matter more."
+   },
+   {
+    "text": "Nothing needs to be the same",
+    "mis": "PLP-08",
+    "pick": "The leaves are already different.",
+    "why": "If other things change too, you cannot tell which one mattered."
+   }
+  ]
+ }
+]

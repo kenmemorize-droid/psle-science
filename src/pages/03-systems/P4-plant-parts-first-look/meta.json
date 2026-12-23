@@ -1,0 +1,16 @@
+{
+  "id": "P4-plant-parts-first-look",
+  "type": "focus",
+  "theme": "systems",
+  "topic": "PLP",
+  "level": "P4",
+  "title": "Plant parts: a first look",
+  "purpose": "Find leaves, stems and roots in a garden, look closer with a hand lens, test what each part does, send water and food through a plant, play plant doctor, then race the sprint.",
+  "lo": ["P4.PLP.C1", "P4.PLP.P1"],
+  "fixes": "First look at Plant parts: finding the leaf, stem and root, what each part does, how the parts work together, and observing plant parts.",
+  "origin": "base",
+  "built": "2026-12-23",
+  "order": 0,
+  "uses": [],
+  "allowTerms": []
+}

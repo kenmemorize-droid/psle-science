@@ -1105,6 +1105,7 @@
    "fix": "A hand lens makes small parts look bigger. A ruler measures length. A measuring cylinder measures volume, a balance measures mass and a thermometer measures temperature.",
    "learn": "P4-plant-parts.html#e4"
   },
+  {"id": "PLP-08", "topic": "PLP", "lo": "P4.PLP.C1", "label": "Cannot tell which one thing should be different in a fair test on plants", "fix": "In a fair test, only the thing you are testing is different. Everything else, such as water, soil and place, stays the same.", "learn": "P4-plant-parts-first-look.html#s4"},
   {
    "id": "LCY-08",
    "topic": "LCY",
