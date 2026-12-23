@@ -66,9 +66,9 @@
     lg('ppBark', [[0, '#A9774A'], [.4, '#8A5B35'], [1, '#5F3C20']], 1, 0) + lg('ppWater', [[0, '#A5DCF5'], [1, '#5DB7E4']], 0, 1) + '</defs>';
   /* one leaf from its stalk (0,0) along +x: pointed, toothed, curved; d droops and curls it; bite = eaten */
   function leafShape(L, d, o) {
-    o = o || {}; d = d || 0;
-    var W = L * (o.w || .23) * (1 - .38 * d), x1 = L * .5, y1 = -L * .13 * (1 - 1.5 * d), x2 = L * (1 - .1 * d), y2 = L * (.04 + .3 * d), N = 14, i, t, up = [], dn = [], mid = [];
-    var dk = o.tone || 0, cT = mix(mix('#6CC551', '#3E9A45', dk), '#CDB95A', d * .85), cB = mix(mix('#3FA34A', '#2A7A3B', dk), '#A08D3C', d * .85), cL = mix(mix('#D3EFB4', '#8CCB7E', dk), '#EADFA0', d), cE = mix('#1F6B35', '#6F5F22', d);
+    o = o || {}; d = d || 0; var c = Math.max(d * .36, o.dry || 0);
+    var W = L * (o.w || .23) * (1 - .42 * d), x1 = L * .5, y1 = -L * .13 * (1 - .35 * d), x2 = L * (1 - .04 * d), y2 = L * (.04 + .06 * d), N = 14, i, t, up = [], dn = [], mid = [];
+    var dk = o.tone || 0, cT = mix(mix('#6CC551', '#3E9A45', dk), '#CDB95A', c), cB = mix(mix('#3FA34A', '#2A7A3B', dk), '#A08D3C', c), cL = mix(mix('#D3EFB4', '#8CCB7E', dk), '#EADFA0', c), cE = mix('#1F6B35', '#6F5F22', c);
     function m(t) { return [2 * (1 - t) * t * x1 + t * t * x2, 2 * (1 - t) * t * y1 + t * t * y2]; }
     function nrm(t) { var dx = 2 * (1 - t) * x1 + 2 * t * (x2 - x1), dy = 2 * (1 - t) * y1 + 2 * t * (y2 - y1), l = Math.sqrt(dx * dx + dy * dy) || 1; return [dy / l, -dx / l]; }
     function off(t, k) { var q = m(t), v = nrm(t); return [q[0] + v[0] * k, q[1] + v[1] * k]; }
@@ -81,7 +81,7 @@
     }
     var all = 'M' + up.join('L') + 'L' + dn.slice().reverse().join('L') + 'Z';
     var s = o.halo ? '<path d="' + all + '" fill="#FDE047" stroke="#FDE047" stroke-width="9" stroke-linejoin="round"/>' : '';
-    s += St('M0 0L' + p(m(.14)), mix('#5E9E45', '#8E8038', d), Math.max(1.6, L * .055));
+    s += St('M0 0L' + p(m(.14)), mix('#5E9E45', '#8E8038', c), Math.max(1.6, L * .055));
     s += Pa('M' + up.join('L') + 'L' + mid.slice().reverse().join('L') + 'Z', cT) + Pa('M' + dn.join('L') + 'L' + mid.slice().reverse().join('L') + 'Z', cB) + '<path d="' + all + '" fill="none" stroke="' + cE + '" stroke-width="' + n(Math.max(.7, L * .02)) + '" stroke-opacity=".55" stroke-linejoin="round"/>';
     var v = '';
     if (!o.bite && L > 20) for (i = 0; i < 5; i++) { t = .24 + i * .14; v += 'M' + p(m(t)) + 'L' + p(off(t + .1, wd(t + .1) * .8)) + 'M' + p(m(t)) + 'L' + p(off(t + .1, -wd(t + .1) * .8)); }
@@ -116,26 +116,54 @@
   }
   /* [height on stem 0–1, side, length, angle, behind the stem] */
   var LV = [[.3, 1, 48, -14], [.42, -1, 47, -20], [.57, 1, 45, -24], [.68, -1, 42, -28], [.84, 1, 36, -36], [.91, -1, 32, -42], [.36, -1, 36, 8, 1], [.63, 1, 34, 2, 1], [.77, -1, 30, -6, 1]];
-  /* whole plant, base of the stem at (0,0) · H height · d droop 0–1 · lv leaves · from/to part of the stem to draw */
+  /* whole plant, base of the stem at (0,0). The stem is a chain that bends smoothly and leaves hang by gravity.
+     H length · d limp 0–1 · dry 0–1 · base lean in degrees · arch: weak stem bending over · sway: wind · kink {t,a}: snapped stem
+     lie: lying on a table · floor: lowest y a leaf may reach · lv leaves · from/to part of the stem to draw */
   function plant(o) {
-    var H = o.H || 120, d = o.d || 0, lv = o.lv || LV, ex = 40 * d, ey = -H * (1 - .14 * d), cy = -H * .64, a = o.from || 0, b = o.to || 1, s = '', i, L = '', R2 = '', M = '';
-    function at(t) { return [t * t * ex + Math.sin(t * 7) * 1.6, 2 * (1 - t) * t * cy + t * t * ey]; }
-    if (o.roots) s += roots(o.roots, { halo: o.hl === 'root', rot: o.rot });
+    var H = o.H || 120, d = o.d || 0, dry = o.dry || 0, lv = o.lv || LV, a = o.from || 0, b = o.to || 1, base = o.base || 0, N = 60, s = '', i, L = '', R2 = '', M = '', pt = [], RAD = Math.PI / 180;
+    function sm(v) { v = clamp01(v); return v * v * (3 - 2 * v); }
+    function th(t) {
+      var v = base + (o.sway || 0) * t * 1.7 + (o.arch || 0) * (38 + 50 * sm(t / .62) + 34 * sm((t - .55) / .45)) + Math.sin(t * 9) * 3;
+      if (o.lie) v += d * (6 * Math.sin(t * 7 + 1) + 16 * t * t); else v += d * 158 * sm((t - .42) / .5);
+      if (o.kink && t > o.kink.t) v += o.kink.a * sm((t - o.kink.t) / .04);
+      return v;
+    }
+    pt.push([0, 0]);
+    for (i = 1; i <= N; i++) { var h0 = th((i - .5) / N) * RAD; pt.push([pt[i - 1][0] + Math.sin(h0) * H / N, pt[i - 1][1] - Math.cos(h0) * H / N]); }
+    function raw(t) { var k = Math.min(N - 1, Math.floor(t * N)), f = t * N - k; return [lerp(pt[k][0], pt[k + 1][0], f), lerp(pt[k][1], pt[k + 1][1], f)]; }
+    var o0 = a ? raw(a) : [0, 0];
+    function at(t) { var q = raw(t); return [q[0] - o0[0], q[1] - o0[1]]; }
+    function limp(t) { return o.dl ? o.dl(t) : d; }
+    /* direction of a leaf: held out from the stem when fresh, hanging straight down (or lying flat) when limp */
+    function dir(t, sd, out, dd, v) {
+      var hd = th(t) - 90, fresh = hd + sd * out, to = o.lie ? (sd < 0 ? hd - 1 + v * 6 : hd + 26 + v * 13) : 90 - sd * (7 + v * 6), df = ((to - fresh) % 360 + 540) % 360 - 180;
+      return fresh + df * dd;
+    }
+    function leafAt(t, sd, out, len, dd, v, lo) {
+      var q = at(t), w = dir(t, sd, out, dd, v), pw = dir(t, sd, out, dd * .45, v) * RAD, pl = len * .2 * dd, x = q[0] + Math.cos(pw) * pl, y = q[1] + Math.sin(pw) * pl, k;
+      if (o.floor != null) for (k = 0; k < 40 && y + Math.sin(w * RAD) * len > o.floor; k++) w += Math.cos(w * RAD) >= 0 ? -4 : 4;
+      return (pl > 1 ? St('M' + n(q[0]) + ' ' + n(q[1]) + 'Q' + n(lerp(q[0], x, .7)) + ' ' + n(lerp(q[1], y, .3)) + ' ' + n(x) + ' ' + n(y), mix('#5E9E45', '#8E8038', dry), Math.max(1.6, len * .055)) : '') +
+        '<g transform="translate(' + n(x) + ' ' + n(y) + ') rotate(' + n(w) + ') scale(1 ' + sd + ')">' + leafShape(len, dd, lo) + '</g>';
+    }
+    if (o.roots) s += '<g transform="rotate(' + n(base) + ')">' + roots(o.roots, { halo: o.hl === 'root', rot: o.rot }) + '</g>';
     function one(l, i) {
       if (l[0] < a || l[0] > b || (o.skip && o.skip.indexOf(i) >= 0)) return '';
-      var q = at(l[0]), dd = o.dl ? o.dl(l[0]) : d;
-      return '<g transform="translate(' + n(q[0]) + ' ' + n(q[1]) + ') scale(' + l[1] + ' 1) rotate(' + n(lerp(l[3], 58 + (i % 3) * 7, dd)) + ')">' + leafShape(l[2] * (o.lk || 1), dd, { halo: o.hl === 'leaf', bite: o.bite && i !== 4, tone: l[4] ? .85 : (i % 3) * .16 }) + '</g>';
+      return leafAt(l[0], l[1], 90 + l[3], l[2] * (o.lk || 1), limp(l[0]), i % 3, { halo: o.hl === 'leaf', bite: o.bite && i !== 4, dry: dry, tone: l[4] ? .85 : (i % 3) * .16 });
     }
     lv.forEach(function (l, i) { if (l[4]) s += one(l, i); });
-    for (i = 0; i <= 12; i++) { var t = lerp(a, b, i / 12), q = at(t), w = lerp(4.6, 2.2, t); L += (i ? 'L' : 'M') + n(q[0] - w) + ' ' + n(q[1]); M += 'L' + n(q[0] + w * .25) + ' ' + n(q[1]); R2 = 'L' + n(q[0] + w) + ' ' + n(q[1]) + R2; }
-    if (o.hl === 'stem') s += St('M' + M.slice(1), '#FDE047', 18);
-    s += Pa(L + R2 + 'Z', mix('#4C8F3C', '#7D7A33', d * .8)) + St(L, mix('#9CCB74', '#B9B163', d * .8), 1.6) + St('M' + M.slice(1), mix('#6DAE52', '#96903F', d * .8), 2);
-    lv.forEach(function (l) { if (l[0] >= a && l[0] <= b) { var q = at(l[0]); s += E(q[0], q[1], lerp(4.9, 2.6, l[0]), 1.6, mix('#5E9E45', '#8E8038', d)); } });
+    var st = Math.max(12, Math.round((b - a) * 44));
+    for (i = 0; i <= st; i++) {
+      var t = lerp(a, b, i / st), q = at(t), w = lerp(4.6, 2, t), hh = th(t) * RAD, nx = Math.cos(hh), ny = Math.sin(hh);
+      L += (i ? 'L' : 'M') + n(q[0] - nx * w) + ' ' + n(q[1] - ny * w); M += (i ? 'L' : 'M') + n(q[0] + nx * w * .25) + ' ' + n(q[1] + ny * w * .25); R2 = 'L' + n(q[0] + nx * w) + ' ' + n(q[1] + ny * w) + R2;
+    }
+    if (o.hl === 'stem') s += St(M, '#FDE047', 18);
+    s += Pa(L + R2 + 'Z', mix('#4C8F3C', '#7D7A33', dry)) + St(L, mix('#9CCB74', '#B9B163', dry), 1.5) + St(M, mix('#6DAE52', '#96903F', dry), 1.8);
+    lv.forEach(function (l) { if (l[0] >= a && l[0] <= b) { var q = at(l[0]); s += '<ellipse cx="' + n(q[0]) + '" cy="' + n(q[1]) + '" rx="' + n(lerp(4.9, 2.4, l[0])) + '" ry="1.6" fill="' + mix('#5E9E45', '#8E8038', dry) + '" transform="rotate(' + n(th(l[0])) + ' ' + n(q[0]) + ' ' + n(q[1]) + ')"/>'; } });
     lv.forEach(function (l, i) { if (!l[4]) s += one(l, i); });
     if (b === 1) {
       var tp = at(1);
       if (o.flower) s += flower(tp[0], tp[1] - 5, 9);
-      else if (!o.bare) s += '<g transform="translate(' + n(tp[0]) + ' ' + n(tp[1]) + ')"><g transform="rotate(' + n(lerp(-112, 30, d)) + ')">' + leafShape(20, d) + '</g><g transform="rotate(' + n(lerp(-72, 62, d)) + ')">' + leafShape(23, d) + '</g></g>';
+      else if (!o.bare) s += leafAt(1, -1, 22, 20, limp(1), 0, { dry: dry }) + leafAt(1, 1, 18, 23, limp(1), 1, { dry: dry });
     }
     return s;
   }
@@ -372,7 +400,7 @@
     var s = ground(400, 240, 150);
     if (p > 0 && p < 1) for (var i = 0; i < 6; i++) { var x = ((p * 2.2 + i / 6) % 1) * 460 - 60; s += St('M' + n(x) + ' ' + (28 + i * 19) + ' q22 -8 44 0 t44 0', '#64748B', 3, ' stroke-opacity=".7"'); }
     if (p >= 1) s += E(106, 190, 56, 44, '#5B3A20', ' fill-opacity=".45"');
-    s += G(106, 152, 1, roots('full')) + G(106, 152, 1, plant({ H: 108 }), a) + (b ? E(246, 154, 17, 6, '#4A2E17') : '') + G(246, 152 - 8 * seg(b, 0, 60), 1, plant({ H: 108, roots: 'short' }), b) + (b > 40 ? E(232, 151, 4, 3, '#6E4526') + E(224, 154, 3, 2, '#6E4526') + E(262, 156, 4, 2.5, '#6E4526') : '');
+    s += G(106, 152, 1, roots('full')) + G(106, 152, 1, plant({ H: 108, sway: a })) + (b ? E(246, 154, 17, 6, '#4A2E17') : '') + G(246, 152 - 8 * seg(b, 0, 60), 1, plant({ H: 108, roots: 'short', base: b, floor: 4 })) + (b > 40 ? E(232, 151, 4, 3, '#6E4526') + E(224, 154, 3, 2, '#6E4526') + E(262, 156, 4, 2.5, '#6E4526') : '');
     if (p >= 1) s += ring(106, 190, 56, 44) + plantLabel(258, 200, 'long roots grip the soil', 'ok') + plantLabel(262, 30, 'short roots came out', 'no') + St('M250 44Q222 90 228 136', '#BE123C', 2, ' stroke-dasharray="5 4"');
     $('#wdSvg').innerHTML = s + lab(24, 226, 'A') + lab(p >= 1 ? 376 : 246, 226, 'B');
   }
@@ -422,7 +450,7 @@
     var s = room(400, 250, 214) + win(200, 38);
     function one(x, name, H, o) { o.H = H; return G(x, 172, 1, plant(o)) + pot(x, 176) + lab(x, 238, name); }
     s += one(98, 'Plant A', lerp(72, 112, w / 3), {});
-    s += one(302, 'Plant B', 72, lf.off ? { lv: [], bare: 1, d: w / 3 * .5 } : {});
+    s += one(302, 'Plant B', 72, lf.off ? { lv: [], bare: 1, d: w / 3 * .12, sway: w / 3 * 20, dry: w / 3 * .75 } : {});
     if (lf.off && fall < 1) LV.forEach(function (l, i) { s += '<g transform="translate(' + n(302 + l[1] * (6 + 40 * fall)) + ' ' + n(lerp(172 - 72 * l[0], 212, fall * fall)) + ') scale(' + l[1] + ' 1) rotate(' + n(-28 + 60 * fall + i * 8 * fall) + ')" opacity="' + n(1 - fall * .9) + '">' + leafShape(l[2], 0) + '</g>'; });
     s += T(200, 98, 'Week ' + Math.round(w), 'vt b');
     if (w > 0) { s += St('M170 50L132 74M230 50L282 84', '#F5A524', 3, ' stroke-dasharray="7 6"'); [[128, 84], [66, 92], [132, 112], [62, 124]].slice(0, 1 + Math.ceil(w)).forEach(function (q) { s += food(q[0], q[1], .85); }); s += plantLabel(98, 14, 'food made', 'ok') + plantLabel(312, 14, 'no food made', 'no'); }
@@ -460,7 +488,7 @@
     for (i = 0; i < 5; i++) s += Pa('M' + (62 + i * 6) + ' ' + (44 - i * 4) + 'L' + (100 + i * 66) + ' 128H' + (140 + i * 66) + 'L' + (66 + i * 6) + ' ' + (40 - i * 4) + 'Z', '#FDE68A', ' fill-opacity=".5"');
     s += R(0, 128, 400, 78, '#1E293B', 0, ' fill-opacity=".3"') + St('M0 128H400', '#1E293B', 1.5, ' stroke-dasharray="6 5" stroke-opacity=".6"');
     s += T(394, 118, 'sunlight', 'vt b', 'end') + T(394, 146, 'shade', 'vt b', 'end');
-    s += (b > .02 ? bush(110) + bush(318) + G(150 + 40 * (1 - b), 206, 1, plant({ H: 168, lv: HLV }), 72 * b) : G(190, 206, 1, plant({ H: 168, lv: HLV })) + bush(110) + bush(318));
+    s += (b > .02 ? bush(110) + bush(318) + G(150 + 40 * (1 - b), 206, 1, plant({ H: lerp(168, 156, b), lv: HLV, arch: b, d: .22 * b, floor: -2 })) : G(190, 206, 1, plant({ H: 168, lv: HLV })) + bush(110) + bush(318));
     if (b < .03) s += plantLabel(306, 24, 'leaves in sunlight', 'ok'); if (b > .97) s += plantLabel(306, 24, 'leaves in shade', 'no');
     $('#hdSvg').innerHTML = s;
   }
@@ -527,13 +555,13 @@
   function when(p, a, b) { var t = p < .5 ? a : b; return lab(t.length * 4 + 18, 22, t); }
   var PR = [
     { t: 'Round 1 · Pulled out', s: 'A plant is pulled out of the soil and left on a table for one day.', ask: ['The leaves stay fresh.', 'The leaves droop.', 'The leaves grow bigger.'], a: 1, why: 'The roots are not in the soil. They cannot take in water, so no water reaches the leaves.',
-draw: function (p) { return room(400, 230, 160) + E(190, 178, 120, 8, '#7A4B22', ' fill-opacity=".25"') + G(120, 164, 1, plant({ H: 176, roots: 'full', d: p }), 88) + when(p, 'Start', '1 day later') + (p >= 1 ? plantLabel(92, 104, 'no soil, no water', 'no') + St('M92 118V140', '#BE123C', 2) : ''); } },
+draw: function (p) { return room(400, 230, 160) + E(205, 182, 118, 8, '#7A4B22', ' fill-opacity=".25"') + G(120, 172, 1, plant({ H: 176, roots: 'full', base: 88, lie: 1, d: p, floor: 40 })) + when(p, 'Start', '1 day later') + (p >= 1 ? plantLabel(92, 104, 'no soil, no water', 'no') + St('M92 118V140', '#BE123C', 2) : ''); } },
     { t: 'Round 2 · Cut in two', s: 'The stem is cut in the middle. The top part is left on the table for one day. The soil is wet.', ask: ['The top part droops.', 'The top part stays fresh.', 'The top part grows taller.'], a: 0, why: 'Water from the roots cannot pass the cut, so none reaches the top part.',
-draw: function (p) { return room(400, 230, 176) + G(110, 140, 1, plant({ H: 128, to: .5 })) + pot(110, 148) + E(110, 74, 4.4, 2, '#D9EDBE') + E(300, 190, 80, 7, '#7A4B22', ' fill-opacity=".25"') + G(190, 184, 1, plant({ H: 156, from: .3, d: p }), lerp(88, 74, p)) + when(p, 'Start', '1 day later') + (p >= 1 ? drop(110, 122, .7) + drop(110, 100, .7) + cross(110, 64) + St('M124 62L160 56', '#BE123C', 2) + plantLabel(244, 54, 'water stops at the cut', 'no') : ''); } },
+draw: function (p) { return room(400, 230, 176) + G(110, 140, 1, plant({ H: 128, to: .5 })) + pot(110, 148) + E(110, 74, 4.4, 2, '#D9EDBE') + E(270, 202, 82, 7, '#7A4B22', ' fill-opacity=".25"') + G(206, 194, 1, plant({ H: 156, from: .3, base: 88, lie: 1, d: p, floor: 24 })) + when(p, 'Start', '1 day later') + (p >= 1 ? drop(110, 122, .7) + drop(110, 100, .7) + cross(110, 64) + St('M124 62L160 56', '#BE123C', 2) + plantLabel(244, 54, 'water stops at the cut', 'no') : ''); } },
     { t: 'Round 3 · One leaf', s: 'Only one leaf is picked off a plant with many leaves. It gets water and sunlight for two weeks.', ask: ['The plant dies.', 'The roots start to make food.', 'The plant keeps growing.'], a: 2, why: 'The other leaves still make food, so the plant can keep growing.',
 draw: function (p) { return room(400, 230, 184) + win(336, 44) + G(170, 140, 1, plant({ H: lerp(84, 108, p), skip: [2, 7] })) + G(170, 140 - lerp(84, 108, p) * .57, 1, '<path transform="rotate(-24)" d="M4 0Q22 -13 44 0Q22 12 4 0Z" fill="none" stroke="#BE123C" stroke-width="2" stroke-dasharray="4 4"/>') + pot(170, 148) + when(p, 'Start', '2 weeks later') + (p >= 1 ? food(116, 84, .8) + food(122, 60, .8) + food(226, 88, .8) + plantLabel(292, 122, 'still makes food', 'ok') : ''); } },
     { t: 'Round 4 · No leaves', s: 'All the leaves are picked off, again and again. What happens to the roots after some weeks?', ask: ['Nothing. Only the leaves were hurt.', 'The roots take in food from the soil.', 'The roots get no food and start to die.'], a: 2, why: 'Leaves make food for the whole plant. With no leaves, the roots get no food.',
-draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1.15, plant({ H: 78, lv: BARE, bare: 1, d: p * .7, roots: 'full', rot: p })) + when(p, 'Start', 'Some weeks later') + (p >= 1 ? plantLabel(306, 54, 'no food made', 'no') + St('M262 70L226 160', '#BE123C', 2, ' stroke-dasharray="5 4"') + plantLabel(310, 196, 'roots are dying', 'no') : ''); } }
+draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1.15, plant({ H: 78, lv: BARE, bare: 1, d: p * .14, sway: p * 22, dry: p * .85, roots: 'full', rot: p })) + when(p, 'Start', 'Some weeks later') + (p >= 1 ? plantLabel(306, 54, 'no food made', 'no') + St('M262 70L226 160', '#BE123C', 2, ' stroke-dasharray="5 4"') + plantLabel(310, 196, 'roots are dying', 'no') : ''); } }
   ];
   var pr = { i: 0, pick: null, state: 'ask', res: {} };
   function paintPr() {
@@ -561,7 +589,7 @@ draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1.15, plant({ H:
      ================================================================= */
   var CAND = { food: 'Leaves: cannot make enough food', carry: 'Stem: cannot carry water to the top', water: 'Roots: cannot take in enough water', hold: 'Roots: cannot hold the plant firmly' };
   var CASES = [
-    { id: 'A', ans: 'water', story: 'All the leaves are drooping. The soil is wet.', c: { leaf: 'All there, but drooping.', stem: 'Whole. No breaks.', root: 'Most have been eaten.' }, why: 'With few roots, little water is taken in. So all the leaves droop.', o: { d: .9, roots: 'short' } },
+    { id: 'A', ans: 'water', story: 'All the leaves are drooping. The soil is wet.', c: { leaf: 'All there, but drooping.', stem: 'Whole. No breaks.', root: 'Most have been eaten.' }, why: 'With few roots, little water is taken in. So all the leaves droop.', o: { d: 1, roots: 'short' } },
     { id: 'B', ans: 'carry', story: 'Only the top leaves are drooping. The soil is wet.', c: { leaf: 'Top ones droop. Bottom ones are fresh.', stem: 'Broken in the middle.', root: 'Long and healthy.' }, why: 'Water cannot pass the break in the stem, so only the top droops.', o: { roots: 'full', broke: 1 } },
     { id: 'C', ans: 'food', story: 'It has not grown for weeks. It has water and sunlight.', c: { leaf: 'Nearly all eaten.', stem: 'Whole. No breaks.', root: 'Long and healthy.' }, why: 'With few leaves, little food is made. So the plant cannot grow.', o: { roots: 'full', bite: 1, bare: 1 } },
     { id: 'D', ans: 'hold', story: 'It fell over in the wind this morning. Its leaves are still fresh.', c: { leaf: 'All there and green.', stem: 'Whole and straight.', root: 'Few and very short.' }, why: 'Few short roots cannot hold the plant firmly in the ground.', o: { roots: 'short', fall: 1 } }
@@ -571,15 +599,15 @@ draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1.15, plant({ H:
   function K() { return CASES.filter(function (c) { return c.id === mys; })[0]; }
   function drawMys(c) {
     var o = c.o, seen = mysSeen[c.id], s = ground(400, 270, 176), rt = seen.root ? o.roots : null;
-    if (o.broke) s += G(200, 178, 1, plant({ H: 150, to: .5, roots: rt })) + Pa('M195 102l3 -7 2 5 3 -6 2 8Z', '#D9EDBE') + G(204, 98, 1, G(0, 80, 1, plant({ H: 160, from: .5, d: .7 })), 62);
-    else s += G(o.fall ? 150 : 200, o.fall ? 170 : 178, 1, plant({ H: 136, d: o.d, roots: rt, bite: o.bite, bare: o.bare }), o.fall ? 70 : 0);
+    if (o.broke) s += G(190, 178, 1, plant({ H: 168, roots: rt, kink: { t: .53, a: 140 }, floor: -2, dl: function (t) { return t > .53 ? 1 : 0; } })) + Pa('M187 93l1 -8 3 4 2 -7 3 6 3 -3 0 8Z', '#E4F2CF', ' stroke="#6B8F4E" stroke-width="1"');
+    else s += G(o.fall ? 150 : o.d ? 190 : 200, o.fall ? 170 : 178, 1, plant({ H: o.d ? 172 : 136, d: o.d, roots: rt, bite: o.bite, bare: o.bare, base: o.fall ? 72 : 0, floor: o.fall ? 8 : -2 }));
     if (o.bite) s += G(238, 116, 1, [0, 1, 2, 3, 4].map(function (k) { return C(k * 6, k % 2 ? -2 : 0, 4.6, k % 2 ? '#B6D94C' : '#9CC23A', ' stroke="#5E7A1E" stroke-width="1"'); }).join('') + C(30, -2, 5, '#E8B84A', ' stroke="#8A6414" stroke-width="1"') + C(32, -3, 1.1, '#111827'));
-    if (o.roots === 'short' && !o.fall && rt) s += St('M176 214q8 6 4 14M222 210q-6 8 0 16M200 222q6 6 2 14', '#FBE7C2', 2.5) + plantLabel(200, 250, 'eaten pieces');
+    if (o.roots === 'short' && !o.fall && rt) s += St('M166 214q8 6 4 14M212 210q-6 8 0 16M190 222q6 6 2 14', '#FBE7C2', 2.5) + plantLabel(190, 252, 'eaten pieces');
     if (!seen.root) s += (o.fall ? tuft(142, 176, 1.9) + tuft(156, 178, 1.6) : '') + lab(200, 236, 'roots: not checked');
-    if (seen.stem) s += o.broke ? ring(202, 98, 22, 18) : '';
-    if (seen.root) s += o.fall ? ring(146, 170, 22, 20) : o.roots === 'short' ? ring(200, 190, 24, 18) : '';
+    if (seen.stem) s += o.broke ? ring(194, 90, 20, 18) : '';
+    if (seen.root) s += o.fall ? ring(146, 170, 22, 20) : o.roots === 'short' ? ring(190, 190, 24, 18) : '';
     if (seen.leaf && o.bite) s += ring(200, 104, 62, 60);
-    if (seen.leaf && o.broke) s += T(286, 146, 'drooping', 'vt b') + T(112, 128, 'fresh', 'vt b');
+    if (seen.leaf && o.broke) s += T(296, 132, 'drooping', 'vt b') + T(108, 128, 'fresh', 'vt b');
     $('#mysSvg').innerHTML = s + T(388, 24, 'CASE ' + c.id, 'vt b', 'end');
   }
   function paintMys() {
