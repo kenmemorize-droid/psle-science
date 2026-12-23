@@ -45,6 +45,12 @@ Interactive HTML pages for one primary-school student preparing for PSLE Science
   - each filed under its theme folder (`01-diversity` … `05-energy`)
 - **The hub `index.html` is generated** from page `meta.json` files. Don't edit it by hand.
 
+## Comic pages
+- A comic is a **separate** focus page, `<level>-<topic-slug>-comic`. It never replaces the unit page or the first look.
+- Script first: every panel's words, every student turn and every question, approved by Kenneth. Then build.
+- Use the shared module `src/engine/widgets/comic.js` (`"uses": ["comic"]`). Notebook-doodle look, Kai and Tess, and the player that stops for the student are the same for every topic. The page holds only its own props, panels and sprint cards. Model: `src/pages/05-energy/P4-heat-comic/`.
+- One page: a cover with the episodes, 4 questions per episode, then a timed sprint. Anything outside the syllabus is left out, with no toggle.
+
 ## Delivery
 - **After every build:**
   - run the linter

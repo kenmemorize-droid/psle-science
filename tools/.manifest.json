@@ -1,6 +1,6 @@
 {
  "01-diversity/P3-materials-strong-vs-flexible.html": "5d58e37344b5bdcb6b89b146facb10bb4e64a064708b5f0442ad4251c228bb91",
- "index.html": "fe55de9a25162d5d259081a93c5451dc123fcc712e907205fdd61cda83c04059",
+ "index.html": "44f5e0fe5821f8700446e232818407e860fa2148359ace2874a351989bf9f7f7",
  "assets/_theme.css": "9dbdd8cd5f443a3838d3e70b550b3481a8a06d29bce41e1811c41159206dc79a",
  "01-diversity/P3-materials-match-part-to-property.html": "86ffd49f603d0bbdf90c59a6f694677d35406b02b123563723b7bb94cb2b3172",
  "01-diversity/P3-materials-waterproof-vs-absorbent.html": "0068f5546b719bd3d5944e08efeb54ad1c813ff0e4560568e27457fc38e7b59c",
@@ -11,7 +11,7 @@
  "03-systems/P4-digestive-system-food-journey.html": "3ca4be7b6cfd64b3a94c32502e4c8f6316aadfe02909417f3c00518bd4c24c00",
  "02-cycles/P4-matter.html": "14d134e390a64aea016c15bb87bd59b35a125475b4f7551a552afe6b75a5aa09",
  "05-energy/P4-light.html": "c2fda15155cc51a5c11787eea3683e6afc8637bd2add05f0d1f801e7b5e803bd",
- "05-energy/P4-heat.html": "889acf31c843f7d7fb37fff627e9bd77d5315936452f0da3f01fc0910f343027",
+ "05-energy/P4-heat.html": "a8c4e0f366c3deef527a88e210a26a0d2e589a0df495d8712608085c0d6498f7",
  "03-systems/P4-plant-parts.html": "fbb3bb7f1108a20587b90ac94f9c983ba97178223c8d5b49b59ace4049aed21e",
  "03-systems/P4-digestive-system.html": "c4c0d203fd82addaa0da5deae4277ad088d6bf6cf34682c075e8b9b97976e66d",
  "01-diversity/P3-materials.html": "6e44b7c14a1fe8efdabee50d644fd2d4e363de425ca5c388f4780d66458a0280",
@@ -34,7 +34,8 @@
  "04-interactions/P3-magnets-first-look.html": "9ce8943d3edc1b362ae78e99dfb11d714f1d403f1fc449ce4277e9ee048de303",
  "02-cycles/P4-matter-first-look.html": "a82b6fc1b5d2857a7d35bdb6572a4f1a94e5d4befe5e35b5fc2d4dc5355839c8",
  "05-energy/P4-light-first-look.html": "e3358c546be737c064b5e42770696e3e6c318b2a216f031f0b56af1cd805b202",
- "05-energy/P4-heat-first-look.html": "90a7c759f2282be8bc696e14ecf2fc3d921bb2e9722b3c28cfab287414a35230",
+ "05-energy/P4-heat-first-look.html": "d145792ab6ee64025e69ecb717feb6d8ba24069f3626e336b38d6e5c175f6220",
  "03-systems/P4-plant-parts-first-look.html": "64158bb187190928938989beae7fc5b848f05b334fec633fbf0ce290f7cee3c5",
- "03-systems/P4-digestive-system-first-look.html": "187d4eba108c38d403885f468f93ddc88d69bd00c488de930d97433d5ff4427e"
+ "03-systems/P4-digestive-system-first-look.html": "187d4eba108c38d403885f468f93ddc88d69bd00c488de930d97433d5ff4427e",
+ "05-energy/P4-heat-comic.html": "69a3ed6e14f1e821736b493416a7f8bcb0731445d6e2733db4a09865ee07fdfe"
 }

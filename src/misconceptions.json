@@ -354,6 +354,30 @@
    "learn": "P4-heat-first-look.html#s5"
   },
   {
+   "id": "HEA-14",
+   "topic": "HEA",
+   "lo": "P4.HEA.C8",
+   "label": "Changes more than one thing in a fair test about heat",
+   "fix": "Change only the thing you are testing. Keep everything else the same.",
+   "learn": "P4-heat-comic.html#e6"
+  },
+  {
+   "id": "HEA-15",
+   "topic": "HEA",
+   "lo": "P4.HEA.C3",
+   "label": "Thinks heat is a kind of matter that has mass",
+   "fix": "Heat is a form of energy. It has no mass and takes up no space.",
+   "learn": "P4-heat-comic.html#e1"
+  },
+  {
+   "id": "HEA-16",
+   "topic": "HEA",
+   "lo": "P4.HEA.P1",
+   "label": "Reads a temperature table by its highest or lowest value, not by the change",
+   "fix": "Subtract one reading from the next to find how much the temperature rose or fell.",
+   "learn": "P4-heat-comic.html#e2"
+  },
+  {
    "id": "HRC-01",
    "topic": "HRC",
    "lo": "P5.HRC.C2",
@@ -1105,7 +1129,14 @@
    "fix": "A hand lens makes small parts look bigger. A ruler measures length. A measuring cylinder measures volume, a balance measures mass and a thermometer measures temperature.",
    "learn": "P4-plant-parts.html#e4"
   },
-  {"id": "PLP-08", "topic": "PLP", "lo": "P4.PLP.C1", "label": "Cannot tell which one thing should be different in a fair test on plants", "fix": "In a fair test, only the thing you are testing is different. Everything else, such as water, soil and place, stays the same.", "learn": "P4-plant-parts-first-look.html#s4"},
+  {
+   "id": "PLP-08",
+   "topic": "PLP",
+   "lo": "P4.PLP.C1",
+   "label": "Cannot tell which one thing should be different in a fair test on plants",
+   "fix": "In a fair test, only the thing you are testing is different. Everything else, such as water, soil and place, stays the same.",
+   "learn": "P4-plant-parts-first-look.html#s4"
+  },
   {
    "id": "LCY-08",
    "topic": "LCY",

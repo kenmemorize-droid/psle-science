@@ -1,0 +1,1115 @@
+[
+ {
+  "id": "P4-heat-comic.q1",
+  "title": "At the campsite",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C1"
+  ],
+  "stem": "<p class='q-ask'>Kai is at a campsite at night. Which one is a source of heat?</p>",
+  "key": "A source of heat gives out heat.",
+  "options": [
+   {
+    "text": "The full Moon",
+    "mis": "HEA-10",
+    "pick": "It is bright like the Sun.",
+    "why": "The Moon does not give out its own heat to warm us."
+   },
+   {
+    "text": "A burning campfire",
+    "correct": true,
+    "pick": "Ask: which one is giving out heat?",
+    "why": "Burning things give out heat."
+   },
+   {
+    "text": "A thick blanket",
+    "mis": "HEA-10",
+    "pick": "It keeps Kai warm.",
+    "why": "It only slows down the heat lost from his body."
+   },
+   {
+    "text": "An empty metal pot",
+    "mis": "HEA-10",
+    "pick": "Pots are often hot.",
+    "why": "This pot is not being heated and gives out no heat of its own."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q2",
+  "title": "The thick jacket",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C1"
+  ],
+  "stem": "<p>Kai wears a thick jacket and feels warm.</p><p class='q-ask'>Is the jacket a source of heat?</p>",
+  "key": "The body gives out the heat. The jacket slows down the heat loss.",
+  "options": [
+   {
+    "text": "Yes, because he feels warm when he wears it.",
+    "mis": "HEA-10",
+    "pick": "It is easy to link feeling warm to the jacket.",
+    "why": "The heat comes from his body, not from the jacket."
+   },
+   {
+    "text": "Yes, because thick things are full of heat.",
+    "mis": "HEA-10",
+    "pick": "Thick things feel cosy.",
+    "why": "Being thick does not make something give out heat."
+   },
+   {
+    "text": "No, because the jacket gives him coldness.",
+    "mis": "HEA-11",
+    "pick": "If it is not a source of heat, it may seem to give cold.",
+    "why": "Cold does not flow. The jacket gives out neither heat nor cold."
+   },
+   {
+    "text": "No, it only slows down the heat lost from his body.",
+    "correct": true,
+    "pick": "Ask: where does the heat come from?",
+    "why": "His body gives out the heat. The jacket slows down the loss."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q3",
+  "title": "The iron",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C1"
+  ],
+  "stem": "<p>An iron was switched off last night.</p><p class='q-ask'>Is it a source of heat this morning?</p>",
+  "key": "An iron gives out heat when it is switched on, or while it is still cooling down.",
+  "options": [
+   {
+    "text": "No, because it is not giving out heat now.",
+    "correct": true,
+    "pick": "Ask: is it giving out heat now?",
+    "why": "It was switched off all night, so it has cooled down and gives out no heat."
+   },
+   {
+    "text": "Yes, because irons are made to give out heat.",
+    "mis": "HEA-10",
+    "pick": "That is what an iron is used for.",
+    "why": "It must be switched on to give out heat."
+   },
+   {
+    "text": "Yes, because it is made of metal.",
+    "mis": "HEA-10",
+    "pick": "Metal things often get hot.",
+    "why": "Metal lets heat pass through easily. It does not produce heat."
+   },
+   {
+    "text": "No, because metal things can never give out heat.",
+    "mis": "HEA-10",
+    "pick": "The answer \"no\" is right.",
+    "why": "The reason is wrong. A hot iron does give out heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q4",
+  "title": "Can heat be weighed?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C3"
+  ],
+  "stem": "<p>Kai says, \"Heat is matter, so I can weigh it.\"</p><p class='q-ask'>What should Tess say?</p>",
+  "key": "Heat is a form of energy, not matter.",
+  "options": [
+   {
+    "text": "\"Yes. Hot water is heavier because it has more heat.\"",
+    "mis": "HEA-15",
+    "pick": "More heat sounds like more stuff.",
+    "why": "Heat has no mass, so it does not make water heavier."
+   },
+   {
+    "text": "\"Yes. Heat takes up space in hot things.\"",
+    "mis": "HEA-15",
+    "pick": "Matter takes up space.",
+    "why": "Heat is not matter. It does not take up space."
+   },
+   {
+    "text": "\"No. Heat is a form of energy.\"",
+    "correct": true,
+    "pick": "Remember what heat is.",
+    "why": "Heat is energy, not matter, so it cannot be weighed."
+   },
+   {
+    "text": "\"No. Heat is the number on a thermometer.\"",
+    "mis": "HEA-01",
+    "pick": "A thermometer is used for hot things.",
+    "why": "That number is the temperature, not heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q5",
+  "title": "Is the tap water warm?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C2",
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>Kai holds an iced drink, then puts the same hand in tap water. The tap water feels warm.</p><p class='q-ask'>How can he find out how hot the tap water really is?</p>",
+  "key": "Use a thermometer to measure temperature. Touch cannot measure it.",
+  "options": [
+   {
+    "text": "Use his other hand.",
+    "mis": "HEA-08",
+    "pick": "It was not cooled, so it seems fairer.",
+    "why": "Touch still cannot measure temperature."
+   },
+   {
+    "text": "Ask a friend to touch the water.",
+    "mis": "HEA-08",
+    "pick": "Two people may seem better than one.",
+    "why": "Two people may feel the same water differently."
+   },
+   {
+    "text": "Use a thermometer.",
+    "correct": true,
+    "pick": "Which tool measures how hot something is?",
+    "why": "A thermometer measures the temperature of the water."
+   },
+   {
+    "text": "Wait until his hand does not feel cold.",
+    "mis": "HEA-08",
+    "pick": "His hand may then feel normal again.",
+    "why": "It still gives no measurement."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q6",
+  "title": "Read the thermometer",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>The drawing shows part of a thermometer.</p><p class='q-ask'>What is the temperature?</p>",
+  "key": "First find what one small mark is worth. Here it is 2 °C.",
+  "options": [
+   {
+    "text": "43 °C",
+    "mis": "HEA-08",
+    "pick": "Three marks above 40 looks like 40 + 3.",
+    "why": "That counts each mark as 1 °C. Here each mark is 2 °C."
+   },
+   {
+    "text": "46 °C",
+    "correct": true,
+    "pick": "There are 5 small spaces from 40 to 50, so each is 2 °C.",
+    "why": "40 + 2 + 2 + 2 = 46."
+   },
+   {
+    "text": "34 °C",
+    "mis": "HEA-08",
+    "pick": "This counts three marks from 40.",
+    "why": "It counts down. The liquid is above 40."
+   },
+   {
+    "text": "47 °C",
+    "mis": "HEA-08",
+    "pick": "This counts three down from 50.",
+    "why": "The liquid is 2 marks below 50, and each mark is 2 °C."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 220 250\" role=\"img\" aria-label=\"Part of a thermometer. There are 5 small spaces between 40 and 50 degrees Celsius. The liquid is 3 small marks above 40.\" style=\"max-width:230px\"><rect x=\"84\" y=\"20\" width=\"24\" height=\"222\" rx=\"6\" fill=\"#fff\" stroke=\"#1F2A37\" stroke-width=\"2\"/><rect x=\"91\" y=\"161\" width=\"10\" height=\"80\" fill=\"#D92D20\"/><path class=\"ln\" d=\"M108 215h20\"/><text class=\"lbl\" x=\"136\" y=\"220\">40 °C</text><path class=\"ln\" d=\"M108 197h11\"/><path class=\"ln\" d=\"M108 179h11\"/><path class=\"ln\" d=\"M108 161h11\"/><path class=\"ln\" d=\"M108 143h11\"/><path class=\"ln\" d=\"M108 125h20\"/><text class=\"lbl\" x=\"136\" y=\"130\">50 °C</text><path class=\"ln\" d=\"M108 107h11\"/><path class=\"ln\" d=\"M108 89h11\"/><path class=\"ln\" d=\"M108 71h11\"/><path class=\"ln\" d=\"M108 53h11\"/><path class=\"ln\" d=\"M108 35h20\"/><text class=\"lbl\" x=\"136\" y=\"40\">60 °C</text></svg>"
+ },
+ {
+  "id": "P4-heat-comic.q7",
+  "title": "Half a pail",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C4"
+  ],
+  "stem": "<p>A pail of water is at 40 °C. Kai pours half of the water away.</p><p class='q-ask'>What is true about the water left in the pail just after that?</p>",
+  "key": "Temperature is how hot. Heat also depends on how much water there is.",
+  "options": [
+   {
+    "text": "Same temperature, less heat",
+    "correct": true,
+    "pick": "Think about how hot it is, then how much water is left.",
+    "why": "It is still just as hot, but there is less water, so there is less heat."
+   },
+   {
+    "text": "Lower temperature, less heat",
+    "mis": "HEA-01",
+    "pick": "There is less water, so everything seems to be less.",
+    "why": "Pouring water away does not make the rest cooler."
+   },
+   {
+    "text": "Same temperature, same heat",
+    "mis": "HEA-01",
+    "pick": "The same temperature seems to mean the same heat.",
+    "why": "Less water at the same temperature has less heat."
+   },
+   {
+    "text": "Lower temperature, same heat",
+    "mis": "HEA-01",
+    "pick": "Something must change when water is poured away.",
+    "why": "This swaps heat and temperature. The heat is less, and the temperature is the same."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q8",
+  "title": "The datalogger table",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>A datalogger recorded the temperature of some hot water.</p><table class='data'><tbody><tr><th scope='row'>Time (min)</th><td>0</td><td>5</td><td>10</td><td>15</td></tr><tr><th scope='row'>Temperature (°C)</th><td>50</td><td>44</td><td>40</td><td>37</td></tr></tbody></table><p class='q-ask'>When did the temperature fall the most?</p>",
+  "key": "Find the change between two readings by subtracting.",
+  "options": [
+   {
+    "text": "From 5 to 10 minutes",
+    "mis": "HEA-16",
+    "pick": "It is in the middle of the table.",
+    "why": "It fell by 4 °C. Another part fell more."
+   },
+   {
+    "text": "From 10 to 15 minutes",
+    "mis": "HEA-16",
+    "pick": "It ends at the lowest temperature.",
+    "why": "The lowest reading is not the biggest fall. It fell by only 3 °C."
+   },
+   {
+    "text": "It fell by the same amount every 5 minutes.",
+    "mis": "HEA-16",
+    "pick": "The times go up by the same amount.",
+    "why": "The times are equal, but the falls are 6, 4 and 3 °C."
+   },
+   {
+    "text": "From 0 to 5 minutes",
+    "correct": true,
+    "pick": "Subtract each pair of readings.",
+    "why": "50 − 44 = 6. It fell by 6 °C, which is the most."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q9",
+  "title": "The wet towel",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5"
+  ],
+  "stem": "<p>Kai has a fever. Mum puts a cool, wet towel on his hot forehead.</p><p class='q-ask'>Which way does heat flow?</p>",
+  "key": "Heat flows from hotter to colder.",
+  "options": [
+   {
+    "text": "Cold flows from the towel to his forehead.",
+    "mis": "HEA-11",
+    "pick": "His forehead feels cool, so it seems that cold moved.",
+    "why": "Cold does not flow. Only heat flows."
+   },
+   {
+    "text": "Heat flows from his forehead to the towel.",
+    "correct": true,
+    "pick": "Which one is hotter?",
+    "why": "His forehead is hotter, so it loses heat to the towel."
+   },
+   {
+    "text": "Heat flows from the towel to his forehead.",
+    "mis": "HEA-04",
+    "pick": "Heat does flow here.",
+    "why": "The direction is wrong. The towel is cooler than his forehead."
+   },
+   {
+    "text": "No heat flows, because the towel is wet.",
+    "mis": "HEA-03",
+    "pick": "Water seems to block heat.",
+    "why": "The temperatures are different, so heat flows."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q10",
+  "title": "Touching blocks",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5"
+  ],
+  "stem": "<p>Metal block A (70 °C) touches block B (30 °C). Metal block C (30 °C) touches block D (30 °C).</p><p class='q-ask'>Where does heat flow from one block to the other?</p>",
+  "key": "Heat flows from one thing to another only when their temperatures are different.",
+  "options": [
+   {
+    "text": "In both pairs",
+    "mis": "HEA-03",
+    "pick": "Both pairs are touching.",
+    "why": "Touching is not enough. The temperatures must be different."
+   },
+   {
+    "text": "In neither pair",
+    "mis": "HEA-03",
+    "pick": "All the blocks are metal, so they seem the same.",
+    "why": "A and B are at different temperatures, so heat flows there."
+   },
+   {
+    "text": "Between C and D only",
+    "mis": "HEA-03",
+    "pick": "C and D match each other.",
+    "why": "They are at the same temperature, so heat does not flow from one to the other."
+   },
+   {
+    "text": "Between A and B only",
+    "correct": true,
+    "pick": "Compare the two temperatures in each pair.",
+    "why": "A is hotter than B, so heat flows from A to B."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q11",
+  "title": "The can in the basin",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C5"
+  ],
+  "stem": "<p>A can of hot water is put in a basin of water, inside a box that keeps heat in.</p><table class='data'><tbody><tr><th scope='row'>Time (min)</th><td>0</td><td>5</td><td>10</td><td>15</td></tr><tr><th scope='row'>Can (°C)</th><td>80</td><td>55</td><td>43</td><td>41</td></tr><tr><th scope='row'>Basin (°C)</th><td>20</td><td>33</td><td>40</td><td>41</td></tr></tbody></table><p class='q-ask'>What are the temperatures at 20 minutes?</p>",
+  "key": "Heat flows until both reach the same temperature. Then it stops.",
+  "options": [
+   {
+    "text": "Can 41, basin 41",
+    "correct": true,
+    "pick": "Look at the readings at 15 minutes.",
+    "why": "They reached the same temperature, so heat stops flowing between them."
+   },
+   {
+    "text": "Can 39, basin 43",
+    "mis": "HEA-03",
+    "pick": "The can was going down and the basin was going up.",
+    "why": "Heat flow stops when the temperatures are the same."
+   },
+   {
+    "text": "Can 20, basin 80",
+    "mis": "HEA-03",
+    "pick": "The heat moved from the can to the basin.",
+    "why": "They do not swap temperatures. They meet in between."
+   },
+   {
+    "text": "Can 20, basin 20",
+    "mis": "HEA-03",
+    "pick": "The basin started at 20 °C.",
+    "why": "The basin gained heat from the can, so it does not go back to 20 °C."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q12",
+  "title": "Water X and water Y",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C6"
+  ],
+  "stem": "<p>Water X changed from 25 °C to 40 °C. Water Y changed from 60 °C to 45 °C.</p><p class='q-ask'>Which is correct?</p>",
+  "key": "Temperature goes up: heat gained. Temperature goes down: heat lost.",
+  "options": [
+   {
+    "text": "Y gained heat, because it is hotter than X.",
+    "mis": "HEA-04",
+    "pick": "Y has the higher temperature.",
+    "why": "Look at the change. The temperature of Y went down, so it lost heat."
+   },
+   {
+    "text": "Both gained heat, because both are still warm.",
+    "mis": "HEA-04",
+    "pick": "Warm things have heat.",
+    "why": "Y became cooler, so it lost heat."
+   },
+   {
+    "text": "X gained heat and Y lost heat.",
+    "correct": true,
+    "pick": "Check if each temperature went up or down.",
+    "why": "The temperature of X went up. The temperature of Y went down."
+   },
+   {
+    "text": "Both lost heat, because both changed by 15 °C.",
+    "mis": "HEA-04",
+    "pick": "The two changes are the same size.",
+    "why": "The size is the same, but one went up and one went down."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q13",
+  "title": "The balloon in the cold room",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A balloon full of air is taken from a hot car park into a cold room. It becomes a little smaller. No air leaks out.</p><p class='q-ask'>Why?</p>",
+  "key": "Things contract when they lose heat.",
+  "options": [
+   {
+    "text": "The air gained heat and contracted.",
+    "mis": "HEA-12",
+    "pick": "\"Contracted\" is right.",
+    "why": "The room is colder, so the air lost heat."
+   },
+   {
+    "text": "Cold went into the balloon and squeezed it.",
+    "mis": "HEA-11",
+    "pick": "The room is cold.",
+    "why": "Cold does not flow. The air lost heat to the room."
+   },
+   {
+    "text": "The air lost heat and contracted.",
+    "correct": true,
+    "pick": "Is the room hotter or colder than the air in the balloon?",
+    "why": "The air was hotter than the room. It lost heat and took up less space."
+   },
+   {
+    "text": "The air lost heat and expanded.",
+    "mis": "HEA-12",
+    "pick": "\"Lost heat\" is right.",
+    "why": "Things contract when they lose heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q14",
+  "title": "The ball is stuck",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A heated metal ball cannot pass through a ring.</p><p class='q-ask'>What should Kai do so that the ball can pass through again?</p>",
+  "key": "A hot ball contracts when it loses heat.",
+  "options": [
+   {
+    "text": "Let the ball cool down.",
+    "correct": true,
+    "pick": "What makes the ball smaller?",
+    "why": "The ball loses heat and contracts, so it fits again."
+   },
+   {
+    "text": "Heat the ball more.",
+    "mis": "HEA-12",
+    "pick": "Heating changes the size of the ball.",
+    "why": "It expands more and still cannot pass."
+   },
+   {
+    "text": "Cool the ring.",
+    "mis": "HEA-12",
+    "pick": "Cooling helps something here.",
+    "why": "The ring contracts, so the hole becomes smaller."
+   },
+   {
+    "text": "Push the ball harder.",
+    "mis": "HEA-12",
+    "pick": "Pushing helps when something is stuck.",
+    "why": "Pushing does not change the size of the ball. It is too big."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q15",
+  "title": "Which ones expand?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p class='q-ask'>Which of these expand when they gain heat: solids, liquids, gases?</p>",
+  "key": "Solids, liquids and gases all expand when they gain heat.",
+  "options": [
+   {
+    "text": "Gases only",
+    "mis": "HEA-12",
+    "pick": "A balloon shows it clearly.",
+    "why": "Solids and liquids expand too."
+   },
+   {
+    "text": "Liquids and gases only",
+    "mis": "HEA-12",
+    "pick": "Solids look as if they stay the same size.",
+    "why": "The ball and ring show that solids expand."
+   },
+   {
+    "text": "Solids only",
+    "mis": "HEA-12",
+    "pick": "The metal ball expands.",
+    "why": "So do the coloured water and the air."
+   },
+   {
+    "text": "Solids, liquids and gases",
+    "correct": true,
+    "pick": "Think of the ball, the coloured water and the balloon.",
+    "why": "All three expand when they gain heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q16",
+  "title": "The metal gate",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>A metal gate is hard to open on hot afternoons, but easy to open at night.</p><p class='q-ask'>Why?</p>",
+  "key": "A solid expands when it gains heat.",
+  "options": [
+   {
+    "text": "The gate gains heat in the afternoon and contracts.",
+    "mis": "HEA-12",
+    "pick": "It does gain heat.",
+    "why": "Gaining heat makes it expand."
+   },
+   {
+    "text": "The gate gains heat in the afternoon and expands.",
+    "correct": true,
+    "pick": "Does it gain or lose heat in the hot sun?",
+    "why": "It becomes slightly bigger and presses against its frame."
+   },
+   {
+    "text": "The gate loses heat in the afternoon and expands.",
+    "mis": "HEA-12",
+    "pick": "It does expand.",
+    "why": "It expands because it gains heat."
+   },
+   {
+    "text": "The gate takes in cold at night and shrinks.",
+    "mis": "HEA-11",
+    "pick": "It does become smaller at night.",
+    "why": "Cold does not flow. The gate loses heat at night and contracts."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q17",
+  "title": "Chocolate in the fridge",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>Kai pours runny chocolate into a mould and puts it in the fridge. It becomes hard.</p><p class='q-ask'>What happened?</p>",
+  "key": "A liquid loses heat to change into a solid.",
+  "options": [
+   {
+    "text": "It gained cold from the fridge.",
+    "mis": "HEA-11",
+    "pick": "The fridge feels cold.",
+    "why": "Cold does not flow. The chocolate lost heat."
+   },
+   {
+    "text": "It gained heat and became a solid.",
+    "mis": "HEA-13",
+    "pick": "It did become a solid.",
+    "why": "Gaining heat makes chocolate runny, not hard."
+   },
+   {
+    "text": "It lost heat and melted.",
+    "mis": "HEA-13",
+    "pick": "It did lose heat.",
+    "why": "Melting is a solid changing into a liquid."
+   },
+   {
+    "text": "It lost heat and became a solid.",
+    "correct": true,
+    "pick": "Is the fridge hotter or colder than the chocolate?",
+    "why": "The liquid chocolate lost heat and changed into a solid."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q18",
+  "title": "Ice in a palm",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7",
+   "P4.HEA.C5"
+  ],
+  "stem": "<p>Kai holds an ice cube. It melts and his palm feels cold.</p><p class='q-ask'>Which is correct?</p>",
+  "key": "Ice gains heat to melt.",
+  "options": [
+   {
+    "text": "The ice gains heat from his palm.",
+    "correct": true,
+    "pick": "Which one is hotter?",
+    "why": "His palm is hotter, so heat flows to the ice, and the ice melts."
+   },
+   {
+    "text": "His palm gains cold from the ice.",
+    "mis": "HEA-11",
+    "pick": "His palm feels cold.",
+    "why": "It feels cold because it loses heat. Cold does not flow."
+   },
+   {
+    "text": "The ice loses heat and melts.",
+    "mis": "HEA-13",
+    "pick": "The ice is changing.",
+    "why": "Ice must gain heat to melt."
+   },
+   {
+    "text": "His palm and the ice both lose heat.",
+    "mis": "HEA-04",
+    "pick": "His palm does lose heat.",
+    "why": "The ice gains that heat."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q19",
+  "title": "Three changes",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<table class='data'><tbody><tr><th scope='row'>Change P</th><td>ice to water</td></tr><tr><th scope='row'>Change Q</th><td>water to gas</td></tr><tr><th scope='row'>Change R</th><td>water to ice</td></tr></tbody></table><p class='q-ask'>Which changes need heat gain?</p>",
+  "key": "Melting and boiling need heat gain. Freezing happens through heat loss.",
+  "options": [
+   {
+    "text": "P only",
+    "mis": "HEA-13",
+    "pick": "Ice needs heat to melt.",
+    "why": "Water also gains heat to change into a gas."
+   },
+   {
+    "text": "P and Q only",
+    "correct": true,
+    "pick": "For each one, ask: must it be heated or cooled?",
+    "why": "Ice gains heat to melt. Water gains heat to change into a gas."
+   },
+   {
+    "text": "R only",
+    "mis": "HEA-13",
+    "pick": "R is a change of state too.",
+    "why": "Water loses heat to change into ice."
+   },
+   {
+    "text": "P, Q and R",
+    "mis": "HEA-13",
+    "pick": "All three are changes of state.",
+    "why": "A change of state can also happen through heat loss, as in R."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q20",
+  "title": "The wet mirror",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C7"
+  ],
+  "stem": "<p>After a hot shower, tiny water drops form on the mirror. They came from water in the air, which was a gas.</p><p class='q-ask'>How did they form?</p>",
+  "key": "A gas loses heat to change into a liquid.",
+  "options": [
+   {
+    "text": "The gas gained heat from the mirror.",
+    "mis": "HEA-13",
+    "pick": "The gas did change.",
+    "why": "The mirror is cooler than the gas, so heat flows to the mirror."
+   },
+   {
+    "text": "The mirror gave cold to the gas.",
+    "mis": "HEA-11",
+    "pick": "The mirror is cooler.",
+    "why": "Cold does not flow. The gas lost heat to the mirror."
+   },
+   {
+    "text": "The gas lost heat to the cooler mirror.",
+    "correct": true,
+    "pick": "Which one is hotter, the gas or the mirror?",
+    "why": "The gas lost heat and changed into water."
+   },
+   {
+    "text": "The mirror melted a little.",
+    "mis": "HEA-13",
+    "pick": "The drops are on the mirror.",
+    "why": "The drops are water from the air. The mirror does not melt."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q21",
+  "title": "The two buckles",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>A metal buckle and a plastic buckle were left in a hot car for a long time. The metal buckle feels hotter.</p><p class='q-ask'>Why?</p>",
+  "key": "Metal is a good conductor, so heat passes to or from your hand faster.",
+  "options": [
+   {
+    "text": "The metal buckle is at a higher temperature.",
+    "mis": "HEA-07",
+    "pick": "It feels hotter.",
+    "why": "Both were in the same hot car, so both are at the same temperature."
+   },
+   {
+    "text": "Metal passes heat to your hand faster than plastic does.",
+    "correct": true,
+    "pick": "Which one is the good conductor?",
+    "why": "The buckle is hotter than your hand, so heat flows into your hand. Metal lets it pass faster."
+   },
+   {
+    "text": "Plastic cannot gain heat.",
+    "mis": "HEA-07",
+    "pick": "Plastic often stays cooler to touch.",
+    "why": "Plastic does gain heat. Heat only passes through it slowly."
+   },
+   {
+    "text": "Metal is a source of heat.",
+    "mis": "HEA-10",
+    "pick": "The metal feels very hot.",
+    "why": "Metal does not produce heat. It gained heat in the hot car."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q22",
+  "title": "Pot and handles",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>A cooking pot is made of metal. Its handles are made of plastic.</p><p class='q-ask'>Why?</p>",
+  "key": "Metals are good conductors. Plastics are poor conductors.",
+  "options": [
+   {
+    "text": "Metal is a poor conductor, so it keeps the heat in.",
+    "mis": "HEA-07",
+    "pick": "A pot keeps food hot.",
+    "why": "This mixes up the two groups. Metals are good conductors of heat."
+   },
+   {
+    "text": "Plastic is a good conductor, so it takes heat away from your hand.",
+    "mis": "HEA-07",
+    "pick": "Plastic handles do stay cooler.",
+    "why": "They stay cooler because plastic is a poor conductor."
+   },
+   {
+    "text": "Metal and plastic conduct heat equally well.",
+    "mis": "HEA-07",
+    "pick": "Both parts are on the same pot.",
+    "why": "If so, the handles would get hot as quickly as the pot."
+   },
+   {
+    "text": "Heat passes easily through metal to the food, but slowly through plastic to your hand.",
+    "correct": true,
+    "pick": "Think about what each part is for.",
+    "why": "Metal is a good conductor and plastic is a poor conductor."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q23",
+  "title": "The ice box",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>An ice box has two walls with air between them.</p><p class='q-ask'>How does the air help the ice to last longer?</p>",
+  "key": "Air is a poor conductor of heat.",
+  "options": [
+   {
+    "text": "Air is a poor conductor, so heat from outside reaches the ice slowly.",
+    "correct": true,
+    "pick": "Which way does heat flow: in or out?",
+    "why": "The ice gains heat slowly, so it melts slowly."
+   },
+   {
+    "text": "Air stops the cold from getting out.",
+    "mis": "HEA-11",
+    "pick": "The box keeps things cold.",
+    "why": "Cold does not flow. The air slows down the heat coming in."
+   },
+   {
+    "text": "Air is a good conductor, so it takes heat away from the ice.",
+    "mis": "HEA-07",
+    "pick": "\"Good\" sounds helpful.",
+    "why": "Air is a poor conductor. A good conductor would let heat in quickly."
+   },
+   {
+    "text": "Air is always cold, so it cools the ice.",
+    "mis": "HEA-07",
+    "pick": "Moving air can feel cool.",
+    "why": "Air can be warm or cold. It helps because it is a poor conductor."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.q24",
+  "title": "Plan a fair test",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>Kai wants to find out if the material of a spoon affects how easily heat passes through it.</p><p class='q-ask'>What should he change in his test?</p>",
+  "key": "In a fair test, change only the thing you are testing.",
+  "options": [
+   {
+    "text": "The amount of wax on each spoon",
+    "mis": "HEA-14",
+    "pick": "The wax is part of the test.",
+    "why": "More wax may take longer to melt, so the test would not be fair."
+   },
+   {
+    "text": "The temperature of the water for each spoon",
+    "mis": "HEA-14",
+    "pick": "The test is about heat.",
+    "why": "Hotter water gives more heat, so the test would not be fair."
+   },
+   {
+    "text": "The material of each spoon",
+    "correct": true,
+    "pick": "What is Kai trying to find out about?",
+    "why": "Change only what you are testing. Keep everything else the same."
+   },
+   {
+    "text": "The size of each spoon",
+    "mis": "HEA-14",
+    "pick": "Spoons come in many sizes.",
+    "why": "Size may also affect the result, so it must stay the same."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r1",
+  "title": "Cups that keep tea hot",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<p>Tess tests which cup keeps tea hot for the longest time: a metal cup, a plastic cup or a wooden cup.</p><p class='q-ask'>What should she do to make the test fair?</p>",
+  "key": "In a fair test, change only the thing you are testing.",
+  "options": [
+   {
+    "text": "Pour the same amount of tea at the same temperature into each cup.",
+    "correct": true,
+    "pick": "What must stay the same?",
+    "why": "Only the material of the cup changes, so the test is fair."
+   },
+   {
+    "text": "Pour more tea into the wooden cup.",
+    "mis": "HEA-14",
+    "pick": "A cup should be full.",
+    "why": "More tea may stay hot for longer. Then you cannot tell if the material made the difference."
+   },
+   {
+    "text": "Use hotter tea in the metal cup.",
+    "mis": "HEA-14",
+    "pick": "Metal cups cool down quickly, so this seems to help.",
+    "why": "All the tea must start at the same temperature."
+   },
+   {
+    "text": "Put the plastic cup in the fridge and the others on the table.",
+    "mis": "HEA-14",
+    "pick": "The cups must stand somewhere.",
+    "why": "A colder place makes tea cool faster. All the cups must be in the same place."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r2",
+  "title": "Which two set-ups?",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C8"
+  ],
+  "stem": "<table class='data'><tbody><tr><th scope='row'>Set-up P</th><td>metal rod, 10 cm, water at 80 °C</td></tr><tr><th scope='row'>Set-up Q</th><td>wooden rod, 20 cm, water at 80 °C</td></tr><tr><th scope='row'>Set-up R</th><td>wooden rod, 10 cm, water at 80 °C</td></tr><tr><th scope='row'>Set-up S</th><td>wooden rod, 10 cm, water at 50 °C</td></tr></tbody></table><p class='q-ask'>Which two show if the material affects how easily heat passes through?</p>",
+  "key": "In a fair test, change only the thing you are testing.",
+  "options": [
+   {
+    "text": "P and Q",
+    "mis": "HEA-14",
+    "pick": "One is metal and one is wood.",
+    "why": "The length is different too."
+   },
+   {
+    "text": "P and S",
+    "mis": "HEA-14",
+    "pick": "One is metal and one is wood.",
+    "why": "The water temperature is different too."
+   },
+   {
+    "text": "Q and S",
+    "mis": "HEA-14",
+    "pick": "Both have a wooden rod.",
+    "why": "The material is the same, and two other things are different."
+   },
+   {
+    "text": "P and R",
+    "correct": true,
+    "pick": "Find two set-ups with only one difference.",
+    "why": "Only the material is different. The length and water temperature are the same."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r3",
+  "title": "Hot and cold spoons",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C3"
+  ],
+  "stem": "<p>A metal spoon is weighed. It is heated and weighed again. The two readings are the same.</p><p class='q-ask'>Why?</p>",
+  "key": "Heat is a form of energy. It has no mass.",
+  "options": [
+   {
+    "text": "The spoon did not gain any heat.",
+    "mis": "HEA-15",
+    "pick": "No change in mass seems to mean nothing was gained.",
+    "why": "The spoon did gain heat. Heat has no mass."
+   },
+   {
+    "text": "Heat is a form of energy, so it has no mass.",
+    "correct": true,
+    "pick": "Is heat matter?",
+    "why": "The spoon gained energy, not matter, so its mass did not change."
+   },
+   {
+    "text": "Heat is a very light kind of matter.",
+    "mis": "HEA-15",
+    "pick": "Light things are hard to weigh.",
+    "why": "Heat is not matter at all."
+   },
+   {
+    "text": "The heat leaked out before it was weighed.",
+    "mis": "HEA-15",
+    "pick": "Hot things do cool down.",
+    "why": "Even while the spoon is hot, heat adds no mass to it."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r4",
+  "title": "What is heat?",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.C3"
+  ],
+  "stem": "<p class='q-ask'>Which of these is a form of energy and not matter?</p>",
+  "key": "Heat is a form of energy.",
+  "options": [
+   {
+    "text": "Water",
+    "mis": "HEA-15",
+    "pick": "Water can be heated.",
+    "why": "Water has mass and takes up space, so it is matter."
+   },
+   {
+    "text": "Air",
+    "mis": "HEA-15",
+    "pick": "Air cannot be seen, like heat.",
+    "why": "Air has mass and takes up space, so it is matter."
+   },
+   {
+    "text": "Heat",
+    "correct": true,
+    "pick": "Which one has no mass and takes up no space?",
+    "why": "Heat is a form of energy."
+   },
+   {
+    "text": "Ice",
+    "mis": "HEA-15",
+    "pick": "Ice can change its state.",
+    "why": "Ice has mass and takes up space, so it is matter."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r5",
+  "title": "Warming up",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>A datalogger recorded the temperature of some cold water.</p><table class='data'><tbody><tr><th scope='row'>Time (min)</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope='row'>Temperature (°C)</th><td>12</td><td>15</td><td>22</td><td>25</td></tr></tbody></table><p class='q-ask'>When did the temperature rise the most?</p>",
+  "key": "Subtract to find the change between two readings.",
+  "options": [
+   {
+    "text": "From 0 to 2 minutes",
+    "mis": "HEA-16",
+    "pick": "It is the start of the test.",
+    "why": "It rose by only 3 °C."
+   },
+   {
+    "text": "From 2 to 4 minutes",
+    "correct": true,
+    "pick": "Subtract each pair of readings.",
+    "why": "22 − 15 = 7. It rose by 7 °C, which is the most."
+   },
+   {
+    "text": "From 4 to 6 minutes",
+    "mis": "HEA-16",
+    "pick": "It ends at the highest temperature.",
+    "why": "The highest reading is not the biggest rise. It rose by only 3 °C."
+   },
+   {
+    "text": "It rose by the same amount every 2 minutes.",
+    "mis": "HEA-16",
+    "pick": "The times go up by the same amount.",
+    "why": "The rises are 3, 7 and 3 °C."
+   }
+  ]
+ },
+ {
+  "id": "P4-heat-comic.r6",
+  "title": "Three cups",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.HEA.P1"
+  ],
+  "stem": "<p>Three cups of water were left to cool.</p><table class='data'><tbody><tr><th scope='row'>Time (min)</th><td>0</td><td>10</td></tr><tr><th scope='row'>Cup P (°C)</th><td>70</td><td>52</td></tr><tr><th scope='row'>Cup Q (°C)</th><td>60</td><td>50</td></tr><tr><th scope='row'>Cup R (°C)</th><td>80</td><td>65</td></tr></tbody></table><p class='q-ask'>Which cup had the biggest fall in temperature?</p>",
+  "key": "Subtract the last reading from the first reading.",
+  "options": [
+   {
+    "text": "Cup P",
+    "correct": true,
+    "pick": "Subtract for each cup.",
+    "why": "70 − 52 = 18. Cup Q fell by 10 °C and cup R fell by 15 °C."
+   },
+   {
+    "text": "Cup Q",
+    "mis": "HEA-16",
+    "pick": "It has the lowest temperature at the end.",
+    "why": "The lowest reading is not the biggest fall. It fell by 10 °C."
+   },
+   {
+    "text": "Cup R",
+    "mis": "HEA-16",
+    "pick": "It has the highest temperature at the start.",
+    "why": "It started hottest, but it fell by 15 °C."
+   },
+   {
+    "text": "All three, because all were left for 10 minutes",
+    "mis": "HEA-16",
+    "pick": "The time is the same for all.",
+    "why": "The falls are 18, 10 and 15 °C."
+   }
+  ]
+ }
+]
