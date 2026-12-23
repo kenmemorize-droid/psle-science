@@ -55,53 +55,149 @@
   }
 
   /* ---------- plant drawings ---------- */
-  var GR = '#22C55E', GD = '#15803D', ST = '#16A34A', RT = '#FDE7C3', SOIL = '#A9713F', SOILD = '#8A5A30';
   function mix(a, b, p) {
-    var o = '#'; for (var i = 1; i < 7; i += 2) o += ('0' + Math.round(lerp(parseInt(a.substr(i, 2), 16), parseInt(b.substr(i, 2), 16), p)).toString(16)).slice(-2);
+    var o = '#'; p = clamp01(p); for (var i = 1; i < 7; i += 2) o += ('0' + Math.round(lerp(parseInt(a.substr(i, 2), 16), parseInt(b.substr(i, 2), 16), p)).toString(16)).slice(-2);
     return o;
   }
-  /* one leaf from its stalk (0,0) along +x */
-  function leafShape(L, d) {
-    var w = L * .36, c = mix(GR, '#B6A544', d * .8), k = mix(GD, '#857424', d * .8);
-    return Pa('M0 0C' + n(L * .25) + ' ' + n(-w) + ' ' + n(L * .75) + ' ' + n(-w) + ' ' + L + ' 0C' + n(L * .75) + ' ' + n(w) + ' ' + n(L * .25) + ' ' + n(w) + ' 0 0Z', c) +
-      Pa('M0 0C' + n(L * .25) + ' ' + n(w) + ' ' + n(L * .75) + ' ' + n(w) + ' ' + L + ' 0Z', k, ' fill-opacity=".35"') + St('M0 0H' + (L - 6), k, 2);
+  function rnd(seed) { var s = seed; return function () { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+  function lg(id, a, x2, y2) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="' + x2 + '" y2="' + y2 + '">' + a.map(function (s) { return '<stop offset="' + s[0] + '" stop-color="' + s[1] + '"/>'; }).join('') + '</linearGradient>'; }
+  var DEFS = '<defs>' + lg('ppSky', [[0, '#BFE3F7'], [1, '#F1FAFE']], 0, 1) + lg('ppSoil', [[0, '#7A4E2C'], [.25, '#94623A'], [1, '#B98656']], 0, 1) +
+    lg('ppWall', [[0, '#FBF3E4'], [1, '#F3E6CF']], 0, 1) + lg('ppWood', [[0, '#D9A066'], [1, '#B97E46']], 0, 1) + lg('ppPot', [[0, '#E98A5B'], [.35, '#D96F3F'], [1, '#A94A22']], 1, 0) +
+    lg('ppBark', [[0, '#A9774A'], [.4, '#8A5B35'], [1, '#5F3C20']], 1, 0) + lg('ppWater', [[0, '#A5DCF5'], [1, '#5DB7E4']], 0, 1) + '</defs>';
+  /* one leaf from its stalk (0,0) along +x: pointed, toothed, curved; d droops and curls it; bite = eaten */
+  function leafShape(L, d, o) {
+    o = o || {}; d = d || 0;
+    var W = L * (o.w || .23) * (1 - .38 * d), x1 = L * .5, y1 = -L * .13 * (1 - 1.5 * d), x2 = L * (1 - .1 * d), y2 = L * (.04 + .3 * d), N = 14, i, t, up = [], dn = [], mid = [];
+    var dk = o.tone || 0, cT = mix(mix('#6CC551', '#3E9A45', dk), '#CDB95A', d * .85), cB = mix(mix('#3FA34A', '#2A7A3B', dk), '#A08D3C', d * .85), cL = mix(mix('#D3EFB4', '#8CCB7E', dk), '#EADFA0', d), cE = mix('#1F6B35', '#6F5F22', d);
+    function m(t) { return [2 * (1 - t) * t * x1 + t * t * x2, 2 * (1 - t) * t * y1 + t * t * y2]; }
+    function nrm(t) { var dx = 2 * (1 - t) * x1 + 2 * t * (x2 - x1), dy = 2 * (1 - t) * y1 + 2 * t * (y2 - y1), l = Math.sqrt(dx * dx + dy * dy) || 1; return [dy / l, -dx / l]; }
+    function off(t, k) { var q = m(t), v = nrm(t); return [q[0] + v[0] * k, q[1] + v[1] * k]; }
+    function wd(t) { var u = clamp01((t - .12) / .88); return W * Math.pow(Math.sin(Math.PI * Math.pow(u, .78)), .9); }
+    function p(q) { return n(q[0]) + ' ' + n(q[1]); }
+    for (i = 0; i <= N; i++) {
+      t = .12 + .88 * i / N; var w = wd(t) * (i % 2 ? 1.05 : .95), wu = w, wl = w;
+      if (o.bite) { if (i > 3 && i < 9) wu = w * .12; if (i > 6) wl = w * .1; if (i > 10) wu = 0; }
+      up.push(p(off(t, wu))); dn.push(p(off(t, -wl))); mid.push(p(m(t)));
+    }
+    var all = 'M' + up.join('L') + 'L' + dn.slice().reverse().join('L') + 'Z';
+    var s = o.halo ? '<path d="' + all + '" fill="#FDE047" stroke="#FDE047" stroke-width="9" stroke-linejoin="round"/>' : '';
+    s += St('M0 0L' + p(m(.14)), mix('#5E9E45', '#8E8038', d), Math.max(1.6, L * .055));
+    s += Pa('M' + up.join('L') + 'L' + mid.slice().reverse().join('L') + 'Z', cT) + Pa('M' + dn.join('L') + 'L' + mid.slice().reverse().join('L') + 'Z', cB) + '<path d="' + all + '" fill="none" stroke="' + cE + '" stroke-width="' + n(Math.max(.7, L * .02)) + '" stroke-opacity=".55" stroke-linejoin="round"/>';
+    var v = '';
+    if (!o.bite && L > 20) for (i = 0; i < 5; i++) { t = .24 + i * .14; v += 'M' + p(m(t)) + 'L' + p(off(t + .1, wd(t + .1) * .8)) + 'M' + p(m(t)) + 'L' + p(off(t + .1, -wd(t + .1) * .8)); }
+    return s + (v ? St(v, cL, Math.max(.6, L * .016), ' stroke-opacity=".75"') : '') + St('M' + mid.slice(0, o.bite ? 12 : N).join('L'), cL, Math.max(1, L * .032));
   }
-  var ROOTP = {
-    full: 'M0 0C-2 22 -14 40 -32 62M0 0C2 24 16 42 34 60M0 0V70M-4 20C-16 24 -28 28 -40 40M5 22C18 26 30 30 42 42M0 38L-12 58M0 40L13 60',
-    short: 'M0 0C-2 8 -6 12 -11 17M0 0C2 8 6 12 11 16M0 0V19', none: ''
-  };
-  function roots(kind, w, hl) { var p = ROOTP[kind || 'full']; if (!p) return ''; return (hl ? St(p, '#FDE047', (w || 4) + 8, ' stroke-opacity=".9"') : '') + St(p, RT, w || 4); }
-  function flower(x, y, r) { var s = ''; for (var k = 0; k < 5; k++) { var a = (k * 72 - 90) * Math.PI / 180; s += C(x + r * Math.cos(a), y + r * Math.sin(a), r * .85, '#F472B6'); } return s + C(x, y, r * .7, '#FACC15'); }
-  var LV = [[.3, 1, 44], [.4, -1, 46], [.56, 1, 44], [.66, -1, 42], [.84, 1, 38], [.9, -1, 36]];
+  /* roots: a main root with side roots that branch again, and fine hairs · rot = dying */
+  var RC = {};
+  function rootSet(kind) {
+    if (RC[kind]) return RC[kind];
+    var full = kind === 'full', r = rnd(full ? 77 : 31), D = full ? 72 : 17, cnt = full ? 11 : 4, thick = '', mid = '', fine = '', hair = '', i, j;
+    thick = 'M0 -3Q' + (full ? '-3 ' + D * .4 + ' 1 ' + D * .62 : '-1 8 0 12'); mid = 'M' + (full ? '1 ' + n(D * .6) + 'Q3 ' + n(D * .82) + ' 0 ' + D : '0 11L1 ' + D);
+    for (i = 0; i < cnt; i++) {
+      var sd = i % 2 ? 1 : -1, y0 = full ? 3 + i * 5.2 + r() * 5 : 2 + i * 3, len = full ? 46 * (1 - i / 15) * (.5 + .52 * r()) : 11 - i, ex = sd * len, ey = y0 + len * (.25 + .95 * r()) + (full ? 4 : 2), cx = sd * len * .5, cy = y0 + (r() - .2) * 9;
+      mid += 'M0 ' + n(y0) + 'Q' + n(cx) + ' ' + n(cy) + ' ' + n(ex) + ' ' + n(ey);
+      for (j = 0; j < (full ? 3 : 1); j++) {
+        var u = .38 + j * .22, qx = 2 * (1 - u) * u * cx + u * u * ex, qy = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * ey, l2 = (full ? 15 : 5) * (1 - u * .5) * (.8 + .4 * r()), a = (j % 2 ? 1.9 : .75) + r() * .3;
+        fine += 'M' + n(qx) + ' ' + n(qy) + 'q' + n(sd * l2 * .2) + ' ' + n(l2 * .5) + ' ' + n(sd * l2 * Math.cos(a)) + ' ' + n(l2);
+      }
+      for (j = 0; j < (full ? 8 : 4); j++) { u = .45 + j * .55 / (full ? 8 : 4); qx = 2 * (1 - u) * u * cx + u * u * ex; qy = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * ey; hair += 'M' + n(qx) + ' ' + n(qy) + 'l' + n(sd * .8) + ' ' + (j % 2 ? 3.2 : -3.2); }
+    }
+    return RC[kind] = { t: thick, m: mid, f: fine, h: hair };
+  }
+  function roots(kind, o) {
+    if (!kind) return ''; o = o || {};
+    var q = rootSet(kind), k = kind === 'full' ? 1 : .8, rot = o.rot || 0, a = mix('#FBE7C2', '#5A3A20', rot), b = mix('#A87743', '#3B2513', rot);
+    return (o.halo ? St(q.t + q.m, '#FDE047', 11) + St(q.f, '#FDE047', 7) : '') + (rot > .3 ? '' : St(q.h, a, .7, ' stroke-opacity=".8"')) +
+      St(q.f, b, 2.4 * k, rot ? ' stroke-opacity="' + n(1 - rot * .7) + '"' : '') + St(q.m, b, 4.2 * k) + St(q.t, b, 7.6 * k) + St(q.f, a, 1.2 * k, rot ? ' stroke-opacity="' + n(1 - rot * .7) + '"' : '') + St(q.m, a, 2.5 * k) + St(q.t, a, 5.4 * k);
+  }
+  function flower(x, y, r) {
+    var s = ''; for (var k = 0; k < 5; k++) s += '<g transform="translate(' + n(x) + ' ' + n(y) + ') rotate(' + (k * 72 - 90) + ')">' + Pa('M0 0C' + n(r * .5) + ' ' + n(-r * 1.1) + ' ' + n(r * 1.7) + ' ' + n(-r * .9) + ' ' + n(r * 1.6) + ' 0C' + n(r * 1.7) + ' ' + n(r * .9) + ' ' + n(r * .5) + ' ' + n(r * 1.1) + ' 0 0Z', k % 2 ? '#EC6AA5' : '#F58ABB') + St('M' + n(r * .4) + ' 0H' + n(r * 1.1), '#C93D80', 1) + '</g>';
+    return s + C(x, y, r * .42, '#FBD24E') + C(x - 1, y - 1, r * .16, '#FFF3B8');
+  }
+  /* [height on stem 0–1, side, length, angle, behind the stem] */
+  var LV = [[.3, 1, 48, -14], [.42, -1, 47, -20], [.57, 1, 45, -24], [.68, -1, 42, -28], [.84, 1, 36, -36], [.91, -1, 32, -42], [.36, -1, 36, 8, 1], [.63, 1, 34, 2, 1], [.77, -1, 30, -6, 1]];
   /* whole plant, base of the stem at (0,0) · H height · d droop 0–1 · lv leaves · from/to part of the stem to draw */
   function plant(o) {
-    var H = o.H || 120, d = o.d || 0, lv = o.lv || LV, ex = 34 * d, ey = -H * (1 - .1 * d), cy = -H * .62;
-    function at(t) { return [2 * (1 - t) * t * 0 + t * t * ex, 2 * (1 - t) * t * cy + t * t * ey]; }
-    var s = '', pts = '', a = o.from || 0, b = o.to || 1;
-    if (o.roots) s += roots(o.roots, 4, o.hl === 'root');
-    for (var i = 0; i <= 12; i++) { var q = at(lerp(a, b, i / 12)); pts += (i ? 'L' : 'M') + n(q[0]) + ' ' + n(q[1]); }
-    if (o.hl === 'stem') s += St(pts, '#FDE047', 16);
-    s += St(pts, mix(ST, '#7C8A2E', d * .7), 7);
-    lv.forEach(function (l, i) {
-      if (l[0] < a || l[0] > b || (o.skip && o.skip.indexOf(i) >= 0)) return;
-      var q = at(l[0]), dd = o.dl ? o.dl(l[0]) : d, ang = lerp(-28, 62, dd);
-      s += '<g transform="translate(' + n(q[0]) + ' ' + n(q[1]) + ') scale(' + l[1] + ' 1) rotate(' + n(ang) + ')">' + (o.hl === 'leaf' ? E(l[2] / 2, 0, l[2] / 2 + 6, l[2] * .36 + 3, '#FDE047') : '') + leafShape(l[2], dd) + '</g>';
-    });
-    if (b === 1) { var tp = at(1); if (o.flower) s += flower(tp[0], tp[1] - 6, 9); else if (!o.bare) s += '<g transform="translate(' + n(tp[0]) + ' ' + n(tp[1]) + ') rotate(' + n(lerp(-90, 40, d)) + ')">' + leafShape(28, d) + '</g>'; }
+    var H = o.H || 120, d = o.d || 0, lv = o.lv || LV, ex = 40 * d, ey = -H * (1 - .14 * d), cy = -H * .64, a = o.from || 0, b = o.to || 1, s = '', i, L = '', R2 = '', M = '';
+    function at(t) { return [t * t * ex + Math.sin(t * 7) * 1.6, 2 * (1 - t) * t * cy + t * t * ey]; }
+    if (o.roots) s += roots(o.roots, { halo: o.hl === 'root', rot: o.rot });
+    function one(l, i) {
+      if (l[0] < a || l[0] > b || (o.skip && o.skip.indexOf(i) >= 0)) return '';
+      var q = at(l[0]), dd = o.dl ? o.dl(l[0]) : d;
+      return '<g transform="translate(' + n(q[0]) + ' ' + n(q[1]) + ') scale(' + l[1] + ' 1) rotate(' + n(lerp(l[3], 58 + (i % 3) * 7, dd)) + ')">' + leafShape(l[2] * (o.lk || 1), dd, { halo: o.hl === 'leaf', bite: o.bite && i !== 4, tone: l[4] ? .85 : (i % 3) * .16 }) + '</g>';
+    }
+    lv.forEach(function (l, i) { if (l[4]) s += one(l, i); });
+    for (i = 0; i <= 12; i++) { var t = lerp(a, b, i / 12), q = at(t), w = lerp(4.6, 2.2, t); L += (i ? 'L' : 'M') + n(q[0] - w) + ' ' + n(q[1]); M += 'L' + n(q[0] + w * .25) + ' ' + n(q[1]); R2 = 'L' + n(q[0] + w) + ' ' + n(q[1]) + R2; }
+    if (o.hl === 'stem') s += St('M' + M.slice(1), '#FDE047', 18);
+    s += Pa(L + R2 + 'Z', mix('#4C8F3C', '#7D7A33', d * .8)) + St(L, mix('#9CCB74', '#B9B163', d * .8), 1.6) + St('M' + M.slice(1), mix('#6DAE52', '#96903F', d * .8), 2);
+    lv.forEach(function (l) { if (l[0] >= a && l[0] <= b) { var q = at(l[0]); s += E(q[0], q[1], lerp(4.9, 2.6, l[0]), 1.6, mix('#5E9E45', '#8E8038', d)); } });
+    lv.forEach(function (l, i) { if (!l[4]) s += one(l, i); });
+    if (b === 1) {
+      var tp = at(1);
+      if (o.flower) s += flower(tp[0], tp[1] - 5, 9);
+      else if (!o.bare) s += '<g transform="translate(' + n(tp[0]) + ' ' + n(tp[1]) + ')"><g transform="rotate(' + n(lerp(-112, 30, d)) + ')">' + leafShape(20, d) + '</g><g transform="rotate(' + n(lerp(-72, 62, d)) + ')">' + leafShape(23, d) + '</g></g>';
+    }
     return s;
   }
-  function ground(w, h, y) {
-    var s = R(0, 0, w, h, '#E0F2FE') + R(0, y, w, h - y, SOIL) + R(0, y, w, 8, '#65A30D');
-    for (var i = 0; i < w / 26; i++) s += E(12 + i * 27, y + 22 + (i * 37) % Math.max(10, h - y - 30), 4, 2.6, SOILD);
+  function seedling() {
+    return G(0, 0, .4, roots('full')) + Pa('M-2.6 0L-1.8 -34H1.8L2.6 0Z', '#5FA64A') + St('M-1.6 0L-1.1 -34', '#A9D486', 1) + G(0, -34, 1, '<g transform="rotate(-108)">' + leafShape(13, 0) + '</g><g transform="rotate(-70)">' + leafShape(14, 0) + '</g><g transform="rotate(-24)">' + leafShape(25, 0, { w: .3 }) + '</g><g transform="scale(-1 1) rotate(-24)">' + leafShape(25, 0, { w: .3, tone: .3 }) + '</g>');
+  }
+  function tuft(x, y, k) { return G(x, y, k || 1, Pa('M-6 1Q-7 -6 -11 -9Q-4 -7 -3 1Z', '#5E9E3A') + Pa('M-3 1Q-2 -9 1 -14Q3 -6 2 1Z', '#7BBF4B') + Pa('M1 1Q4 -6 10 -9Q6 -3 6 1Z', '#4F8C33')); }
+  /* leafy clump used for trees and bushes */
+  function clump(x, y, r, c, seed) {
+    var s = '', q = rnd(seed || 5), i, k;
+    for (i = 0; i < 14; i++) { k = i / 14 * 6.283; s += '<ellipse cx="' + n(x + r * .86 * Math.cos(k)) + '" cy="' + n(y + r * .86 * Math.sin(k)) + '" rx="' + n(r * .3) + '" ry="' + n(r * .17) + '" fill="' + c[1] + '" transform="rotate(' + n(k * 57.3 + 25) + ' ' + n(x + r * .86 * Math.cos(k)) + ' ' + n(y + r * .86 * Math.sin(k)) + ')"/>'; }
+    s += C(x, y, r * .9, c[1]);
+    for (i = 0; i < 13; i++) { var a = q() * 6.283, d = Math.sqrt(q()) * r * .72, lx = x + d * Math.cos(a) - r * .1, ly = y + d * Math.sin(a) - r * .12; s += '<ellipse cx="' + n(lx) + '" cy="' + n(ly) + '" rx="' + n(r * .2) + '" ry="' + n(r * .1) + '" fill="' + (ly < y ? c[2] : c[0]) + '" transform="rotate(' + n(q() * 120 - 60) + ' ' + n(lx) + ' ' + n(ly) + ')"/>'; }
     return s;
   }
-  function pot(x, y) { return Pa('M' + (x - 34) + ' ' + y + ' H' + (x + 34) + ' L' + (x + 26) + ' ' + (y + 46) + ' H' + (x - 26) + 'Z', '#EA580C') + R(x - 39, y - 8, 78, 13, '#C2410C', 3) + E(x, y - 7, 33, 4, SOILD); }
-  function room(w, h, y) { return R(0, 0, w, h, '#F0F9FF') + R(0, y, w, h - y, '#E2B47E') + R(0, y, w, 5, '#C08A50'); }
-  function sun(x, y, r) { var s = ''; for (var k = 0; k < 8; k++) { var a = k * Math.PI / 4; s += St('M' + n(x + (r + 5) * Math.cos(a)) + ' ' + n(y + (r + 5) * Math.sin(a)) + 'L' + n(x + (r + 13) * Math.cos(a)) + ' ' + n(y + (r + 13) * Math.sin(a)), '#F59E0B', 3.5); } return s + C(x, y, r, '#FDE047', ' stroke="#F59E0B" stroke-width="2"'); }
-  function drop(x, y, k) { return G(x, y, k || 1, Pa('M0 -9 C5 -2 7 1 7 4 A7 7 0 0 1 -7 4 C-7 1 -5 -2 0 -9Z', '#0EA5E9', ' stroke="#fff" stroke-width="1.5"')); }
-  function food(x, y, k) { return G(x, y, k || 1, R(-7, -7, 14, 14, '#F97316', 3, ' stroke="#fff" stroke-width="1.5"')); }
+  var CG = ['#2F8A3E', '#3F9F48', '#7CC95C'], CD = ['#1E6B35', '#2A7D3E', '#4FA651'];
+  function sky(w, y) {
+    return R(0, 0, w, y, 'url(#ppSky)') + G(w * .62, 30, 1, E(0, 0, 24, 8, '#FFFFFF', ' fill-opacity=".85"') + C(-8, -6, 8, '#FFFFFF') + C(5, -8, 10, '#FFFFFF')) +
+      Pa('M0 ' + (y - 26) + 'Q' + w * .2 + ' ' + (y - 54) + ' ' + w * .45 + ' ' + (y - 24) + 'T' + w + ' ' + (y - 34) + 'V' + y + 'H0Z', '#CFE8C6') + Pa('M0 ' + (y - 8) + 'Q' + w * .3 + ' ' + (y - 32) + ' ' + w * .62 + ' ' + (y - 10) + 'T' + w + ' ' + (y - 14) + 'V' + y + 'H0Z', '#B2DAA3');
+  }
+  function soil(w, h, y) {
+    var q = rnd(19), s = R(0, y, w, h - y, 'url(#ppSoil)'), i, x, yy, r;
+    for (i = 0; i < w * (h - y) / 1100; i++) {
+      x = q() * w; yy = y + 14 + q() * (h - y - 18); r = 2 + q() * 3.4;
+      s += q() > .3 ? E(x, yy, r * 1.3, r * .7, q() > .5 ? '#6E4526' : '#C79A6C', ' fill-opacity=".55"') : E(x, yy, r * 1.5, r * 1.1, '#A8A29A') + E(x - r * .4, yy - r * .4, r * .6, r * .35, '#D6D1CA');
+    }
+    s += Pa('M0 ' + (y - 3) + 'H' + w + 'V' + (y + 5) + 'Q' + w * .87 + ' ' + (y + 10) + ' ' + w * .75 + ' ' + (y + 5) + 'T' + w * .5 + ' ' + (y + 5) + 'T' + w * .25 + ' ' + (y + 5) + 'T0 ' + (y + 5) + 'Z', '#6BA53F') + R(0, y - 3, w, 3, '#8CC657');
+    for (i = 0; i < w / 34; i++) s += tuft(10 + i * 34 + q() * 14, y - 1, .5 + q() * .35);
+    return s;
+  }
+  function ground(w, h, y) { return sky(w, y) + soil(w, h, y); }
+  function pot(x, y) {
+    return E(x, y + 47, 40, 5, '#7A4B22', ' fill-opacity=".35"') + Pa('M' + (x - 34) + ' ' + y + 'H' + (x + 34) + 'L' + (x + 25) + ' ' + (y + 43) + 'Q' + x + ' ' + (y + 49) + ' ' + (x - 25) + ' ' + (y + 43) + 'Z', 'url(#ppPot)') + Pa('M' + (x - 34) + ' ' + (y + 5) + 'H' + (x + 34) + 'L' + (x + 33) + ' ' + (y + 11) + 'H' + (x - 33) + 'Z', '#7E3415', ' fill-opacity=".4"') +
+      R(x - 39, y - 8, 78, 14, 'url(#ppPot)', 4) + R(x - 33, y - 5, 5, 8, '#F7B48F', 2, ' fill-opacity=".8"') + E(x, y - 8, 36, 5, '#8E3F1B') + E(x, y - 7.5, 33, 4, '#5B3A20') + E(x - 12, y - 8, 5, 1.6, '#80552F') + E(x + 14, y - 7, 6, 1.6, '#80552F');
+  }
+  function win(x, y) { return R(x - 42, y - 32, 84, 66, '#FFFFFF', 4, ' stroke="#D3BD95" stroke-width="2"') + R(x - 36, y - 26, 72, 54, 'url(#ppSky)') + sun(x, y, 13) + St('M' + x + ' ' + (y - 26) + 'V' + (y - 24) + 'M' + (x - 36) + ' ' + (y + 28) + 'H' + (x + 36), '#FFFFFF', 3) + R(x - 47, y + 32, 94, 6, '#E8D5B0', 2); }
+  function room(w, h, y) {
+    var s = R(0, 0, w, y, 'url(#ppWall)') + R(0, y, w, h - y, 'url(#ppWood)') + R(0, y, w, 4, '#EBC08F');
+    for (var i = 1; i < 4; i++) { var g = y + (h - y) * i / 4; s += St('M0 ' + n(g) + 'Q' + w * .25 + ' ' + n(g - 4) + ' ' + w * .5 + ' ' + n(g) + 'T' + w + ' ' + n(g), '#9C6533', 1, ' stroke-opacity=".45"'); }
+    return s;
+  }
+  function sun(x, y, r) { var s = C(x, y, r + 9, '#FDE68A', ' fill-opacity=".45"'); for (var k = 0; k < 12; k++) { var a = k * Math.PI / 6, l = k % 2 ? 8 : 13; s += St('M' + n(x + (r + 4) * Math.cos(a)) + ' ' + n(y + (r + 4) * Math.sin(a)) + 'L' + n(x + (r + l) * Math.cos(a)) + ' ' + n(y + (r + l) * Math.sin(a)), '#F5A524', 2.6); } return s + C(x, y, r, '#FBC93D') + C(x - r * .25, y - r * .25, r * .55, '#FFE38A', ' fill-opacity=".8"'); }
+  function drop(x, y, k) { return G(x, y, k || 1, Pa('M0 -9 C5 -2 7 1 7 4 A7 7 0 0 1 -7 4 C-7 1 -5 -2 0 -9Z', '#1E9BE0', ' stroke="#fff" stroke-width="1.5"') + St('M-3 4 q0 3 3 4', '#CDEBFB', 1.6)); }
+  function salt(x, y) { return C(x, y, 3.2, '#FFFFFF', ' stroke="#64748B" stroke-width="1"'); }
+  function food(x, y, k) { return G(x, y, k || 1, R(-7, -7, 14, 14, '#F97316', 3, ' stroke="#fff" stroke-width="1.5"') + R(-4, -4, 4, 3, '#FDBA74', 1)); }
+  function tree() {
+    var t = 'M58 176C66 150 66 126 63 92H89C86 126 86 150 94 176C104 188 120 192 138 214C120 204 108 200 100 198C104 214 114 226 118 246C106 232 96 216 90 204C88 222 84 240 76 262C72 240 68 222 64 204C58 220 50 234 38 248C44 230 48 214 50 200C36 204 24 212 10 228C20 204 40 190 58 176Z';
+    var s = Pa(t, 'url(#ppBark)') + St('M100 198Q116 206 126 224M50 202Q38 214 32 232M76 206Q78 226 72 246', '#5F3C20', 1.6) + St('M118 246l6 12M38 248l-6 10M138 214l12 4M10 228l-6 8M76 262l2 6', '#8A5B35', 3);
+    s += St('M76 100Q66 76 46 66M76 100Q88 74 106 66M76 104V50', '#7A5030', 8) + St('M70 104Q73 130 68 166M78 98Q81 128 80 172M84 112Q84 140 88 166M72 130l-3 10M82 146l3 9', '#5F3C20', 1.7) + St('M67 108Q69 134 63 168', '#C79A6C', 1.6);
+    return s + clump(42, 76, 31, CD, 3) + clump(110, 76, 31, CD, 8) + clump(56, 44, 30, CG, 11) + clump(98, 44, 30, CG, 21) + clump(76, 72, 33, CG, 41) + clump(76, 32, 22, CG, 51);
+  }
+  function grassPlant() {
+    function bl(x, tx, ty, w, a, b) { var cx = lerp(x, tx, .15), cy = ty * .7; return Pa('M' + (x - w) + ' 2Q' + n(cx - w) + ' ' + n(cy) + ' ' + tx + ' ' + ty + 'Q' + n(cx + w) + ' ' + n(cy) + ' ' + (x + w) + ' 2Z', a) + Pa('M' + x + ' 2Q' + n(cx) + ' ' + n(cy) + ' ' + tx + ' ' + ty + 'Q' + n(cx + w) + ' ' + n(cy) + ' ' + (x + w) + ' 2Z', b); }
+    var rt = 'M-7 0Q-12 16 -22 32M-4 0Q-6 20 -10 42M0 0Q1 20 -1 46M4 0Q8 20 12 40M7 0Q14 14 24 30';
+    return St(rt, '#A87743', 3) + St(rt, '#FBE7C2', 1.6) + bl(-8, -40, -44, 4, '#5FAE46', '#3F8E3A') + bl(8, 40, -48, 4, '#5FAE46', '#3F8E3A') + bl(-4, -26, -76, 5, '#7CC95C', '#4FA651') + bl(5, 24, -72, 5, '#6CC551', '#3E9A45') + bl(1, 6, -88, 5, '#8AD268', '#57AE50');
+  }
+  function plantLabel(x, y, s, kind) { var w = s.length * 7.4 + 20, c = kind === 'no' ? '#BE123C' : kind === 'ok' ? '#15803D' : '#0F172A'; return R(x - w / 2, y - 13, w, 25, c, 12.5) + '<text x="' + n(x) + '" y="' + n(y + 4.5) + '" text-anchor="middle" style="font:700 13.5px system-ui,sans-serif;fill:#fff">' + s + '</text>'; }
+  function cross(x, y) { return C(x, y, 11, '#FFFFFF', ' stroke="#BE123C" stroke-width="2.5"') + St('M' + (x - 4.5) + ' ' + (y - 4.5) + 'l9 9m0 -9l-9 9', '#BE123C', 3); }
+  function ring(x, y, rx, ry) { return E(x, y, rx, ry, 'none', ' stroke="#2563EB" stroke-width="3" stroke-dasharray="7 5"'); }
   function T(x, y, s, cls, anchor) { return '<text class="' + (cls || 'vt') + '" x="' + n(x) + '" y="' + n(y) + '" text-anchor="' + (anchor || 'middle') + '">' + s + '</text>'; }
   function lab(x, y, s) { var w = s.length * 8 + 20; return R(x - w / 2, y - 14, w, 26, '#FFFFFF', 13, ' stroke="#CBD5E1"') + T(x, y + 4.5, s, 'vt b'); }
+  (function () { var d = document.createElement('div'); d.setAttribute('aria-hidden', 'true'); d.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden'; d.innerHTML = '<svg width="0" height="0">' + DEFS + '</svg>'; document.body.insertBefore(d, document.body.firstChild); })();
   function press(sel, attr, val) { $$(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute(attr) === String(val))); }); }
   function tabs(host, list, sel) {
     $(host).innerHTML = list.map(function (t) { return '<button type="button" class="lab-tab' + (t[0] === sel ? ' cur' : '') + '" data-tab="' + t[0] + '" aria-pressed="' + (t[0] === sel) + '">' + t[1] + (t[2] ? ' <span class="tick">✓</span>' : '') + '</button>'; }).join('');
@@ -110,25 +206,25 @@
 
   function arrow(x, y, up, col) { return up ? St('M' + x + ' ' + (y + 24) + 'V' + (y - 20) + 'M' + (x - 9) + ' ' + (y - 10) + 'L' + x + ' ' + (y - 22) + 'L' + (x + 9) + ' ' + (y - 10), col, 5) : St('M' + x + ' ' + (y - 22) + 'V' + (y + 22) + 'M' + (x - 9) + ' ' + (y + 12) + 'L' + x + ' ' + (y + 24) + 'L' + (x + 9) + ' ' + (y + 12), col, 5); }
   function mini(o, extra, before) { return (before || '') + G(o.x || 60, o.y || 66, o.k || .5, plant(o)) + (extra || ''); }
-  var SO = R(0, 62, 120, 28, SOIL) + R(0, 62, 120, 4, '#65A30D');
+  var SO = R(0, 0, 120, 90, 'url(#ppSoil)') + E(20, 30, 4, 2, '#6E4526') + E(100, 24, 4, 2, '#6E4526') + E(14, 78, 5, 3, '#A8A29A') + E(106, 82, 5, 3, '#A8A29A');
   var ART = {
-    leaf1: G(20, 62, 1.6, '<g transform="rotate(-24)">' + leafShape(54, 0) + '</g>'),
-    grass: Pa('M44 84 C40 50 30 28 14 14 C40 24 54 50 54 84Z', '#22C55E') + Pa('M54 84 C54 44 60 22 72 6 C70 34 68 56 66 84Z', '#16A34A') + Pa('M64 84 C68 56 82 38 106 28 C90 44 80 62 76 84Z', '#4ADE80'),
-    canopy: C(40, 48, 24, '#16A34A') + C(80, 48, 24, '#16A34A') + C(60, 32, 25, '#22C55E') + C(60, 54, 22, '#22C55E') + C(48, 36, 6, '#4ADE80') + C(76, 50, 6, '#4ADE80'),
-    trunk: Pa('M40 90 C50 64 50 40 46 4 H76 C70 40 72 64 82 90Z', '#92602C') + St('M56 14 V46 M66 30 V74 M56 60 V80', '#6B4218', 3),
-    stem1: St('M60 88 V6', ST, 13) + G(60, 30, 1, '<g transform="rotate(-28)">' + leafShape(36, 0) + '</g>') + G(60, 52, 1, '<g transform="scale(-1 1) rotate(-28)">' + leafShape(36, 0) + '</g>'),
-    vine: R(56, 2, 8, 86, '#B08358', 2) + St('M44 86 C44 74 78 76 76 62 C74 50 44 56 44 42 C44 30 78 34 76 20 C75 12 66 10 60 6', ST, 6),
-    root1: R(0, 0, 120, 90, SOIL) + G(60, 8, 1.1, roots('full', 5)),
-    rootT: R(0, 26, 120, 64, SOIL) + Pa('M46 0 H74 L78 30 C92 40 104 48 116 70 C96 56 84 52 74 48 L70 84 L60 50 L48 82 L44 46 C32 50 20 58 6 70 C16 50 30 40 42 30Z', '#92602C'),
-    hairs: C(60, 45, 42, '#E0F2FE', ' stroke="#334155" stroke-width="4"') + St('M60 10 V80', '#E9C893', 9) + St('M56 22 L38 14 M56 34 L34 30 M56 46 L36 48 M56 58 L38 66 M64 22 L82 14 M64 34 L86 30 M64 46 L84 48 M64 58 L82 66', '#E9C893', 2.5),
-    make: sun(22, 22, 11) + G(40, 74, 1.3, '<g transform="rotate(-24)">' + leafShape(54, 0) + '</g>') + food(100, 24, 1),
-    drink: SO.replace('62', '20').replace('28', '70').replace('62', '20') + G(60, 22, .85, roots('full', 5)) + drop(22, 56) + drop(98, 56) + drop(36, 80, .8),
-    hold: mini({ x: 60, y: 40, k: .36, roots: 'full' }, St('M4 14 H26 M2 24 H30 M6 34 H24', '#64748B', 3), R(0, 38, 120, 52, SOIL)),
-    up: mini({ H: 120, k: .6, y: 82 }, sun(100, 20, 9)),
-    wup: mini({ x: 44, y: 78, k: .55 }, arrow(94, 44, true, '#0284C7') + drop(112, 44, .8)),
-    fdn: mini({ x: 44, y: 78, k: .55 }, arrow(94, 44, false, '#EA580C') + food(112, 44, .7)),
-    salt: R(0, 0, 120, 90, SOIL) + G(60, 6, 1, roots('full', 5)) + [[18, 40], [30, 74], [96, 44], [88, 76], [16, 62], [106, 66]].map(function (p) { return C(p[0], p[1], 4, '#FFFFFF'); }).join(''),
-    fflow: mini({ x: 46, y: 84, k: .6, flower: 1 }, arrow(94, 40, true, '#EA580C') + food(112, 40, .7)),
+    leaf1: G(14, 62, 1.7, '<g transform="rotate(-22)">' + leafShape(56, 0) + '</g>'),
+    grass: G(60, 86, .95, grassPlant()),
+    canopy: St('M60 60V90', '#7A5030', 9) + clump(36, 52, 23, CD, 3) + clump(84, 52, 23, CD, 8) + clump(60, 30, 25, CG, 11) + clump(60, 54, 23, CG, 41),
+    trunk: Pa('M36 90C48 64 50 40 45 0H77C71 40 72 64 86 90Z', 'url(#ppBark)') + St('M55 4Q58 40 50 80M63 0Q66 40 62 88M70 8Q67 46 74 82M57 34l-2 12M67 56l2 12', '#5F3C20', 2.2) + St('M50 6Q53 40 44 78', '#C79A6C', 2),
+    stem1: G(60, 40, 1, '<g transform="rotate(-24)">' + leafShape(46, 0) + '</g>') + G(60, 62, 1, '<g transform="scale(-1 1) rotate(-20)">' + leafShape(46, 0, { tone: .3 }) + '</g>') + R(54, 0, 12, 90, '#5FA64A') + R(54, 0, 3, 90, '#9CCB74') + R(62, 0, 4, 90, '#3F7F34') + E(60, 40, 8, 3, '#4C8F3C') + E(60, 62, 8, 3, '#4C8F3C'),
+    vine: R(56, 0, 9, 90, '#B08358', 2) + R(56, 0, 3, 90, '#D0A67A', 1) + St('M44 90 C44 74 78 76 76 62 C74 50 44 56 44 42 C44 30 78 34 76 20 C75 12 66 10 60 4', '#3F7F34', 7) + St('M44 90 C44 74 78 76 76 62 C74 50 44 56 44 42 C44 30 78 34 76 20 C75 12 66 10 60 4', '#7BBF5E', 3.5) + G(76, 60, 1, '<g transform="rotate(-20)">' + leafShape(28, 0) + '</g>') + G(44, 42, 1, '<g transform="scale(-1 1) rotate(-20)">' + leafShape(28, 0) + '</g>'),
+    root1: SO + G(60, 8, 1.1, roots('full')),
+    rootT: SO + Pa('M44 0H76L80 24C94 34 106 42 118 62C98 50 86 46 76 44L82 86L62 50L42 88L46 44C32 48 18 56 2 66C14 46 28 34 40 24Z', 'url(#ppBark)') + St('M54 0Q56 24 50 60M66 0Q66 26 72 64M84 38Q98 44 108 56M34 40Q20 48 10 58', '#5F3C20', 2),
+    hairs: C(60, 45, 42, '#F1FAFE', ' stroke="#334155" stroke-width="4"') + St('M54 22l-20 -7M54 32l-23 1M54 42l-21 5M54 52l-22 0M54 62l-17 8M66 22l20 -7M66 32l22 -2M66 42l22 4M66 52l21 0M66 62l17 8', '#C99A5B', 1.8) + R(53, 8, 14, 74, '#F6DDB0', 7, ' stroke="#A87743" stroke-width="1.6"'),
+    make: sun(22, 20, 11) + G(30, 74, 1.35, '<g transform="rotate(-20)">' + leafShape(56, 0) + '</g>') + food(100, 20, 1),
+    drink: SO + G(60, 4, 1.05, roots('full')) + drop(14, 48) + drop(106, 50) + drop(30, 82, .8) + drop(92, 84, .8),
+    hold: R(0, 0, 120, 40, 'url(#ppSky)') + G(0, 38, 1, SO) + St('M4 8H26M2 18H30M6 28H24', '#64748B', 2.6) + G(66, 38, .62, plant({ H: 58, lk: .8, roots: 'full' }), 10),
+    up: mini({ H: 128, k: .62, y: 88 }, sun(102, 18, 9)),
+    wup: mini({ x: 44, y: 84, k: .62 }, arrow(94, 44, true, '#0284C7') + drop(112, 44, .8)),
+    fdn: mini({ x: 44, y: 84, k: .62 }, arrow(94, 44, false, '#EA580C') + food(112, 44, .7)),
+    salt: SO + G(60, 4, 1.05, roots('full')) + [[16, 44], [28, 80], [102, 46], [92, 82], [8, 64], [112, 68]].map(function (p) { return salt(p[0], p[1]); }).join(''),
+    fflow: mini({ x: 46, y: 86, k: .62, flower: 1 }, arrow(94, 40, true, '#EA580C') + food(112, 40, .7)),
     lens: St('M74 58 L100 82', '#92602C', 9) + C(54, 38, 28, '#E0F2FE', ' stroke="#334155" stroke-width="6"') + St('M40 32 q6 -12 18 -10', '#FFFFFF', 5),
     ruler: R(6, 32, 108, 28, '#FDE68A', 3, ' stroke="#B45309" stroke-width="2"') + St('M16 32 v14 M26 32 v8 M36 32 v14 M46 32 v8 M56 32 v14 M66 32 v8 M76 32 v14 M86 32 v8 M96 32 v14 M106 32 v8', '#78350F', 2),
     bal: R(26, 52, 68, 28, '#64748B', 6) + R(34, 46, 52, 8, '#94A3B8', 2) + R(44, 60, 32, 12, '#CCFBF1', 2),
@@ -179,19 +275,16 @@
     ['the green top of the tree', 74, 62, 'leaf', 'A tree has many leaves high up in the sunlight.', 'canopy'],
     ['the tree trunk', 76, 134, 'stem', 'The trunk is the stem of the tree. It joins the roots to the leaves.', 'trunk'],
     ['the thick parts under the tree', 34, 220, 'root', 'Tree roots can be thick and brown. They are in the soil.', 'rootT'],
-    ['the flat green part', 232, 116, 'leaf', 'Flat and green: a leaf.', 'leaf1'],
-    ['the green upright part', 206, 142, 'stem', 'It joins the roots to the leaves. It is the stem.', 'stem1'],
+    ['the flat green part', 236, 122, 'leaf', 'Flat and green: a leaf.', 'leaf1'],
+    ['the green upright part', 206, 148, 'stem', 'It joins the roots to the leaves. It is the stem.', 'stem1'],
     ['the thin white parts', 206, 226, 'root', 'These thin parts are in the soil. They are roots.', 'root1'],
     ['the thin green part of the tiny seedling', 300, 142, 'stem', 'Even a tiny seedling has a stem.', 'stem1'],
-    ['the long green blade of grass', 368, 118, 'leaf', 'Leaves can be long and thin. A blade of grass is a leaf.', 'grass']
+    ['the long green blade of grass', 366, 108, 'leaf', 'Leaves can be long and thin. A blade of grass is a leaf.', 'grass']
   ];
   var gd = { cur: null, done: {} };
-  function seedling(k) { return St(ROOTP.short, RT, 3.5) + St('M0 0 V-34', ST, 5) + G(0, -34, k || 1, '<g transform="rotate(-30)">' + leafShape(24, 0) + '</g><g transform="scale(-1 1) rotate(-30)">' + leafShape(24, 0) + '</g>'); }
   function paintGarden() {
-    var s = ground(400, 270, 164) + sun(366, 32, 15);
-    s += Pa('M60 172 C46 184 26 194 12 218 C32 204 48 200 58 194 L50 244 L72 198 L86 246 L92 194 C104 202 118 208 136 226 C126 200 108 186 90 172Z', '#92602C') + Pa('M58 176 C66 148 66 124 64 96 H86 C84 124 84 148 92 176Z', '#92602C') + St('M72 108 V130 M79 126 V160', '#6B4218', 3);
-    s += C(44, 78, 32, '#15803D') + C(108, 78, 32, '#15803D') + C(58, 46, 32, '#16A34A') + C(96, 46, 32, '#16A34A') + C(76, 74, 34, '#22C55E') + C(52, 58, 7, '#4ADE80') + C(104, 62, 8, '#4ADE80') + C(80, 38, 7, '#4ADE80');
-    s += G(206, 166, 1, plant({ H: 124, roots: 'full', flower: 1 })) + G(300, 166, 1, seedling()) + G(356, 170, .95, St('M-4 0 C-6 14 -14 22 -18 34 M0 0 V38 M4 0 C6 14 14 22 18 32', RT, 3) + Pa('M-6 2 C-8 -34 -18 -52 -30 -66 C-8 -54 4 -30 4 2Z', '#22C55E') + Pa('M-2 2 C0 -40 10 -62 22 -76 C18 -44 14 -20 8 2Z', '#16A34A') + Pa('M4 2 C8 -20 20 -34 40 -42 C26 -28 18 -14 12 2Z', '#4ADE80'));
+    var s = ground(400, 270, 164) + sun(368, 30, 14);
+    s += tree() + G(206, 166, 1, plant({ H: 124, roots: 'full', flower: 1 })) + G(300, 166, 1.05, seedling()) + G(360, 167, .95, grassPlant());
     s += SP.map(function (p, i) { var d = gd.done[i]; return '<g class="gd-spot' + (gd.cur === i ? ' cur' : '') + (d ? ' ' + d : '') + '" data-sp="' + i + '"><circle cx="' + p[1] + '" cy="' + p[2] + '" r="24" fill="transparent"/><circle class="n" cx="' + p[1] + '" cy="' + p[2] + '" r="13"/><text x="' + p[1] + '" y="' + (p[2] + 5) + '" text-anchor="middle">' + (i + 1) + '</text></g>'; }).join('');
     $('#gdSvg').innerHTML = s;
     $('#gdChips').innerHTML = SP.map(function (p, i) { var d = gd.done[i]; return '<button type="button" class="chip-btn" data-sp="' + i + '" aria-pressed="' + (gd.cur === i) + '" aria-label="Part ' + (i + 1) + (d ? ', done' : '') + '">' + (i + 1) + (d ? (d === 'ok' ? ' ✓' : ' ✗') : '') + '</button>'; }).join('');
@@ -221,16 +314,19 @@
   };
   var lk = { tab: 'A', on: null, seen: {}, job: 0, x: 40, y: 40 };
   function drawLens() {
-    var s = R(0, 0, 400, 260, '#F0F9FF') + G(96, 170, 2, seedling()) ;
-    s = s.replace(new RegExp(RT, 'g'), '#D9A860');
-    var z = '', L = LK[lk.on];
-    if (lk.on === 'leaf') z = R(0, 0, 400, 260, '#22C55E') + R(0, 130, 400, 130, '#1DB954') + St('M190 130 H390', GD, 7) + St('M220 130 L250 70 M260 130 L292 62 M300 130 L332 66 M340 130 L368 78 M220 130 L250 190 M260 130 L292 198 M300 130 L332 194 M340 130 L368 182', GD, 3);
-    if (lk.on === 'stem') z = R(180, 0, 220, 260, '#F0F9FF') + R(262, 20, 50, 220, '#16A34A') + R(296, 20, 16, 220, '#15803D') + St('M274 40 V220 M286 30 V230', '#4ADE80', 2.5);
-    if (lk.on === 'root') { z = R(180, 0, 220, 260, '#F0F9FF') + R(276, 20, 22, 190, '#D9A860', 11); for (var i = 0; i < 11; i++) { var y = 44 + i * 15; z += St('M278 ' + y + ' q-22 ' + (i % 2 ? -10 : 2) + ' -40 ' + (i % 3 ? 6 : -6) + 'M296 ' + (y + 6) + ' q22 ' + (i % 2 ? 6 : -8) + ' 40 ' + (i % 3 ? -5 : 7), '#D9A860', 2.5); } }
+    var L = LK[lk.on], z = '', i, y, s = R(0, 0, 400, 260, 'url(#ppWall)') + R(18, 16, 156, 228, '#FFFFFF', 6, ' stroke="#E3D2AE" stroke-width="2"') + G(96, 170, 2, seedling());
+    if (lk.on === 'leaf') {
+      z = R(0, 0, 400, 260, '#57B24B') + R(0, 130, 400, 130, '#439C45');
+      for (i = 0; i < 60; i++) z += C(188 + (i * 53) % 206, 30 + (i * 37) % 200, 5 + i % 4, i % 2 ? '#6CC551' : '#3A8F40', ' fill-opacity=".35"');
+      for (i = 0; i < 6; i++) { y = 186 + i * 36; z += St('M' + y + ' 130Q' + (y + 16) + ' 90 ' + (y + 48) + ' 34M' + y + ' 130Q' + (y + 16) + ' 170 ' + (y + 48) + ' 226', '#CDEBAE', 3) + St('M' + (y + 14) + ' 96l24 6M' + (y + 26) + ' 70l24 6M' + (y + 14) + ' 164l24 -6M' + (y + 26) + ' 190l24 -6M' + (y + 38) + ' 100l-4 -26M' + (y + 38) + ' 160l-4 26', '#CDEBAE', 1.2, ' stroke-opacity=".8"'); }
+      z += St('M180 130H400', '#E4F6CF', 8);
+    }
+    if (lk.on === 'stem') { z = R(180, 0, 220, 260, '#F1FAFE') + R(252, 0, 70, 260, '#5FA64A') + R(252, 0, 16, 260, '#8CC76B') + R(300, 0, 22, 260, '#3F7F34'); for (i = 0; i < 5; i++) z += St('M' + (264 + i * 11) + ' 0q' + (i % 2 ? 4 : -4) + ' 130 0 260', i > 2 ? '#2F6B2A' : '#B7DD98', 1.6); for (i = 0; i < 14; i++) z += St('M252 ' + (36 + i * 14) + 'l-9 -4M322 ' + (42 + i * 14) + 'l9 -4', '#A9C99A', 1.6); }
+    if (lk.on === 'root') { z = R(180, 0, 220, 260, '#F1FAFE'); for (i = 0; i < 26; i++) { y = 34 + i * 6.6; z += St('M276 ' + n(y) + 'q-22 ' + (i % 2 ? -9 : 3) + ' -' + (34 + i * 7 % 20) + ' ' + (i % 3 ? 5 : -7) + 'M298 ' + n(y + 3) + 'q22 ' + (i % 2 ? 6 : -8) + ' ' + (32 + i * 11 % 22) + ' ' + (i % 3 ? -5 : 7), '#C99A5B', 1.5); } z += Pa('M272 0H302V186Q300 214 287 216Q274 214 272 186Z', '#F6DDB0', ' stroke="#A87743" stroke-width="2"') + St('M278 4V184', '#FFF3DA', 4) + St('M292 6V190', '#E2BE86', 2); }
     if (!L) z = R(180, 0, 220, 260, '#FFFFFF') + T(287, 126, 'Nothing here.', 'vt') + T(287, 146, 'Pick a part.', 'vt');
     s += '<defs><clipPath id="lkc"><circle cx="287" cy="126" r="92"/></clipPath></defs>';
     if (L) s += St('M' + n(lk.x + 22) + ' ' + n(lk.y - 14) + ' L230 54 M' + n(lk.x + 22) + ' ' + n(lk.y + 14) + ' L230 198', '#94A3B8', 1.5, ' stroke-dasharray="5 5"') + St('M' + n(lk.x - 17) + ' ' + n(lk.y + 17) + ' l-20 20', '#92602C', 7) + C(lk.x, lk.y, 25, '#FFFFFF', ' fill-opacity=".35" stroke="#334155" stroke-width="4"');
-    s += '<g clip-path="url(#lkc)">' + z + '</g>' + C(287, 126, 92, 'none', ' stroke="#334155" stroke-width="7"') + (L ? T(287, 246, L.name + ', bigger', 'vt b') : '');
+    s += '<g clip-path="url(#lkc)">' + z + '</g>' + C(287, 126, 92, 'none', ' stroke="#334155" stroke-width="8"') + St('M222 92A74 74 0 0 1 262 58', '#FFFFFF', 5, ' stroke-opacity=".7"') + (L ? T(287, 246, L.name + ', bigger', 'vt b') : '');
     $('#lkSvg').innerHTML = s;
   }
   function paintLk() {
@@ -275,8 +371,10 @@
     var a = p >= 1 ? 0 : 11 * Math.sin(Math.min(1, p * 1.6) * Math.PI) * (1 + .3 * Math.sin(p * 30)), b = 74 * ease(seg(p, .25, .8));
     var s = ground(400, 240, 150);
     if (p > 0 && p < 1) for (var i = 0; i < 6; i++) { var x = ((p * 2.2 + i / 6) % 1) * 460 - 60; s += St('M' + n(x) + ' ' + (28 + i * 19) + ' q22 -8 44 0 t44 0', '#64748B', 3, ' stroke-opacity=".7"'); }
-    s += G(106, 152, 1, roots('full')) + G(106, 152, 1, plant({ H: 108 }), a) + (b ? E(246, 154, 16, 6, SOILD) : '') + G(246, 152 - 8 * seg(b, 0, 60), 1, plant({ H: 108, roots: 'short' }), b);
-    $('#wdSvg').innerHTML = s + lab(40, 226, 'A') + lab(184, 226, 'B');
+    if (p >= 1) s += E(106, 190, 56, 44, '#5B3A20', ' fill-opacity=".45"');
+    s += G(106, 152, 1, roots('full')) + G(106, 152, 1, plant({ H: 108 }), a) + (b ? E(246, 154, 17, 6, '#4A2E17') : '') + G(246, 152 - 8 * seg(b, 0, 60), 1, plant({ H: 108, roots: 'short' }), b) + (b > 40 ? E(232, 151, 4, 3, '#6E4526') + E(224, 154, 3, 2, '#6E4526') + E(262, 156, 4, 2.5, '#6E4526') : '');
+    if (p >= 1) s += ring(106, 190, 56, 44) + plantLabel(258, 200, 'long roots grip the soil', 'ok') + plantLabel(262, 30, 'short roots came out', 'no') + St('M250 44Q222 90 228 136', '#BE123C', 2, ' stroke-dasharray="5 4"');
+    $('#wdSvg').innerHTML = s + lab(24, 226, 'A') + lab(p >= 1 ? 376 : 246, 226, 'B');
   }
   function windEnd() {
     rt.blown = true; paintRt(); $('#wdGo').disabled = true;
@@ -288,12 +386,17 @@
   function drawJars(l) {
     var s = room(400, 250, 222);
     function jar(x, ml, pl) {
-      var top = 210 - ml * .5, g = R(x - 48, top, 96, 212 - top, '#7DD3FC');
-      if (pl) g += G(x, 100, 1, St(ROOTP.full, '#D9A860', 4) + St('M0 70 V92 M-32 62 L-36 84 M34 60 L38 84', '#D9A860', 3));
-      g += St('M' + (x - 50) + ' 92 V214 H' + (x + 50) + ' V92', '#475569', 4) + R(x - 56, 84, 112, 12, '#475569', 4);
-      if (pl) g += G(x, 90, .62, plant({ H: 120 }));
-      for (var v = 50; v <= 200; v += 50) g += St('M' + (x + 36) + ' ' + (210 - v * .5) + ' h12', '#334155', 2);
-      return g + lab(x, 238, pl ? 'Jar 1' : 'Jar 2') + T(x + 58, top + 5, n(Math.round(ml)) + ' mL', 'vt b', 'start');
+      var top = 210 - ml * .5, k, g = E(x, 217, 56, 5, '#7A4B22', ' fill-opacity=".3"') + R(x - 50, 92, 100, 122, '#FFFFFF', 8, ' fill-opacity=".55"') + Pa('M' + (x - 48) + ' ' + n(top) + 'H' + (x + 48) + 'V206Q' + (x + 48) + ' 212 ' + (x + 42) + ' 212H' + (x - 42) + 'Q' + (x - 48) + ' 212 ' + (x - 48) + ' 206Z', 'url(#ppWater)') + E(x, top, 48, 3.5, '#D3F0FC');
+      if (pl) {
+        g += G(x, 97, 1.02, roots('full'));
+        if (l > 0) for (k = 0; k < 6; k++) { var u = (l * 1.7 + k / 6) % 1, sx = k % 2 ? 1 : -1; g += drop(x + sx * lerp(42, 14, u), Math.max(top + 10, 200 - (k % 3) * 20 - 10 * u), .62); }
+      }
+      g += R(x - 50, 92, 100, 122, 'none', 8, ' stroke="#64748B" stroke-width="3"') + St('M' + (x - 41) + ' 104V198', '#FFFFFF', 4, ' stroke-opacity=".75"') + R(x - 56, 82, 112, 14, '#64748B', 4) + R(x - 56, 82, 112, 4, '#94A3B8', 2);
+      if (pl) g += G(x, 88, .56, plant({ H: 118 }));
+      g += St('M' + (x - 48) + ' 110H' + (x + 54), '#BE123C', 2, ' stroke-dasharray="5 4"') + (ml < 192 || !pl ? '' : '');
+      for (var v = 50; v <= 200; v += 50) g += St('M' + (x + 36) + ' ' + (210 - v * .5) + ' h12', '#334155', 1.8);
+      if (pl && ml < 190) g += T(x + 58, 114, 'start', 'vt', 'start');
+      return g + lab(x, 238, pl ? 'Jar 1' : 'Jar 2') + T(x + 58, (ml < 200 ? top : 110) + 5, n(Math.round(ml)) + ' mL', 'vt b', 'start');
     }
     $('#jrSvg').innerHTML = s + jar(100, 200 - 20 * l, true) + jar(280, 200, false);
   }
@@ -316,12 +419,13 @@
   var lf = { off: false, wk: 0, ans: null };
   var HA = [20, 24, 28, 32];
   function drawLf(w, fall) {
-    var s = room(400, 250, 214) + sun(200, 34, 16);
+    var s = room(400, 250, 214) + win(200, 38);
     function one(x, name, H, o) { o.H = H; return G(x, 172, 1, plant(o)) + pot(x, 176) + lab(x, 238, name); }
-    s += one(98, 'Plant A', lerp(80, 128, w / 3), {});
-    s += one(302, 'Plant B', 80, lf.off ? { lv: [], bare: 1, d: w / 3 * .5 } : {});
-    if (lf.off && fall < 1) LV.forEach(function (l, i) { s += '<g transform="translate(' + n(302 + l[1] * (6 + 40 * fall)) + ' ' + n(lerp(172 - 80 * l[0], 212, fall * fall)) + ') scale(' + l[1] + ' 1) rotate(' + n(-28 + 60 * fall + i * 8 * fall) + ')" opacity="' + n(1 - fall * .9) + '">' + leafShape(l[2], 0) + '</g>'; });
-    s += T(200, 84, 'Week ' + Math.round(w), 'vt b');
+    s += one(98, 'Plant A', lerp(72, 112, w / 3), {});
+    s += one(302, 'Plant B', 72, lf.off ? { lv: [], bare: 1, d: w / 3 * .5 } : {});
+    if (lf.off && fall < 1) LV.forEach(function (l, i) { s += '<g transform="translate(' + n(302 + l[1] * (6 + 40 * fall)) + ' ' + n(lerp(172 - 72 * l[0], 212, fall * fall)) + ') scale(' + l[1] + ' 1) rotate(' + n(-28 + 60 * fall + i * 8 * fall) + ')" opacity="' + n(1 - fall * .9) + '">' + leafShape(l[2], 0) + '</g>'; });
+    s += T(200, 98, 'Week ' + Math.round(w), 'vt b');
+    if (w > 0) { s += St('M170 50L132 74M230 50L282 84', '#F5A524', 3, ' stroke-dasharray="7 6"'); [[128, 84], [66, 92], [132, 112], [62, 124]].slice(0, 1 + Math.ceil(w)).forEach(function (q) { s += food(q[0], q[1], .85); }); s += plantLabel(98, 14, 'food made', 'ok') + plantLabel(312, 14, 'no food made', 'no'); }
     $('#lfSvg').innerHTML = s;
   }
   function paintLf() {
@@ -349,13 +453,15 @@
     $('#smA').hidden = sm.tab !== 'A'; $('#smB').hidden = sm.tab !== 'B';
   }
   $('#smTabs').addEventListener('click', function (e) { var b = e.target.closest('[data-tab]'); if (b) { settle(); sm.tab = b.getAttribute('data-tab'); paintSm(); } });
-  var HLV = [[.55, 1, 40], [.6, -1, 40], [.74, 1, 38], [.8, -1, 38], [.93, 1, 34], [.97, -1, 34]];
-  function bush(x) { return C(x - 30, 176, 26, '#0F766E') + C(x + 30, 176, 26, '#0F766E') + C(x, 162, 32, '#0D9488') + R(x - 54, 176, 108, 28, '#0F766E'); }
+  var HLV = [[.55, 1, 44, -16], [.62, -1, 44, -20], [.74, 1, 41, -24], [.81, -1, 39, -28], [.92, 1, 35, -36], [.96, -1, 33, -42]];
+  function bush(x) { return E(x, 205, 58, 5, '#2F5A26', ' fill-opacity=".5"') + clump(x - 30, 180, 27, CD, 4) + clump(x + 30, 180, 27, CD, 9) + clump(x, 168, 34, CD, 14); }
   function drawHold(b) {
-    var s = R(0, 0, 400, 240, '#E0F2FE') + R(0, 204, 400, 36, SOIL) + R(0, 204, 400, 7, '#65A30D') + sun(44, 38, 17);
-    s += Pa('M70 20 L400 20 V128 H60Z', '#FEF08A', ' fill-opacity=".6"') + R(0, 128, 400, 76, '#334155', 0, ' fill-opacity=".22"');
-    s += T(394, 44, 'sunlight', 'vt b', 'end') + T(394, 146, 'shade', 'vt b', 'end');
+    var s = ground(400, 240, 206) + sun(44, 34, 16), i;
+    for (i = 0; i < 5; i++) s += Pa('M' + (62 + i * 6) + ' ' + (44 - i * 4) + 'L' + (100 + i * 66) + ' 128H' + (140 + i * 66) + 'L' + (66 + i * 6) + ' ' + (40 - i * 4) + 'Z', '#FDE68A', ' fill-opacity=".5"');
+    s += R(0, 128, 400, 78, '#1E293B', 0, ' fill-opacity=".3"') + St('M0 128H400', '#1E293B', 1.5, ' stroke-dasharray="6 5" stroke-opacity=".6"');
+    s += T(394, 118, 'sunlight', 'vt b', 'end') + T(394, 146, 'shade', 'vt b', 'end');
     s += (b > .02 ? bush(110) + bush(318) + G(150 + 40 * (1 - b), 206, 1, plant({ H: 168, lv: HLV }), 72 * b) : G(190, 206, 1, plant({ H: 168, lv: HLV })) + bush(110) + bush(318));
+    if (b < .03) s += plantLabel(306, 24, 'leaves in sunlight', 'ok'); if (b > .97) s += plantLabel(306, 24, 'leaves in shade', 'no');
     $('#hdSvg').innerHTML = s;
   }
   function paintHd() {
@@ -371,19 +477,19 @@
   var ORD = { water: ['root', 'stem', 'leaf'], food: ['leaf', 'stem', 'root'] };
   var PN = { root: 'Roots', stem: 'Stem', leaf: 'Leaves' };
   function drawCarry(p) {
-    var o = ORD[sm.job], s = ground(400, 270, 172) + sun(350, 38, 16), i, q, y;
+    var o = ORD[sm.job], s = ground(400, 270, 172) + sun(362, 34, 14), i, q, y;
     var big = { x: 200, y: 176 };
     s += '<g class="tap">' + G(big.x, big.y, 1.12, plant({ H: 134, roots: 'full', flower: 1, hl: p == null && sm.step ? o[sm.step - 1] : null })) + '</g>';
     if (p != null) for (i = 0; i < 9; i++) {
       q = (p * 2 + i / 9) % 1;
-      if (sm.job === 'water') { y = lerp(236, 60, q); s += drop(200 + (q < .3 ? (i % 3 - 1) * 30 * (1 - q / .3) : q > .55 && i % 3 ? (i % 3 === 1 ? 1 : -1) * 46 * (q - .55) / .45 : 0), y); }
+      if (sm.job === 'water') { y = lerp(236, 60, q); var wx = 200 + (q < .3 ? (i % 3 - 1) * 30 * (1 - q / .3) : q > .55 && i % 3 ? (i % 3 === 1 ? 1 : -1) * 46 * (q - .55) / .45 : 0); s += drop(wx, y) + salt(wx + 10, y + 9); }
       else { var sd = i % 2 ? 1 : -1; if (i % 3 === 0) { y = lerp(96, 40, q); s += food(200, y, .9); } else { y = lerp(80, 226, q); s += food(200 + sd * (q < .25 ? 44 * (1 - q / .25) : q > .75 ? 30 * (q - .75) / .25 : 0), y, .9); } }
     }
     s += [['leaf', 82, 78], ['stem', 82, 146], ['root', 82, 226]].map(function (l) {
       var k = o.indexOf(l[0]), on = k < sm.step;
       return '<g class="tap" data-pt="' + l[0] + '">' + R(l[1] - 58, l[2] - 20, 116, 40, on ? '#0F172A' : '#FFFFFF', 20, ' stroke="#0F172A" stroke-width="1.5"') + '<text x="' + l[1] + '" y="' + (l[2] + 5) + '" text-anchor="middle" style="font:700 15px system-ui,sans-serif;fill:' + (on ? '#fff' : '#0F172A') + '">' + (on ? (k + 1) + ' · ' : '') + PN[l[0]] + '</text></g>';
     }).join('');
-    s += sm.job === 'water' ? drop(300, 222) + T(316, 227, 'water', 'vt b w', 'start') : food(300, 222) + T(316, 227, 'food', 'vt b w', 'start');
+    s += sm.job === 'water' ? R(262, 204, 130, 54, '#FFFFFF', 8, ' fill-opacity=".94"') + drop(278, 219) + T(292, 224, 'water', 'vt b', 'start') + salt(278, 244) + T(292, 249, 'mineral salts', 'vt', 'start') : R(300, 206, 80, 34, '#FFFFFF', 8, ' fill-opacity=".94"') + food(318, 223) + T(334, 228, 'food', 'vt b', 'start');
     $('#crSvg').innerHTML = s;
   }
   function paintCr() {
@@ -417,15 +523,17 @@
   /* =================================================================
      Scene 6 · What if one part is hurt?
      ================================================================= */
+  var BARE = [];
+  function when(p, a, b) { var t = p < .5 ? a : b; return lab(t.length * 4 + 18, 22, t); }
   var PR = [
     { t: 'Round 1 · Pulled out', s: 'A plant is pulled out of the soil and left on a table for one day.', ask: ['The leaves stay fresh.', 'The leaves droop.', 'The leaves grow bigger.'], a: 1, why: 'The roots are not in the soil. They cannot take in water, so no water reaches the leaves.',
-      draw: function (p) { return room(400, 230, 170) + G(120, 158, 1, plant({ H: 170, roots: 'full', d: p }).replace(new RegExp(RT, 'g'), '#D9A860'), 88); } },
+draw: function (p) { return room(400, 230, 160) + E(190, 178, 120, 8, '#7A4B22', ' fill-opacity=".25"') + G(120, 164, 1, plant({ H: 176, roots: 'full', d: p }), 88) + when(p, 'Start', '1 day later') + (p >= 1 ? plantLabel(92, 104, 'no soil, no water', 'no') + St('M92 118V140', '#BE123C', 2) : ''); } },
     { t: 'Round 2 · Cut in two', s: 'The stem is cut in the middle. The top part is left on the table for one day. The soil is wet.', ask: ['The top part droops.', 'The top part stays fresh.', 'The top part grows taller.'], a: 0, why: 'Water from the roots cannot pass the cut, so none reaches the top part.',
-      draw: function (p) { return room(400, 230, 184) + G(110, 140, 1, plant({ H: 120, to: .5 })) + pot(110, 144) + G(212, 172, 1, G(0, 0, 1, plant({ H: 150, from: .3, d: p })), 88); } },
+draw: function (p) { return room(400, 230, 176) + G(110, 140, 1, plant({ H: 128, to: .5 })) + pot(110, 148) + E(110, 74, 4.4, 2, '#D9EDBE') + E(300, 190, 80, 7, '#7A4B22', ' fill-opacity=".25"') + G(190, 184, 1, plant({ H: 156, from: .3, d: p }), lerp(88, 74, p)) + when(p, 'Start', '1 day later') + (p >= 1 ? drop(110, 122, .7) + drop(110, 100, .7) + cross(110, 64) + St('M124 62L160 56', '#BE123C', 2) + plantLabel(244, 54, 'water stops at the cut', 'no') : ''); } },
     { t: 'Round 3 · One leaf', s: 'Only one leaf is picked off a plant with many leaves. It gets water and sunlight for two weeks.', ask: ['The plant dies.', 'The roots start to make food.', 'The plant keeps growing.'], a: 2, why: 'The other leaves still make food, so the plant can keep growing.',
-      draw: function (p) { return room(400, 230, 184) + sun(340, 36, 15) + G(200, 140, 1, plant({ H: lerp(82, 106, p), skip: [2] })) + pot(200, 144); } },
+draw: function (p) { return room(400, 230, 184) + win(336, 44) + G(170, 140, 1, plant({ H: lerp(84, 108, p), skip: [2, 7] })) + G(170, 140 - lerp(84, 108, p) * .57, 1, '<path transform="rotate(-24)" d="M4 0Q22 -13 44 0Q22 12 4 0Z" fill="none" stroke="#BE123C" stroke-width="2" stroke-dasharray="4 4"/>') + pot(170, 148) + when(p, 'Start', '2 weeks later') + (p >= 1 ? food(116, 84, .8) + food(122, 60, .8) + food(226, 88, .8) + plantLabel(292, 122, 'still makes food', 'ok') : ''); } },
     { t: 'Round 4 · No leaves', s: 'All the leaves are picked off, again and again. What happens to the roots after some weeks?', ask: ['Nothing. Only the leaves were hurt.', 'The roots take in food from the soil.', 'The roots get no food and start to die.'], a: 2, why: 'Leaves make food for the whole plant. With no leaves, the roots get no food.',
-      draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1, plant({ H: 92, lv: [], bare: 1, d: p * .7 })) + G(200, 128, 1.2 , St(ROOTP.full, mix(RT, '#5B3A1E', p * .85), 4)); } }
+draw: function (p) { return ground(400, 230, 126) + G(200, 128, 1.15, plant({ H: 78, lv: BARE, bare: 1, d: p * .7, roots: 'full', rot: p })) + when(p, 'Start', 'Some weeks later') + (p >= 1 ? plantLabel(306, 54, 'no food made', 'no') + St('M262 70L226 160', '#BE123C', 2, ' stroke-dasharray="5 4"') + plantLabel(310, 196, 'roots are dying', 'no') : ''); } }
   ];
   var pr = { i: 0, pick: null, state: 'ask', res: {} };
   function paintPr() {
@@ -455,18 +563,23 @@
   var CASES = [
     { id: 'A', ans: 'water', story: 'All the leaves are drooping. The soil is wet.', c: { leaf: 'All there, but drooping.', stem: 'Whole. No breaks.', root: 'Most have been eaten.' }, why: 'With few roots, little water is taken in. So all the leaves droop.', o: { d: .9, roots: 'short' } },
     { id: 'B', ans: 'carry', story: 'Only the top leaves are drooping. The soil is wet.', c: { leaf: 'Top ones droop. Bottom ones are fresh.', stem: 'Broken in the middle.', root: 'Long and healthy.' }, why: 'Water cannot pass the break in the stem, so only the top droops.', o: { roots: 'full', broke: 1 } },
-    { id: 'C', ans: 'food', story: 'It has not grown for weeks. It has water and sunlight.', c: { leaf: 'Nearly all eaten.', stem: 'Whole. No breaks.', root: 'Long and healthy.' }, why: 'With few leaves, little food is made. So the plant cannot grow.', o: { roots: 'full', skip: [0, 1, 2, 3, 5], bare: 1 } },
+    { id: 'C', ans: 'food', story: 'It has not grown for weeks. It has water and sunlight.', c: { leaf: 'Nearly all eaten.', stem: 'Whole. No breaks.', root: 'Long and healthy.' }, why: 'With few leaves, little food is made. So the plant cannot grow.', o: { roots: 'full', bite: 1, bare: 1 } },
     { id: 'D', ans: 'hold', story: 'It fell over in the wind this morning. Its leaves are still fresh.', c: { leaf: 'All there and green.', stem: 'Whole and straight.', root: 'Few and very short.' }, why: 'Few short roots cannot hold the plant firmly in the ground.', o: { roots: 'short', fall: 1 } }
   ];
   var mys = 'A', mysSeen = {}, mysWrong = {}, mysSolved = {}, CK = { leaf: 'Leaves', stem: 'Stem', root: 'Roots' };
   CASES.forEach(function (c) { mysWrong[c.id] = []; mysSeen[c.id] = {}; });
   function K() { return CASES.filter(function (c) { return c.id === mys; })[0]; }
   function drawMys(c) {
-    var o = c.o, seen = mysSeen[c.id], s = ground(400, 270, 176), g, hidden = !seen.root;
-      if (o.broke) g = G(200, 178, 1, plant({ H: 144, to: .5, roots: 'full' })) + G(200, 104, 1, G(0, 78, 1, plant({ H: 156, from: .5, d: .75 })), 58);
-    else g = G(o.fall ? 150 : 200, o.fall ? 170 : 178, 1, plant({ H: 136, d: o.d, roots: o.roots, skip: o.skip, bare: o.bare }), o.fall ? 70 : 0);
-    s += g;
-    if (hidden) s += o.fall ? R(112, 184, 66, 40, SOIL) + lab(200, 236, 'roots: not checked') + E(140, 172, 26, 14, '#65A30D') : R(120, 184, 160, 86, SOIL) + lab(200, 236, 'roots: not checked');
+    var o = c.o, seen = mysSeen[c.id], s = ground(400, 270, 176), rt = seen.root ? o.roots : null;
+    if (o.broke) s += G(200, 178, 1, plant({ H: 150, to: .5, roots: rt })) + Pa('M195 102l3 -7 2 5 3 -6 2 8Z', '#D9EDBE') + G(204, 98, 1, G(0, 80, 1, plant({ H: 160, from: .5, d: .7 })), 62);
+    else s += G(o.fall ? 150 : 200, o.fall ? 170 : 178, 1, plant({ H: 136, d: o.d, roots: rt, bite: o.bite, bare: o.bare }), o.fall ? 70 : 0);
+    if (o.bite) s += G(238, 116, 1, [0, 1, 2, 3, 4].map(function (k) { return C(k * 6, k % 2 ? -2 : 0, 4.6, k % 2 ? '#B6D94C' : '#9CC23A', ' stroke="#5E7A1E" stroke-width="1"'); }).join('') + C(30, -2, 5, '#E8B84A', ' stroke="#8A6414" stroke-width="1"') + C(32, -3, 1.1, '#111827'));
+    if (o.roots === 'short' && !o.fall && rt) s += St('M176 214q8 6 4 14M222 210q-6 8 0 16M200 222q6 6 2 14', '#FBE7C2', 2.5) + plantLabel(200, 250, 'eaten pieces');
+    if (!seen.root) s += (o.fall ? tuft(142, 176, 1.9) + tuft(156, 178, 1.6) : '') + lab(200, 236, 'roots: not checked');
+    if (seen.stem) s += o.broke ? ring(202, 98, 22, 18) : '';
+    if (seen.root) s += o.fall ? ring(146, 170, 22, 20) : o.roots === 'short' ? ring(200, 190, 24, 18) : '';
+    if (seen.leaf && o.bite) s += ring(200, 104, 62, 60);
+    if (seen.leaf && o.broke) s += T(286, 146, 'drooping', 'vt b') + T(112, 128, 'fresh', 'vt b');
     $('#mysSvg').innerHTML = s + T(388, 24, 'CASE ' + c.id, 'vt b', 'end');
   }
   function paintMys() {
