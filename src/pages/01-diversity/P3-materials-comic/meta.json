@@ -1,0 +1,16 @@
+{
+  "id": "P3-materials-comic",
+  "type": "focus",
+  "theme": "diversity",
+  "topic": "MAT",
+  "level": "P3",
+  "title": "Materials: the comic",
+  "purpose": "Spend one day with Kai and Tess. Watch six short comics, do the experiments inside them, answer the questions, then race the material sprint.",
+  "lo": ["P3.MAT.C1", "P3.MAT.P1"],
+  "fixes": "All of P3 Materials as a comic: object and material, waterproof and absorbent, strong and flexible, float or sink, light through, and choosing a material.",
+  "origin": "base",
+  "built": "2026-12-23",
+  "order": 6,
+  "uses": ["comic"],
+  "allowTerms": []
+}

@@ -1,0 +1,897 @@
+[
+ {
+  "id": "P3-materials-comic.q1",
+  "title": "The tyre",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>Mei writes, “A bicycle tyre is made of tyre.”</p><p class='q-ask'>Which word should she write instead of the last “tyre”?</p>",
+  "key": "A material is what an object is made of.",
+  "options": [
+   {
+    "text": "Bicycle.",
+    "mis": "MAT-15",
+    "pick": "the tyre is part of a bicycle.",
+    "why": "a bicycle is an object."
+   },
+   {
+    "text": "Wheel.",
+    "mis": "MAT-15",
+    "pick": "the tyre goes round the wheel.",
+    "why": "a wheel is an object."
+   },
+   {
+    "text": "Rubber.",
+    "correct": true,
+    "pick": "ask what stuff the tyre is made of.",
+    "why": "rubber is a material."
+   },
+   {
+    "text": "Metal.",
+    "mis": "MAT-15",
+    "pick": "bicycles are mostly metal.",
+    "why": "that is the frame, a different part."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q2",
+  "title": "Same material",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p class='q-ask'>Which two objects are made of the same material?</p>",
+  "key": "Name the material of each object. Then compare.",
+  "options": [
+   {
+    "text": "A window pane and a marble.",
+    "correct": true,
+    "pick": "name the material of each.",
+    "why": "both are glass."
+   },
+   {
+    "text": "A window pane and a wooden window frame.",
+    "mis": "MAT-15",
+    "pick": "both say “window”.",
+    "why": "one is glass, one is wood."
+   },
+   {
+    "text": "A rubber glove and a woollen glove.",
+    "mis": "MAT-15",
+    "pick": "both are gloves.",
+    "why": "rubber and fabric differ."
+   },
+   {
+    "text": "A wooden spoon and a metal spoon.",
+    "mis": "MAT-15",
+    "pick": "both are spoons.",
+    "why": "wood and metal differ."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q3",
+  "title": "Two groups",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>Group X: chair, cup, shoe. Group Y: wood, glass, rubber.</p><p class='q-ask'>How were the words grouped?</p>",
+  "key": "An object is a thing. A material is what it is made of.",
+  "options": [
+   {
+    "text": "X are small and Y are big.",
+    "mis": "MAT-15",
+    "pick": "cups and shoes are small.",
+    "why": "a chair is not small."
+   },
+   {
+    "text": "X are used indoors and Y outdoors.",
+    "mis": "MAT-15",
+    "pick": "chairs and cups are at home.",
+    "why": "glass and wood are used indoors too."
+   },
+   {
+    "text": "X are made of one material and Y of two.",
+    "mis": "MAT-15",
+    "pick": "it sounds like a sorting rule.",
+    "why": "wood, glass and rubber are materials."
+   },
+   {
+    "text": "X are objects and Y are materials.",
+    "correct": true,
+    "pick": "ask “thing, or what it is made of?”",
+    "why": "chairs are things, wood is stuff."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q4",
+  "title": "Spectacles",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p class='q-ask'>Which materials are most suitable for the frame and the lenses of a pair of spectacles?</p>",
+  "key": "Name the material, not the part.",
+  "options": [
+   {
+    "text": "Frame: spectacles. Lens: spectacles.",
+    "mis": "MAT-15",
+    "pick": "both are parts of spectacles.",
+    "why": "that names the object."
+   },
+   {
+    "text": "Frame: metal. Lens: glass.",
+    "correct": true,
+    "pick": "the lens must let light in.",
+    "why": "clear glass lets most light through."
+   },
+   {
+    "text": "Frame: frame. Lens: lens.",
+    "mis": "MAT-15",
+    "pick": "they are the part names.",
+    "why": "these are not materials."
+   },
+   {
+    "text": "Frame: glass. Lens: metal.",
+    "mis": "MAT-13",
+    "pick": "two real materials.",
+    "why": "metal lets no light through."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q5",
+  "title": "Soak it up",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p class='q-ask'>Which one needs an absorbent material?</p>",
+  "key": "Absorbent materials soak up water. Waterproof materials do not.",
+  "options": [
+   {
+    "text": "A swimming cap.",
+    "mis": "MAT-09",
+    "pick": "it is used with water.",
+    "why": "it should keep water out."
+   },
+   {
+    "text": "A mat outside the bathroom.",
+    "correct": true,
+    "pick": "wet feet step on it.",
+    "why": "it must soak up the water."
+   },
+   {
+    "text": "A shower curtain.",
+    "mis": "MAT-09",
+    "pick": "it gets wet every day.",
+    "why": "water must not pass into it."
+   },
+   {
+    "text": "A painting apron.",
+    "mis": "MAT-09",
+    "pick": "aprons are often cloth.",
+    "why": "it should keep wet paint out."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q6",
+  "title": "The tablecloth",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1",
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>Same-size pieces were soaked and wiped. J: 10 g, then 40 g. K: 90 g, then 96 g. L: 20 g, then 35 g. M: 50 g, then 50 g.</p><p class='q-ask'>Which is best for a tablecloth that must not soak up spilled soup?</p>",
+  "key": "Mass after soaking minus mass before shows the water taken in.",
+  "options": [
+   {
+    "text": "J.",
+    "mis": "MAT-09",
+    "pick": "it took in the most water.",
+    "why": "that makes it the most absorbent."
+   },
+   {
+    "text": "K.",
+    "mis": "MAT-10",
+    "pick": "90 g to 96 g looks like no change.",
+    "why": "it took in 6 g."
+   },
+   {
+    "text": "L.",
+    "mis": "MAT-08",
+    "pick": "it has the smallest mass after soaking.",
+    "why": "it took in 15 g."
+   },
+   {
+    "text": "M.",
+    "correct": true,
+    "pick": "subtract before from after.",
+    "why": "it took in 0 g."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q7",
+  "title": "Two cloths",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>Kai soaked cloth P for 1 minute and cloth Q for 10 minutes. Q took in more water.</p><p class='q-ask'>Why can he not say Q is more absorbent?</p>",
+  "key": "In a fair test, keep everything the same except what you are testing.",
+  "options": [
+   {
+    "text": "The soaking times were different.",
+    "correct": true,
+    "pick": "check what else changed.",
+    "why": "it is not a fair test."
+   },
+   {
+    "text": "The two cloths were different materials.",
+    "mis": "MAT-05",
+    "pick": "a fair test keeps things the same.",
+    "why": "the material is what he is testing."
+   },
+   {
+    "text": "The water taken in was different.",
+    "mis": "MAT-05",
+    "pick": "something differs.",
+    "why": "that is the result he measures."
+   },
+   {
+    "text": "He should compare only the masses after soaking.",
+    "mis": "MAT-08",
+    "pick": "a bigger mass seems to mean more water.",
+    "why": "dry cloths can weigh differently."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q8",
+  "title": "The baby’s cot sheet",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>The top layer must take in spills. The bottom layer must keep the mattress dry.</p><p class='q-ask'>Which is correct?</p>",
+  "key": "Take one job at a time: soak up, or keep water out.",
+  "options": [
+   {
+    "text": "Top: waterproof. Bottom: waterproof.",
+    "mis": "MAT-09",
+    "pick": "keeping dry sounds best.",
+    "why": "spills would sit on top."
+   },
+   {
+    "text": "Top: waterproof. Bottom: absorbent.",
+    "mis": "MAT-09",
+    "pick": "the two words are mixed up.",
+    "why": "it is the other way round."
+   },
+   {
+    "text": "Top: absorbent. Bottom: waterproof.",
+    "correct": true,
+    "pick": "take one job at a time.",
+    "why": "the top soaks up, the bottom blocks."
+   },
+   {
+    "text": "Top: absorbent. Bottom: absorbent.",
+    "mis": "MAT-07",
+    "pick": "two layers soak up more.",
+    "why": "water would reach the mattress."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q9",
+  "title": "The diving board",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1",
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>A diving board holds a swimmer. It bends when he jumps and does not break.</p><p class='q-ask'>Which describes its material?</p>",
+  "key": "List every property the object shows.",
+  "options": [
+   {
+    "text": "Waterproof and able to float.",
+    "mis": "MAT-02",
+    "pick": "it is at a pool.",
+    "why": "the board is not in the water."
+   },
+   {
+    "text": "Strong only, because bending means weak.",
+    "mis": "MAT-01",
+    "pick": "bending looks like giving way.",
+    "why": "it bends and still holds him."
+   },
+   {
+    "text": "Flexible only, because the load does not matter.",
+    "mis": "MAT-04",
+    "pick": "the bounce is easy to see.",
+    "why": "it must hold his weight too."
+   },
+   {
+    "text": "Strong and flexible.",
+    "correct": true,
+    "pick": "list both things it does.",
+    "why": "it holds a load and bends without breaking."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q10",
+  "title": "The hammock",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1",
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>W held 9 weights and broke when bent. X held 9 weights and bent without breaking. Y held 2 weights and bent. Z held 5 weights and bent.</p><p class='q-ask'>Which is best for a hammock?</p>",
+  "key": "Check every property the job needs.",
+  "options": [
+   {
+    "text": "W.",
+    "mis": "MAT-06",
+    "pick": "it held 9 weights.",
+    "why": "a hammock must bend."
+   },
+   {
+    "text": "X.",
+    "correct": true,
+    "pick": "check both needs.",
+    "why": "it is as strong as W and it bends."
+   },
+   {
+    "text": "Y.",
+    "mis": "MAT-04",
+    "pick": "it bends.",
+    "why": "it holds very little."
+   },
+   {
+    "text": "Z.",
+    "mis": "MAT-04",
+    "pick": "it bends and holds some weight.",
+    "why": "X holds much more and bends too."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q11",
+  "title": "Ali’s claim",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>Material N held a heavy load without breaking. Ali says, “So N is flexible too.”</p><p class='q-ask'>Which reply is best?</p>",
+  "key": "Each property needs its own test.",
+  "options": [
+   {
+    "text": "Yes. Strong materials can always bend.",
+    "mis": "MAT-03",
+    "pick": "good properties seem to go together.",
+    "why": "a floor tile does not."
+   },
+   {
+    "text": "Yes. Holding a load is the same as bending.",
+    "mis": "MAT-01",
+    "pick": "a load can push down on things.",
+    "why": "these are two tests."
+   },
+   {
+    "text": "We cannot tell yet. N must be bent to find out.",
+    "correct": true,
+    "pick": "the load test shows strength only.",
+    "why": "each property needs its own test."
+   },
+   {
+    "text": "No. A strong material can never bend.",
+    "mis": "MAT-03",
+    "pick": "the tile was strong and snapped.",
+    "why": "the cloth was strong and bent."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q12",
+  "title": "The graph",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>A bar graph shows the weights four same-size strips held before breaking: A 4, B 7, C 9, D 2.</p><p class='q-ask'>Which can be concluded?</p>",
+  "key": "A load test shows strength only.",
+  "options": [
+   {
+    "text": "C is stronger than A.",
+    "correct": true,
+    "pick": "taller bar, more weights.",
+    "why": "C held 9 and A held 4."
+   },
+   {
+    "text": "C is more flexible than A.",
+    "mis": "MAT-03",
+    "pick": "C seems better at everything.",
+    "why": "the graph shows load only."
+   },
+   {
+    "text": "A bends more easily than C.",
+    "mis": "MAT-03",
+    "pick": "A broke sooner.",
+    "why": "no strip was tested for bending."
+   },
+   {
+    "text": "D is the most flexible because it is weakest.",
+    "mis": "MAT-01",
+    "pick": "weak seems bendy.",
+    "why": "strength says nothing about bending."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q13",
+  "title": "Is Ravi right?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>E has a mass of 500 g and floats. F: 5 g, sinks. G: 50 g, floats. H: 300 g, sinks. Ravi says heavy things sink.</p><p class='q-ask'>Which two show he is wrong?</p>",
+  "key": "Floating or sinking does not depend on how heavy a thing is.",
+  "options": [
+   {
+    "text": "E and F.",
+    "correct": true,
+    "pick": "find a heavy floater and a light sinker.",
+    "why": "500 g floats and 5 g sinks."
+   },
+   {
+    "text": "E and G.",
+    "mis": "MAT-12",
+    "pick": "both float.",
+    "why": "G is light and floats, which fits his idea."
+   },
+   {
+    "text": "F and H.",
+    "mis": "MAT-12",
+    "pick": "both sink.",
+    "why": "H is heavy and sinks, which fits his idea."
+   },
+   {
+    "text": "G and H.",
+    "mis": "MAT-12",
+    "pick": "one light, one heavy.",
+    "why": "both results agree with him."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q14",
+  "title": "Which should float?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1",
+   "P3.MAT.P1"
+  ],
+  "stem": "<p class='q-ask'>Which object should be made of a material that floats?</p>",
+  "key": "Ask which object must stay on the water.",
+  "options": [
+   {
+    "text": "A boat anchor.",
+    "mis": "MAT-02",
+    "pick": "it is used with boats.",
+    "why": "it must sink to hold the boat."
+   },
+   {
+    "text": "A paperweight.",
+    "mis": "MAT-02",
+    "pick": "it sits on top of paper.",
+    "why": "floating is never part of its job."
+   },
+   {
+    "text": "A swimming kickboard.",
+    "correct": true,
+    "pick": "what must stay on the water?",
+    "why": "it holds the swimmer’s arms up."
+   },
+   {
+    "text": "A ring to pick up from the pool floor.",
+    "mis": "MAT-02",
+    "pick": "it is a pool toy.",
+    "why": "it must sink."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q15",
+  "title": "Checking the block",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>A block floats. Jia Hui says, “So it is waterproof.”</p><p class='q-ask'>How can she check?</p>",
+  "key": "Weigh dry, soak, wipe and weigh again.",
+  "options": [
+   {
+    "text": "Push it under and see if it comes up.",
+    "mis": "MAT-03",
+    "pick": "coming up seems to keep water out.",
+    "why": "that tests floating again."
+   },
+   {
+    "text": "Weigh it dry, soak it, wipe it and weigh it again.",
+    "correct": true,
+    "pick": "waterproof has its own test.",
+    "why": "no gain in mass means no water taken in."
+   },
+   {
+    "text": "Weigh it once after soaking.",
+    "mis": "MAT-08",
+    "pick": "the mass seems to tell.",
+    "why": "she needs the mass before too."
+   },
+   {
+    "text": "Drop it in again and watch it float.",
+    "mis": "MAT-03",
+    "pick": "repeating feels careful.",
+    "why": "floating cannot show waterproofness."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q16",
+  "title": "Red and blue",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>A red block and a blue block both sink.</p><p class='q-ask'>How can Kai show they are different materials?</p>",
+  "key": "One different test result shows two materials are different.",
+  "options": [
+   {
+    "text": "Drop them into deeper water.",
+    "mis": "MAT-14",
+    "pick": "a harder test might help.",
+    "why": "both will still sink."
+   },
+   {
+    "text": "Drop a smaller piece of each.",
+    "mis": "MAT-12",
+    "pick": "small pieces might float.",
+    "why": "size does not change it."
+   },
+   {
+    "text": "He cannot. Things that sink are one material.",
+    "mis": "MAT-14",
+    "pick": "same result, same stuff.",
+    "why": "glass and metal both sink."
+   },
+   {
+    "text": "Test another property, such as bending a strip of each.",
+    "correct": true,
+    "pick": "look for a different result.",
+    "why": "one different result shows they differ."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q17",
+  "title": "Film time",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1",
+   "P3.MAT.P1"
+  ],
+  "stem": "<p class='q-ask'>Which needs a material that lets no light through?</p>",
+  "key": "To make a room dark, use a material that lets no light through.",
+  "options": [
+   {
+    "text": "A magnifying glass lens.",
+    "mis": "MAT-11",
+    "pick": "it is used with light.",
+    "why": "we must see through it."
+   },
+   {
+    "text": "A fish tank wall.",
+    "mis": "MAT-11",
+    "pick": "it holds water in.",
+    "why": "we must see the fish."
+   },
+   {
+    "text": "A curtain for a film room.",
+    "correct": true,
+    "pick": "the room must be dark.",
+    "why": "it blocks the light from outside."
+   },
+   {
+    "text": "A car’s front window.",
+    "mis": "MAT-11",
+    "pick": "the sun shines on it.",
+    "why": "the driver must see clearly."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q18",
+  "title": "The light sensor",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1",
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>A sensor behind each sheet reads: E 0, F 90, G 15, H 185 units. A bigger number means more light.</p><p class='q-ask'>Which sheet is best for the front of a photo frame?</p>",
+  "key": "To see clearly, a material must let most light through.",
+  "options": [
+   {
+    "text": "E.",
+    "mis": "MAT-11",
+    "pick": "zero seems perfect.",
+    "why": "the photo would be hidden."
+   },
+   {
+    "text": "F.",
+    "mis": "MAT-11",
+    "pick": "it is a middle number.",
+    "why": "H lets much more light through."
+   },
+   {
+    "text": "G.",
+    "mis": "MAT-11",
+    "pick": "a low number seems to protect.",
+    "why": "the photo would be very dim."
+   },
+   {
+    "text": "H.",
+    "correct": true,
+    "pick": "a photo must be seen clearly.",
+    "why": "H let the most light through."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q19",
+  "title": "The dark screen",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.P1"
+  ],
+  "stem": "<p>The screen behind a sheet is dark. Ravi says the sheet must be wood.</p><p class='q-ask'>Which reply is best?</p>",
+  "key": "The same test result does not prove the same material.",
+  "options": [
+   {
+    "text": "It may not be. Metal lets no light through too.",
+    "correct": true,
+    "pick": "think of another material.",
+    "why": "one result can fit many materials."
+   },
+   {
+    "text": "He is right. Only wood blocks all light.",
+    "mis": "MAT-11",
+    "pick": "the box was wood.",
+    "why": "metal blocks light too."
+   },
+   {
+    "text": "He is right. A dark screen proves it is wood.",
+    "mis": "MAT-14",
+    "pick": "same result as the wooden board.",
+    "why": "a same result is not proof."
+   },
+   {
+    "text": "He is wrong. It must be clear glass.",
+    "mis": "MAT-11",
+    "pick": "the words get mixed up.",
+    "why": "clear glass gives a bright screen."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q20",
+  "title": "Swimming goggles",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1",
+   "P3.MAT.P1"
+  ],
+  "stem": "<p class='q-ask'>Which is best for the lenses of swimming goggles?</p>",
+  "key": "Goggles must keep water out and let you see clearly.",
+  "options": [
+   {
+    "text": "Frosted plastic.",
+    "mis": "MAT-11",
+    "pick": "it keeps water out.",
+    "why": "the swimmer could not see clearly."
+   },
+   {
+    "text": "Clear plastic.",
+    "correct": true,
+    "pick": "list both needs.",
+    "why": "it is waterproof and lets most light through."
+   },
+   {
+    "text": "Rubber.",
+    "mis": "MAT-04",
+    "pick": "it is waterproof.",
+    "why": "he could not see clearly through it."
+   },
+   {
+    "text": "Cotton fabric.",
+    "mis": "MAT-09",
+    "pick": "it is soft on the face.",
+    "why": "it soaks up water and blocks the view."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q21",
+  "title": "The watch strap",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>A strap must be strong, flexible and waterproof. J: strong, flexible. K: strong, flexible, waterproof. L: strong, waterproof. M: flexible, waterproof.</p><p class='q-ask'>Which is best?</p>",
+  "key": "Check every property the job needs.",
+  "options": [
+   {
+    "text": "J.",
+    "mis": "MAT-07",
+    "pick": "it is strong and bends.",
+    "why": "it soaks up water."
+   },
+   {
+    "text": "K.",
+    "correct": true,
+    "pick": "check all three.",
+    "why": "it has every property needed."
+   },
+   {
+    "text": "L.",
+    "mis": "MAT-06",
+    "pick": "it is strong and keeps water out.",
+    "why": "a strap must bend."
+   },
+   {
+    "text": "M.",
+    "mis": "MAT-04",
+    "pick": "it bends and keeps water out.",
+    "why": "it may break when pulled."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q22",
+  "title": "The bucket",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>A bucket is used to carry water.</p><p class='q-ask'>Which list has the properties its material needs?</p>",
+  "key": "Think about what the job does to the material.",
+  "options": [
+   {
+    "text": "Strong and waterproof.",
+    "correct": true,
+    "pick": "think what carrying water does.",
+    "why": "it holds a load and takes in no water."
+   },
+   {
+    "text": "Strong only.",
+    "mis": "MAT-04",
+    "pick": "water is heavy.",
+    "why": "water must not soak in."
+   },
+   {
+    "text": "Waterproof and lets most light through.",
+    "mis": "MAT-02",
+    "pick": "it is nice to see the water.",
+    "why": "the job does not need light."
+   },
+   {
+    "text": "Strong and absorbent.",
+    "mis": "MAT-09",
+    "pick": "absorbing seems like holding.",
+    "why": "it would soak up the water."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q23",
+  "title": "The torch",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>A torch has a case to hold and a front cover that lets light out.</p><p class='q-ask'>Which is most suitable?</p>",
+  "key": "Take one part at a time.",
+  "options": [
+   {
+    "text": "Case: clear plastic. Cover: metal.",
+    "mis": "MAT-11",
+    "pick": "the two parts are swapped.",
+    "why": "no light gets out."
+   },
+   {
+    "text": "Case: metal. Cover: fabric.",
+    "mis": "MAT-02",
+    "pick": "fabric protects the front.",
+    "why": "most of the light is blocked."
+   },
+   {
+    "text": "Case: metal. Cover: wood.",
+    "mis": "MAT-11",
+    "pick": "both are strong.",
+    "why": "wood lets no light through."
+   },
+   {
+    "text": "Case: metal. Cover: clear plastic.",
+    "correct": true,
+    "pick": "take one part at a time.",
+    "why": "the case is strong and the cover lets light out."
+   }
+  ]
+ },
+ {
+  "id": "P3-materials-comic.q24",
+  "title": "The bicycle cover",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P3.MAT.C1"
+  ],
+  "stem": "<p>Ben made a rain cover for his bicycle from cotton cloth because it is flexible.</p><p class='q-ask'>What did he forget to check?</p>",
+  "key": "A rain cover must be waterproof.",
+  "options": [
+   {
+    "text": "Whether it floats.",
+    "mis": "MAT-02",
+    "pick": "rain is water.",
+    "why": "the cover never floats on anything."
+   },
+   {
+    "text": "Whether it lets light through.",
+    "mis": "MAT-02",
+    "pick": "covers can be seen through.",
+    "why": "the job does not need it."
+   },
+   {
+    "text": "Whether it is waterproof.",
+    "correct": true,
+    "pick": "what does rain do?",
+    "why": "cotton soaks up water, so the bicycle gets wet."
+   },
+   {
+    "text": "Nothing. Flexible is enough.",
+    "mis": "MAT-04",
+    "pick": "it wraps around well.",
+    "why": "one property is not the whole job."
+   }
+  ]
+ }
+]

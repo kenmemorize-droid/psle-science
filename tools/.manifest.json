@@ -1,6 +1,6 @@
 {
  "01-diversity/P3-materials-strong-vs-flexible.html": "5d58e37344b5bdcb6b89b146facb10bb4e64a064708b5f0442ad4251c228bb91",
- "index.html": "44f5e0fe5821f8700446e232818407e860fa2148359ace2874a351989bf9f7f7",
+ "index.html": "d192759911d5806f47db11df919e7ae54d44b99bf9b9eaf0116ed6c3c76fe89a",
  "assets/_theme.css": "9dbdd8cd5f443a3838d3e70b550b3481a8a06d29bce41e1811c41159206dc79a",
  "01-diversity/P3-materials-match-part-to-property.html": "86ffd49f603d0bbdf90c59a6f694677d35406b02b123563723b7bb94cb2b3172",
  "01-diversity/P3-materials-waterproof-vs-absorbent.html": "0068f5546b719bd3d5944e08efeb54ad1c813ff0e4560568e27457fc38e7b59c",
@@ -14,7 +14,7 @@
  "05-energy/P4-heat.html": "a8c4e0f366c3deef527a88e210a26a0d2e589a0df495d8712608085c0d6498f7",
  "03-systems/P4-plant-parts.html": "fbb3bb7f1108a20587b90ac94f9c983ba97178223c8d5b49b59ace4049aed21e",
  "03-systems/P4-digestive-system.html": "c4c0d203fd82addaa0da5deae4277ad088d6bf6cf34682c075e8b9b97976e66d",
- "01-diversity/P3-materials.html": "6e44b7c14a1fe8efdabee50d644fd2d4e363de425ca5c388f4780d66458a0280",
+ "01-diversity/P3-materials.html": "974357198c9a20ee7c4f0e41b79dbf3c44862f05de00893c05fa58cdca5cca9c",
  "04-interactions/P3-magnets.html": "2791758fe56fef624cb7c8f3f3e16a767af28932f46af9c7fbd83ddd37077e1f",
  "01-diversity/P3-living-things.html": "aebe1515ef5ed46997482d675ab0618f683bdea8269139d47aabb1d5c968641e",
  "02-cycles/P3-life-cycles.html": "0323886c68ddcfe5183b2060e9df9d7904f37aea187ea78f1f94399bd7f092ba",
@@ -24,7 +24,7 @@
  "04-interactions/P3-magnets-floating-globe.html": "c419b71a2e92103b8b41751cd91e47aad97d895b3da0cc8f731670738d6add5b",
  "02-cycles/P3-life-cycles-reading-stage-graph.html": "16e7dbb157af90d3ad27494da94ca8fc5020c70f0189ffdb27edb7054d848d6c",
  "04-interactions/P3-magnets-which-statements-are-true.html": "b29151b2ad71a322864a5ab723ab8166cf9c21be637511d460cc653d28a6c1df",
- "01-diversity/P3-materials-float-sink-same-material.html": "338f9dd19d1c290b9c4d5b68ccf0e1f58923481aa455ce79ec6585ad8037ccb1",
+ "01-diversity/P3-materials-float-sink-same-material.html": "37e23b0d3754cb8849ec7e71ef992ea5c4c827e05f069a6f5e32c0cc33dc1ca6",
  "04-interactions/P3-magnets-chain-side-and-corner.html": "7aa4810960c71c28f9d55e882fc835d9128691e219f04c7251f1be228af2bee4",
  "04-interactions/P3-magnets-rings-on-a-stand.html": "a436efafebe80118c842d77097ef8b1982308fda7a367e2b630f8acd0c1f64d7",
  "04-interactions/P3-magnets-stroke-poles.html": "3293905c38f4f9aa73617f32a18cc1c8f8be8a333a008001171657f643f204d6",
@@ -37,5 +37,6 @@
  "05-energy/P4-heat-first-look.html": "d145792ab6ee64025e69ecb717feb6d8ba24069f3626e336b38d6e5c175f6220",
  "03-systems/P4-plant-parts-first-look.html": "64158bb187190928938989beae7fc5b848f05b334fec633fbf0ce290f7cee3c5",
  "03-systems/P4-digestive-system-first-look.html": "187d4eba108c38d403885f468f93ddc88d69bd00c488de930d97433d5ff4427e",
- "05-energy/P4-heat-comic.html": "69a3ed6e14f1e821736b493416a7f8bcb0731445d6e2733db4a09865ee07fdfe"
+ "05-energy/P4-heat-comic.html": "69a3ed6e14f1e821736b493416a7f8bcb0731445d6e2733db4a09865ee07fdfe",
+ "01-diversity/P3-materials-comic.html": "6a3d9780cd61f9e40f1a8df265a2cf1c2f2a31cefa3400d40d49edccd98a9fd0"
 }
