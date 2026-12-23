@@ -1,0 +1,19 @@
+{
+  "id": "P4-digestive-system-first-look",
+  "type": "focus",
+  "theme": "systems",
+  "topic": "DIG",
+  "level": "P4",
+  "title": "Digestive system: a first look",
+  "purpose": "Look inside the body at five systems, name the five digestive parts, chew and swallow, squeeze a stomach, send food into the blood, solve four food cases, then race the sprint.",
+  "lo": [
+    "P4.DIG.C1",
+    "P4.DIG.C2"
+  ],
+  "fixes": "First look at the Digestive system: the five body systems and their jobs, the five digestive parts in order, and what each part does to food.",
+  "origin": "base",
+  "built": "2026-12-23",
+  "order": 0,
+  "uses": [],
+  "allowTerms": []
+}

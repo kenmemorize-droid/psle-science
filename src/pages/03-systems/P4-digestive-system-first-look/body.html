@@ -1,0 +1,196 @@
+<nav class="scene-nav" aria-label="Scenes" id="sceneNav"></nav>
+
+<section class="card scene" id="s1" data-title="Five body systems">
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the human systems in the body and state their functions (digestive, respiratory, circulatory, skeletal and muscular).</p>
+    <p class="eyebrow">Scene 1 · Observe</p>
+    <h2>Look inside your body</h2>
+    <p class="lead">A <b>system</b> is a group of parts that work together. Your body has many systems. Here are five.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="bsTabs" role="group" aria-label="Body systems"></div>
+  <div id="bsA">
+  <p class="instr">Tap each system to look inside.</p>
+  <div class="mys-grid">
+    <div class="viewer art body"><svg id="bsSvg" viewBox="0 0 300 440" role="img" aria-label="A child standing. The chosen body system is shown inside the body"></svg></div>
+    <div>
+      <div class="ctl" id="bsBtns" role="group" aria-label="Systems"></div>
+      <div class="box" id="bsInfo" aria-live="polite"></div>
+      <p class="stage-msg" id="bsMsg" aria-live="polite"></p>
+    </div>
+  </div>
+  </div>
+  <div id="bsB" hidden>
+  <p class="instr">Read the job. Tap the system that does it.</p>
+  <p class="stage-msg" id="wjAsk"></p>
+  <div class="tiles" id="wjBtns" role="group" aria-label="Systems"></div>
+  <div id="wjMsg" aria-live="polite"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> Each system has its own job. The <b>digestive system</b> breaks down food. The <b>circulatory system</b> carries the digested food to all parts of the body.</div>
+  <h3>Check</h3>
+  <div id="qs1"></div>
+</section>
+<section class="card scene" id="s2" data-title="Five parts" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 2 · Name and order</p>
+    <h2>Five parts of the digestive system</h2>
+    <p class="lead">Food goes through <b>five parts</b>, one after another.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="fdTabs" role="group" aria-label="Digestive parts"></div>
+  <div class="mys-grid">
+    <div class="viewer art body"><svg id="fdSvg" viewBox="-40 0 440 440" role="group" aria-label="The upper body cut open to show the mouth, gullet, stomach and intestines"></svg></div>
+    <div>
+      <p class="instr" id="fdAsk"></p>
+      <div id="fdPanel" aria-live="polite"></div>
+      <div id="fdMsg" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="key"><b>Key idea.</b> Mouth → gullet → stomach → small intestine → large intestine. Food always goes in this order.</div>
+  <h3>Check</h3>
+  <div id="qs2"></div>
+</section>
+<section class="card scene" id="s3" data-title="Mouth and gullet" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 3 · Try it</p>
+    <h2>Chew, then swallow</h2>
+    <p class="lead">The <b>mouth</b> gets the food ready. The <b>gullet</b> pushes it down.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="mgTabs" role="group" aria-label="Mouth and gullet"></div>
+  <div id="mgA">
+  <p class="instr">Press Chew four times. Watch the food.</p>
+  <div class="viewer art"><svg id="chSvg" viewBox="0 0 400 260" role="img" aria-label="Side view of a mouth, cut open to show teeth, tongue and food"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="chGo">Chew ▶</button><button type="button" class="btn" id="chReset">Start again</button></div>
+  <p class="stage-msg" id="chMsg" aria-live="polite"></p>
+  </div>
+  <div id="mgB" hidden>
+  <p class="setup">First, watch a child swallow while sitting up.</p>
+  <div class="ctl"><button type="button" class="btn primary" id="swSit">Swallow sitting up ▶</button></div>
+  <div class="viewer art"><svg id="swSvg" viewBox="0 0 400 260" role="img" aria-label="Food moving along the gullet, with a close-up of the gullet squeezing"></svg></div>
+  <p class="instr sp-top">Now the child lies down. Will the food still reach the stomach? Guess, then test.</p>
+  <div class="ctl" id="swPick" role="group" aria-label="Your guess"><button type="button" class="chip-btn" data-g="yes">Yes</button><button type="button" class="chip-btn" data-g="no">No</button></div>
+  <div class="ctl"><button type="button" class="btn primary" id="swGo">Swallow lying down ▶</button><button type="button" class="btn" id="swLie">Start again</button></div>
+  <div id="swMsg" class="stage-msg" aria-live="polite"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> <b>Mouth:</b> teeth cut and grind food into small pieces. Saliva starts to digest it. <b>Gullet:</b> its muscles push the food to the stomach. No digestion happens there.</div>
+  <h3>Check</h3>
+  <div id="qs3"></div>
+</section>
+<section class="card scene" id="s4" data-title="Stomach" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 4 · Try it · Fair test</p>
+    <h2>Squeeze and mix</h2>
+    <p class="lead">The <b>stomach</b> has strong muscles and <b>digestive juice</b>.</p>
+    <p class="instr">Do both tabs.</p>
+  </div>
+  <div class="lab-tabs" id="scTabs" role="group" aria-label="Stomach"></div>
+  <div id="scA">
+  <p class="instr">Press Next hour three times. Watch the food change.</p>
+  <div class="viewer art"><svg id="scSvg" viewBox="0 0 400 270" role="img" aria-label="A stomach cut open to show the food inside"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="scGo">Next hour ▶</button><button type="button" class="btn" id="scReset">Start again</button></div>
+  <p class="stage-msg" id="scMsg" aria-live="polite"></p>
+  </div>
+  <div id="scB" hidden>
+  <p class="setup">Each bag is a <b>model</b> of a stomach.</p>
+  <p class="instr">Squeeze bag B only. What happens to the biscuits?</p>
+  <div class="viewer art"><svg id="bgSvg" viewBox="0 0 400 250" role="img" aria-label="Two zip bags, each with a biscuit in water"></svg></div>
+  <div class="ctl"><button type="button" class="btn primary" id="bgGo">Squeeze B for 1 minute ▶</button><button type="button" class="btn" id="bgReset">Start again</button></div>
+  <div class="bench-log" id="bgLog"></div>
+  <div id="bgAsk" aria-live="polite"></div>
+  </div>
+  <div class="key"><b>Key idea.</b> The stomach <b>squeezes and mixes</b> food with digestive juice. Food becomes a thick liquid, but it is only <b>partly digested</b>.</div>
+  <h3>Check</h3>
+  <div id="qs4"></div>
+</section>
+<section class="card scene" id="s5" data-title="Small intestine" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 5 · Predict, then test</p>
+    <h2>Into the blood</h2>
+    <p class="lead">In the <b>small intestine</b>, digestion is <b>finished</b>. Blood flows just outside its wall.</p>
+    <p class="instr">Pick a food. Guess. Then test it. Try all three.</p>
+  </div>
+  <div class="ctl" id="siItems" role="group" aria-label="Foods"></div>
+  <div class="viewer art"><svg id="siSvg" viewBox="0 0 400 280" role="img" aria-label="Close-up of the inside of the small intestine, with its wall and blood below"></svg></div>
+  <p class="stage-msg" id="siAsk"></p>
+  <div class="ctl" id="siYN" role="group" aria-label="Your guess"></div>
+  <div class="ctl"><button type="button" class="btn primary" id="siGo">Test it ▶</button></div>
+  <div id="siMsg" aria-live="polite"></div>
+  <div class="key"><b>Key idea.</b> The small intestine does <b>two</b> jobs. It <b>finishes digestion</b>. Then the <b>digested food passes through its wall into the blood</b>.</div>
+  <h3>Check</h3>
+  <div id="qs5"></div>
+</section>
+<section class="card scene" id="s6" data-title="Large intestine" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 6 · Try it</p>
+    <h2>Take back the water</h2>
+    <p class="lead">Food that cannot be digested goes to the <b>large intestine</b>. It still has a lot of water in it.</p>
+    <p class="instr">Try all three. Look at what comes out at the end.</p>
+  </div>
+  <div class="ctl" id="liBtns" role="group" aria-label="How much water is taken in"></div>
+  <div class="viewer art"><svg id="liSvg" viewBox="0 0 400 290" role="img" aria-label="The large intestine cut open, with undigested food moving through and water going out through the wall"></svg></div>
+  <p class="stage-msg" id="liMsg" aria-live="polite"></p>
+  <div class="key"><b>Key idea.</b> The large intestine <b>takes in water</b> from <b>undigested food</b>. What is left is <b>faeces</b>. No digestion happens here.</div>
+  <h3>Check</h3>
+  <div id="qs6"></div>
+</section>
+<section class="card scene" id="s7" data-title="Food detectives" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Scene 7 · Mystery case</p>
+    <h2>Food detectives</h2>
+    <p class="lead">Four children. Which part is not doing its job well?</p>
+    <p class="instr">Pick a case. Check all four places. Then choose the part.</p>
+  </div>
+  <div class="case-specs four" id="mysCases" role="group" aria-label="Cases"></div>
+  <div class="mys-grid">
+    <div class="viewer art body"><svg id="mysSvg" viewBox="0 0 400 440" role="img" aria-label="The upper body cut open, with close-ups of the places checked"></svg></div>
+    <div>
+      <p class="setup" id="mysStory"></p>
+      <div class="ctl" id="mysChecks" role="group" aria-label="Check a place"></div>
+      <ul class="ev" id="mysClues"></ul>
+    </div>
+  </div>
+  <h4 class="mini mys-h">Which part?</h4>
+  <div class="mys-cands two" id="mysCands" role="group" aria-label="Parts"></div>
+  <div id="mysMsg" aria-live="polite"></div>
+  <div class="case-score" id="mysScore"></div>
+  <div class="key"><b>Key idea.</b> Follow the food in order. The <b>first</b> thing that goes wrong shows which part has the problem.</div>
+  <h3>Check</h3>
+  <div id="qs7"></div>
+</section>
+<section class="card scene" id="s8" data-title="Finale: food sprint" hidden>
+  <div class="panel-head">
+    <p class="lo-line"><span>Syllabus</span>Identify the human systems in the body and state their functions (digestive, respiratory, circulatory, skeletal and muscular).</p><p class="lo-line"><span>Syllabus</span>Identify the parts in the human digestive system (mouth, gullet, stomach, small intestine and large intestine) and describe their functions.</p>
+    <p class="eyebrow">Finale · 45 seconds · 3 lives</p>
+    <h2>Food sprint</h2>
+    <p class="instr" id="spInstr">Pick a level. Tap the right answer before time runs out.</p>
+  </div>
+  <div class="sp-modes" id="spModes" role="group" aria-label="Level"></div>
+  <div class="sp-hud" id="spHud"></div>
+  <div class="sp-stage" id="spStage" aria-live="polite"></div>
+  <div class="sp-answers" id="spAnswers" role="group" aria-label="Answers"></div>
+
+  <h3>What you learnt</h3>
+  <div class="recap-grid five">
+    <div class="v-col"><h5>1 · Mouth</h5><ul><li>Teeth <b>cut and grind</b> food</li><li>Saliva <b>starts</b> digestion</li></ul></div>
+    <div class="v-col"><h5>2 · Gullet</h5><ul><li>Muscles <b>push</b> food to the stomach</li><li><b>No</b> digestion</li></ul></div>
+    <div class="v-col"><h5>3 · Stomach</h5><ul><li>Squeezes and <b>mixes</b> food with digestive juice</li><li>Food is <b>partly</b> digested</li></ul></div>
+    <div class="v-col"><h5>4 · Small intestine</h5><ul><li><b>Finishes</b> digestion</li><li>Digested food passes <b>into the blood</b></li></ul></div>
+    <div class="v-col"><h5>5 · Large intestine</h5><ul><li>Takes in <b>water</b> from undigested food</li><li>What is left is <b>faeces</b></li></ul></div>
+    <div class="v-col"><h5>Five systems</h5><ul><li><b>Digestive:</b> breaks down food</li><li><b>Respiratory:</b> takes in oxygen, removes carbon dioxide</li><li><b>Circulatory:</b> carries things around the body</li><li><b>Skeletal:</b> supports, shapes, protects</li><li><b>Muscular:</b> moves the body, with the bones</li></ul></div>
+  </div>
+  <div id="recapScore" class="box" aria-live="polite"></div>
+  <div class="actions"><a class="btn primary" href="../index.html#recap">Open recap</a></div>
+</section>
+
+<div class="scene-foot" id="sceneFoot">
+  <button type="button" class="btn" id="prevScene">← Back</button>
+  <span class="scene-count" id="sceneCount"></span>
+  <button type="button" class="btn primary" id="nextScene">Next →</button>
+</div>

@@ -1,0 +1,749 @@
+[
+ {
+  "id": "P4-digestive-system-first-look.q1",
+  "title": "Noodles for the race",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C1"
+  ],
+  "stem": "<p>Ali ate noodles for lunch. Now he is running a race. His legs need the digested food.</p><p class='q-ask'>Which system carries the digested food to his legs?</p>",
+  "key": "Blood carries digested food to every part of the body.",
+  "options": [
+   {
+    "text": "Digestive system",
+    "mis": "DIG-07",
+    "pick": "It deals with food.",
+    "why": "It breaks down the noodles. It does not carry them to the legs."
+   },
+   {
+    "text": "Muscular system",
+    "mis": "DIG-07",
+    "pick": "His leg muscles are working hard.",
+    "why": "Muscles move his legs. They do not carry food around."
+   },
+   {
+    "text": "Circulatory system",
+    "correct": true,
+    "pick": "Think: which system reaches every part of the body?",
+    "why": "The heart pumps blood, and the blood carries digested food to his legs."
+   },
+   {
+    "text": "Respiratory system",
+    "mis": "DIG-07",
+    "pick": "He breathes fast when he runs.",
+    "why": "It takes in oxygen and removes carbon dioxide. It does not carry food."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q2",
+  "title": "What does it do?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C1"
+  ],
+  "stem": "<p>The picture shows one system in the body.</p><p class='q-ask'>What is the job of this system?</p>",
+  "key": "Nose, windpipe and lungs make up the respiratory system.",
+  "options": [
+   {
+    "text": "It takes in oxygen and removes carbon dioxide.",
+    "correct": true,
+    "pick": "See the windpipe and two lungs. Air goes there.",
+    "why": "The windpipe and lungs are parts of the respiratory system."
+   },
+   {
+    "text": "It breaks down food.",
+    "mis": "DIG-08",
+    "pick": "The tube looks like the gullet.",
+    "why": "This tube is the windpipe and it leads to the lungs. No stomach is shown."
+   },
+   {
+    "text": "It carries blood to all parts of the body.",
+    "mis": "DIG-08",
+    "pick": "It is in the chest, near the heart.",
+    "why": "No heart or blood vessels are shown. These are the lungs."
+   },
+   {
+    "text": "It gives the body its shape.",
+    "mis": "DIG-07",
+    "pick": "It is inside the chest, like the bones.",
+    "why": "Bones give the body its shape. These are the lungs."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 220 190\" role=\"img\" aria-label=\"A child's upper body with a windpipe and two lungs shown\" style=\"max-width:280px\"><defs><linearGradient id=\"q2dgBg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E4F2F7\"/><stop offset=\"1\" stop-color=\"#F7FBFC\"/></linearGradient><linearGradient id=\"q2dgSkin\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0.25\"><stop offset=\"0\" stop-color=\"#F8D9BD\"/><stop offset=\"0.5\" stop-color=\"#F3CBA8\"/><stop offset=\"1\" stop-color=\"#E3AE86\"/></linearGradient><linearGradient id=\"q2dgShort\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0.6\"><stop offset=\"0\" stop-color=\"#5B8DEF\"/><stop offset=\"1\" stop-color=\"#2F5FC4\"/></linearGradient><linearGradient id=\"q2dgHair\" x1=\"0\" y1=\"0\" x2=\"0.5\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4A342B\"/><stop offset=\"1\" stop-color=\"#241814\"/></linearGradient><linearGradient id=\"q2dgLung\" x1=\"0\" y1=\"0\" x2=\"0.6\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F7B9B5\"/><stop offset=\"0.6\" stop-color=\"#E58C8B\"/><stop offset=\"1\" stop-color=\"#C96A6E\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"220\" height=\"190\" rx=\"0\" fill=\"url(#q2dgBg)\"/><g transform=\"translate(-85 -20) scale(1.3)\"><g transform=\"translate(150 6)\"><g opacity=\".42\"><g transform=\"scale(1 1)\"><path d=\"M78 240L82.5 260M75 242L77.5 265M71.5 242L72 264M68.5 241L67 259M66 234L59.5 246L60 250\" fill=\"none\" stroke=\"#B98560\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M78 240L82.5 260M75 242L77.5 265M71.5 242L72 264M68.5 241L67 259M66 234L59.5 246L60 250\" fill=\"none\" stroke=\"#E8B690\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"scale(-1 1)\"><path d=\"M78 240L82.5 260M75 242L77.5 265M71.5 242L72 264M68.5 241L67 259M66 234L59.5 246L60 250\" fill=\"none\" stroke=\"#B98560\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M78 240L82.5 260M75 242L77.5 265M71.5 242L72 264M68.5 241L67 259M66 234L59.5 246L60 250\" fill=\"none\" stroke=\"#F6D3B4\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M10 76L9.9 78.3L9.8 81.6L9.7 85.4L10 89.1L11 92L12.7 94.1L14.9 95.9L17.6 97.3L20.6 98.7L24 100L28 101.2L32.7 102.1L37.6 103L42.2 104.2L46 106L48.8 108.4L51.1 111.1L52.9 114.3L54.5 117.9L56 122L57.3 126.8L58.4 132.1L59.2 137.9L60.1 144L61 150L62 156.1L62.9 162.5L63.9 169L64.9 175.5L66 182L67.3 188.6L68.7 195.5L70.2 202.2L71.6 208.5L73 214L74.3 218.6L75.7 222.5L77 226L78.1 229.1L79 232L79.6 234.7L80.1 237.2L80.3 239.4L80.3 241.3L80 243L79.3 244.5L78.2 245.9L76.8 246.9L75.4 247.7L74 248L72.6 247.9L71.1 247.4L69.6 246.6L68.2 245.5L67 244L66.2 242.2L65.7 240.2L65.3 237.8L64.8 235L64 232L62.9 228.6L61.5 225L60 221L58.5 216.6L57 212L55.6 206.9L54.2 201.3L52.7 195.4L51.3 189.6L50 184L48.7 178.5L47.5 173.1L46.3 167.7L45.1 162.7L44 158L42.9 153.2L41.8 148.1L40.7 143.6L39.8 140.7L39 140L38.4 142.4L37.9 147.3L37.6 153.6L37.3 160.2L37 166L36.6 170.9L36.2 175.6L35.9 180.2L35.8 185L36 190L36.7 195.3L37.7 200.8L38.9 206.5L40.1 212.2L41 218L41.7 223.7L42.3 229.4L42.7 235.2L43 241.3L43 248L42.8 255.5L42.3 263.6L41.7 272L40.9 280.2L40 288L38.9 295.3L37.5 302.3L36 309.1L34.8 315.7L34 322L33.9 327.8L34.2 333L34.8 338.1L35.1 343.6L35 350L34.1 357.9L32.7 367L31.2 376.4L29.8 385L29 392L28.8 396.9L29.1 400.5L29.6 403.2L30.3 405.5L31 408L32.1 410.6L33.6 413L35.1 415.3L36 417.3L36 419L34.7 420.5L32.4 421.9L29.5 423L26.6 423.7L24 424L21.5 423.9L19 423.6L16.5 422.8L14.4 421.3L13 419L12.5 415.8L12.7 411.9L13.3 407.3L13.9 402L14 396L13.6 389L12.9 380.9L12.1 372.4L11.4 363.9L11 356L11 348.8L11.4 342.1L11.8 335.5L12.1 328.8L12 322L11.6 315L10.9 307.9L10.1 300.8L9.1 293.5L8 286L6.7 277.6L5.1 268.4L3.4 259.3L2 251.5L1 246L-1 246L-2 251.5L-3.4 259.3L-5.1 268.4L-6.7 277.6L-8 286L-9.1 293.5L-10.1 300.8L-10.9 307.9L-11.6 315L-12 322L-12.1 328.8L-11.8 335.5L-11.4 342.1L-11 348.8L-11 356L-11.4 363.9L-12.1 372.4L-12.9 380.9L-13.6 389L-14 396L-13.9 402L-13.3 407.3L-12.7 411.9L-12.5 415.8L-13 419L-14.4 421.3L-16.5 422.8L-19 423.6L-21.5 423.9L-24 424L-26.6 423.7L-29.5 423L-32.4 421.9L-34.7 420.5L-36 419L-36 417.3L-35.1 415.3L-33.6 413L-32.1 410.6L-31 408L-30.3 405.5L-29.6 403.2L-29.1 400.5L-28.8 396.9L-29 392L-29.8 385L-31.2 376.4L-32.7 367L-34.1 357.9L-35 350L-35.1 343.6L-34.8 338.1L-34.2 333L-33.9 327.8L-34 322L-34.8 315.7L-36 309.1L-37.5 302.3L-38.9 295.3L-40 288L-40.9 280.2L-41.7 272L-42.3 263.6L-42.8 255.5L-43 248L-43 241.3L-42.7 235.2L-42.3 229.4L-41.7 223.7L-41 218L-40.1 212.2L-38.9 206.5L-37.7 200.8L-36.7 195.3L-36 190L-35.8 185L-35.9 180.2L-36.2 175.6L-36.6 170.9L-37 166L-37.3 160.2L-37.6 153.6L-37.9 147.3L-38.4 142.4L-39 140L-39.8 140.7L-40.7 143.6L-41.8 148.1L-42.9 153.2L-44 158L-45.1 162.7L-46.3 167.7L-47.5 173.1L-48.7 178.5L-50 184L-51.3 189.6L-52.7 195.4L-54.2 201.3L-55.6 206.9L-57 212L-58.5 216.6L-60 221L-61.5 225L-62.9 228.6L-64 232L-64.8 235L-65.3 237.8L-65.7 240.2L-66.2 242.2L-67 244L-68.2 245.5L-69.6 246.6L-71.1 247.4L-72.6 247.9L-74 248L-75.4 247.7L-76.8 246.9L-78.2 245.9L-79.3 244.5L-80 243L-80.3 241.3L-80.3 239.4L-80.1 237.2L-79.6 234.7L-79 232L-78.1 229.1L-77 226L-75.7 222.5L-74.3 218.6L-73 214L-71.6 208.5L-70.2 202.2L-68.7 195.5L-67.3 188.6L-66 182L-64.9 175.5L-63.9 169L-62.9 162.5L-62 156.1L-61 150L-60.1 144L-59.2 137.9L-58.4 132.1L-57.3 126.8L-56 122L-54.5 117.9L-52.9 114.3L-51.1 111.1L-48.8 108.4L-46 106L-42.2 104.2L-37.6 103L-32.7 102.1L-28 101.2L-24 100L-20.6 98.7L-17.6 97.3L-14.9 95.9L-12.7 94.1L-11 92L-10 89.1L-9.7 85.4L-9.8 81.6L-9.9 78.3L-10 76Z\" fill=\"url(#q2dgSkin)\" stroke=\"#B98560\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M-8 162C-20 168 -30 164 -34 156M8 162C20 168 30 164 34 156\" fill=\"none\" stroke=\"#D29F78\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".5\"/><circle cx=\"0\" cy=\"200\" r=\"1.6\" fill=\"#B98560\"/><path d=\"M-39 212C-20 218 20 218 39 212C44 232 46 262 42 288C32 293 18 293 8 289L1 254H-1L-8 289C-18 293 -32 293 -42 288C-46 262 -44 232 -39 212Z\" fill=\"url(#q2dgShort)\" stroke=\"#234A9C\" stroke-width=\"1.3\"/><path d=\"M-38 220C-18 226 18 226 38 220M0 226V252\" fill=\"none\" stroke=\"#234A9C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M14 326C18 331 26 331 31 327M-14 326C-18 331 -26 331 -31 327M20 422v-4M26 422v-4M-20 422v-4M-26 422v-4\" fill=\"none\" stroke=\"#C08C66\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g opacity=\".5\"><ellipse cx=\"-26\" cy=\"50\" rx=\"5\" ry=\"8\" fill=\"#EDBE98\" stroke=\"#B98560\" stroke-width=\"1.2\"/><ellipse cx=\"26\" cy=\"50\" rx=\"5\" ry=\"8\" fill=\"#EDBE98\" stroke=\"#B98560\" stroke-width=\"1.2\"/><path d=\"M-25 42C-25 14 25 14 25 42C26 64 14 81 0 81C-14 81 -26 64 -25 42Z\" fill=\"url(#q2dgSkin)\" stroke=\"#B98560\" stroke-width=\"1.4\"/><path d=\"M-27 46C-32 10 -10 4 2 6C24 6 31 22 27 46C25 38 22 33 17 30C6 34 -8 33 -15 27C-20 32 -25 38 -27 46Z\" fill=\"url(#q2dgHair)\"/><path d=\"M-18 18C-8 10 10 10 20 20\" fill=\"none\" stroke=\"#7A5A4A\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><ellipse cx=\"-10\" cy=\"49\" rx=\"4.4\" ry=\"3.4\" fill=\"#FFFFFF\"/><ellipse cx=\"10\" cy=\"49\" rx=\"4.4\" ry=\"3.4\" fill=\"#FFFFFF\"/><circle cx=\"-10\" cy=\"49.2\" r=\"2.5\" fill=\"#2B1B14\"/><circle cx=\"10\" cy=\"49.2\" r=\"2.5\" fill=\"#2B1B14\"/><circle cx=\"-9.2\" cy=\"48.4\" r=\"0.8\" fill=\"#fff\"/><circle cx=\"10.8\" cy=\"48.4\" r=\"0.8\" fill=\"#fff\"/><path d=\"M-15 42q5 -3 10 0M5 42q5 -3 10 0\" fill=\"none\" stroke=\"#3A2820\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-1 50C-3 56 -4 59 0 60C2 60 3 59 3 58\" fill=\"none\" stroke=\"#B98560\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-8 67C-4 71 4 71 8 67\" fill=\"none\" stroke=\"#B4474A\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-16\" cy=\"60\" rx=\"4.5\" ry=\"3\" fill=\"#EFA58C\" fill-opacity=\".5\"/><ellipse cx=\"16\" cy=\"60\" rx=\"4.5\" ry=\"3\" fill=\"#EFA58C\" fill-opacity=\".5\"/></g><path d=\"M0 62V74\" fill=\"none\" stroke=\"#E9B7B0\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4.4 74H4.4V118H-4.4Z\" fill=\"#F5E6DA\" stroke=\"#A06A5A\" stroke-width=\"1.2\"/><path d=\"M-4 78Q0 80.6 4 78\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 83Q0 85.6 4 83\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 88Q0 90.6 4 88\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 93Q0 95.6 4 93\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 98Q0 100.6 4 98\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 103Q0 105.6 4 103\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 108Q0 110.6 4 108\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 113Q0 115.6 4 113\" fill=\"none\" stroke=\"#B98474\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 116C-2 124 -8 126 -14 132M0 116C2 124 8 126 14 132\" fill=\"none\" stroke=\"#A06A5A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 116C-2 124 -8 126 -14 132M0 116C2 124 8 126 14 132\" fill=\"none\" stroke=\"#F5E6DA\" stroke-width=\"4.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-6 126C-10 108 -20 104 -27 118C-35 136 -37 160 -34 178C-26 172 -14 171 -7 175C-5 160 -4 142 -6 126Z\" fill=\"url(#q2dgLung)\" stroke=\"#9E4A50\" stroke-width=\"1.4\"/><path d=\"M6 126C10 108 20 104 27 118C35 136 37 160 34 178C27 173 20 172 15 174C16 164 6 158 6 146Z\" fill=\"url(#q2dgLung)\" stroke=\"#9E4A50\" stroke-width=\"1.4\"/><path d=\"M-34 146C-26 142 -16 146 -6 154M34 150C28 144 20 142 8 144\" fill=\"none\" stroke=\"#A9535A\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-26 122C-31 134 -32 146 -31 156M24 118C29 126 31 136 31 146\" fill=\"none\" stroke=\"#FBDAD6\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".7\"/><path d=\"M-3 52C-4 57 -6 60 0 61C6 60 4 57 3 52Z\" fill=\"#EFA58C\" stroke=\"#9E4A50\" stroke-width=\"1.2\"/></g></g></svg>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.q3",
+  "title": "Spot the mistake",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Kai labels a picture of the digestive system. He makes one mistake.</p><p class='q-ask'>What is his mistake?</p>",
+  "key": "The large intestine goes round the small intestine.",
+  "options": [
+   {
+    "text": "He mixed up the mouth and the gullet.",
+    "mis": "DIG-02",
+    "pick": "The gullet starts right behind the mouth.",
+    "why": "These two are right. The gullet is the long tube below the mouth."
+   },
+   {
+    "text": "He mixed up the gullet and the stomach.",
+    "mis": "DIG-02",
+    "pick": "They are joined to each other.",
+    "why": "These two are right. The stomach is the bag at the end of the gullet."
+   },
+   {
+    "text": "He mixed up the stomach and the small intestine.",
+    "mis": "DIG-05",
+    "pick": "They are next to each other.",
+    "why": "The stomach label is right. Look at the two intestines."
+   },
+   {
+    "text": "He mixed up the small intestine and the large intestine.",
+    "correct": true,
+    "pick": "Look at which tube is wider and goes round the outside.",
+    "why": "The wide outer tube is the large intestine. The thin, folded tube in the middle is the small intestine."
+   }
+  ],
+  "figure": "<svg viewBox=\"0 0 440 440\" role=\"img\" aria-label=\"The digestive system with labels. The wide outer tube is labelled small intestine and the thin folded tube is labelled large intestine\" style=\"max-width:330px\"><defs><linearGradient id=\"q3dgBg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E4F2F7\"/><stop offset=\"1\" stop-color=\"#F7FBFC\"/></linearGradient><linearGradient id=\"q3dgSkin\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0.25\"><stop offset=\"0\" stop-color=\"#F8D9BD\"/><stop offset=\"0.5\" stop-color=\"#F3CBA8\"/><stop offset=\"1\" stop-color=\"#E3AE86\"/></linearGradient><linearGradient id=\"q3dgHair\" x1=\"0\" y1=\"0\" x2=\"0.5\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4A342B\"/><stop offset=\"1\" stop-color=\"#241814\"/></linearGradient><linearGradient id=\"q3dgStom\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0.8\"><stop offset=\"0\" stop-color=\"#F4A596\"/><stop offset=\"0.5\" stop-color=\"#E27F71\"/><stop offset=\"1\" stop-color=\"#BC5149\"/></linearGradient><linearGradient id=\"q3dgCav\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8E2F38\"/><stop offset=\"1\" stop-color=\"#B9545A\"/></linearGradient><linearGradient id=\"q3dgTong\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F08F92\"/><stop offset=\"1\" stop-color=\"#CC5A63\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"440\" height=\"440\" rx=\"0\" fill=\"url(#q3dgBg)\"/><g transform=\"translate(40 0)\"><path d=\"M222 128C238 104 250 82 245 54C240 24 212 8 181 10C153 12 139 27 137 46C137 54 133 59 129 65C125 70 120 73 121 77C122 81 128 80 129 82C128 85 123 86 123 89C123 92 127 92 128 93C124 94 123 97 126 100C130 103 126 106 127 110C129 120 141 122 151 122C161 122 166 124 167 134C167 150 158 156 136 161C104 167 84 176 78 204C70 244 60 300 54 440H86C90 380 96 320 102 262C106 296 108 320 104 350C99 380 96 410 96 440H282C282 410 279 380 274 350C270 320 272 296 276 262C282 320 288 380 292 440H324C318 300 308 244 300 204C294 176 274 167 246 161C228 157 219 148 222 128Z\" fill=\"url(#q3dgSkin)\" stroke=\"#B98560\" stroke-width=\"1.6\"/><path d=\"M102 262C104 246 102 230 98 214M276 262C274 246 276 230 280 214\" fill=\"none\" stroke=\"#C08C66\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 172C160 176 172 177 184 176M228 172C218 176 206 177 196 176\" fill=\"none\" stroke=\"#D29F78\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".8\"/><path d=\"M112 228C130 246 160 246 180 232M266 228C250 244 224 246 204 232\" fill=\"none\" stroke=\"#D29F78\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".5\"/><path d=\"M222 128C238 104 250 82 245 54C240 24 212 6 179 8C152 10 137 26 137 44C146 42 156 36 164 30C168 42 182 48 192 50C190 60 192 68 198 72C206 66 214 74 210 84C208 90 203 92 202 96C206 108 212 118 222 128Z\" fill=\"url(#q3dgHair)\"/><path d=\"M170 14C196 14 224 26 234 52M186 24C206 28 222 42 228 64M214 100C224 92 232 82 236 70\" fill=\"none\" stroke=\"#7A5A4A\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M199 72C206 66 214 74 210 84C208 91 202 93 200 88Z\" fill=\"#F0C29C\" stroke=\"#B98560\" stroke-width=\"1.2\"/><path d=\"M203 76C207 76 207 83 203 85\" fill=\"none\" stroke=\"#B98560\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M143 53C147 49 153 49 157 51\" fill=\"none\" stroke=\"#3A2820\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M144 61C147 57 153 57 156 61C152 64 147 64 144 61Z\" fill=\"#FFFFFF\"/><circle cx=\"148.4\" cy=\"60.8\" r=\"2.4\" fill=\"#2B1B14\"/><path d=\"M143.6 61C147 56.6 153 56.6 156.6 60.6\" fill=\"none\" stroke=\"#3A2820\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M126 77C128 75 131 76 131 79\" fill=\"none\" stroke=\"#B98560\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"160\" cy=\"76\" rx=\"8\" ry=\"4.5\" fill=\"#EFA58C\" fill-opacity=\".4\"/><path d=\"M118 196C150 184 228 184 260 196C270 236 268 300 270 340C272 380 268 408 258 428C220 440 160 440 120 428C110 404 108 372 108 340C110 300 108 236 118 196Z\" fill=\"#F6DDCB\" fill-opacity=\".75\" stroke=\"#D9A583\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><g data-org=\"gullet\"><path d=\"M182.4 96.6L182.9 97.1L183.7 97.7L185.1 98.7L186.8 100.1L188.7 101.9L190.5 104.1L192.2 106.9L193.4 110.1L194.2 113.4L194.7 116.7L195.1 120.2L195.3 123.9L195.4 127.7L195.5 131.6L195.6 135.7L195.7 139.9L195.8 144.4L195.8 149.3L195.8 154.4L195.7 159.7L195.6 165L195.6 170.2L195.6 175.1L195.7 179.9L195.8 184.4L195.9 188.9L196 193.3L196.1 197.5L196.3 201.6L196.6 205.5L197 209.3L197.6 212.8L198.4 216.3L199.5 219.9L200.8 223.6L202.1 227.2L203.5 230.6L204.8 233.7L205.9 236.4L206.8 238.5L193.2 243.5L192.6 241.5L191.6 238.9L190.4 235.7L189.1 232L187.8 228.1L186.5 223.8L185.3 219.5L184.4 215.2L183.8 211L183.3 206.7L183 202.4L182.8 198.1L182.6 193.7L182.5 189.2L182.4 184.7L182.3 180.1L182.2 175.3L182.2 170.1L182.2 164.9L182.3 159.6L182.4 154.3L182.4 149.3L182.4 144.5L182.3 140.1L182.2 136L182.1 131.9L182 128.1L181.8 124.5L181.6 121.3L181.4 118.3L181 115.8L180.6 113.9L180.1 112.6L179.6 111.5L178.8 110.4L177.9 109.4L176.9 108.5L175.8 107.5L174.6 106.4L173.6 105.4Z\" fill=\"#A3544A\"/><path d=\"M181.5 97.4L182.1 98L183 98.6L184.3 99.6L186 100.9L187.8 102.6L189.5 104.8L191.1 107.4L192.3 110.4L193 113.6L193.5 116.8L193.9 120.3L194.1 123.9L194.2 127.7L194.3 131.6L194.4 135.7L194.5 139.9L194.6 144.4L194.6 149.3L194.6 154.4L194.5 159.7L194.4 165L194.4 170.2L194.4 175.2L194.5 179.9L194.6 184.5L194.7 189L194.8 193.3L194.9 197.6L195.1 201.7L195.4 205.6L195.8 209.4L196.4 213L197.2 216.6L198.3 220.2L199.6 224L201 227.6L202.4 231.1L203.7 234.2L204.8 236.8L205.6 238.9L194.4 243.1L193.7 241.1L192.7 238.5L191.5 235.3L190.2 231.6L188.9 227.7L187.6 223.5L186.5 219.2L185.6 215L185 210.8L184.5 206.6L184.2 202.4L184 198L183.8 193.6L183.7 189.2L183.6 184.7L183.5 180.1L183.4 175.3L183.4 170.1L183.4 164.9L183.5 159.6L183.6 154.3L183.6 149.3L183.6 144.5L183.5 140.1L183.4 135.9L183.3 131.9L183.2 128.1L183 124.5L182.8 121.2L182.5 118.2L182.2 115.6L181.7 113.6L181.2 112.1L180.5 110.8L179.7 109.6L178.8 108.6L177.7 107.5L176.6 106.5L175.4 105.5L174.5 104.6Z\" fill=\"#E69C8C\"/><path d=\"M179.6 99.4L180.2 100L181.2 100.8L182.5 101.8L184 103L185.5 104.6L187 106.4L188.4 108.7L189.4 111.3L190 114.1L190.5 117.2L190.8 120.5L191 124.1L191.2 127.8L191.3 131.7L191.4 135.8L191.5 139.9L191.6 144.4L191.6 149.3L191.5 154.4L191.5 159.7L191.4 164.9L191.4 170.1L191.4 175.2L191.5 180L191.6 184.5L191.7 189L191.8 193.4L191.9 197.7L192.1 201.9L192.4 205.9L192.8 209.8L193.4 213.5L194.3 217.3L195.4 221.1L196.7 225L198.1 228.7L199.4 232.2L200.7 235.3L201.8 238L202.5 240.1\" fill=\"none\" stroke=\"#FAD0C3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".8\"/><path d=\"M176.2 102.8L177.1 103.6L178.2 104.6L179.4 105.6L180.6 106.7L181.7 107.9L182.8 109.3L183.7 110.9L184.4 112.8L184.9 115.1L185.3 117.9L185.6 120.9L185.8 124.3L185.9 128L186 131.8L186.1 135.9L186.3 140.1L186.3 144.5L186.3 149.3L186.3 154.4L186.3 159.6L186.2 164.9L186.2 170.1L186.2 175.2L186.3 180.1L186.4 184.6L186.5 189.1L186.6 193.6L186.7 197.9L186.9 202.2L187.2 206.4L187.7 210.5L188.3 214.5L189.2 218.6L190.3 222.7L191.6 226.7L192.9 230.6L194.3 234.2L195.5 237.4L196.5 240L197.2 242\" fill=\"none\" stroke=\"#B9685C\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/></g><g data-org=\"small\"><path d=\"M162 283L161.1 283.7L159.7 284.5L158.2 285.6L156.5 286.7L154.8 288L153.3 289.5L152 291L150.9 292.7\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M162 283L161.1 283.7L159.7 284.5L158.2 285.6L156.5 286.7L154.8 288L153.3 289.5L152 291L150.9 292.7\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163.5 285.2L162.5 285.9L161.2 286.8L159.6 287.8L158 288.9L156.5 290.1L155.2 291.3L154.2 292.6L153.2 294.1\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M159.5 279.5L158.6 280.1L157.4 280.9L155.7 282L153.9 283.3L152 284.8L150.1 286.5L148.5 288.5L147.3 290.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M153.3 289.5L152 291L150.9 292.7L149.9 294.5L149 296.5L148.2 298.5L147.6 300.7L147.1 302.8L147 305\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M153.3 289.5L152 291L150.9 292.7L149.9 294.5L149 296.5L148.2 298.5L147.6 300.7L147.1 302.8L147 305\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M155.3 291.2L154.2 292.6L153.2 294L152.3 295.7L151.5 297.5L150.8 299.4L150.2 301.3L149.9 303.2L149.8 305.2\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M149.9 286.7L148.5 288.5L147.2 290.4L146 292.5L144.9 294.7L143.9 297.1L143.2 299.6L142.6 302.3L142.4 304.7\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M147.6 300.7L147.1 302.8L147 305L147.1 307.3L147.3 309.7L147.8 312.3L148.4 314.8L149.3 317.2L150.5 319.3\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M147.6 300.7L147.1 302.8L147 305L147.1 307.3L147.3 309.7L147.8 312.3L148.4 314.8L149.3 317.2L150.5 319.3\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150.3 301.2L149.9 303.2L149.8 305L149.9 307.1L150.1 309.4L150.5 311.7L151.1 313.9L151.9 316L153 317.9\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M143.1 299.8L142.6 302.3L142.4 304.9L142.5 307.6L142.7 310.4L143.2 313.3L144 316.2L145.1 319.2L146.4 321.6\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M148.4 314.8L149.3 317.2L150.5 319.3L152 321L153.9 322.3L156.3 323.1L159 323.8L161.9 324.2L164.8 324.7\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M148.4 314.8L149.3 317.2L150.5 319.3L152 321L153.9 322.3L156.3 323.1L159 323.8L161.9 324.2L164.8 324.7\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M151.1 313.8L151.9 316L152.9 317.6L153.9 318.8L155.2 319.7L157.1 320.3L159.6 320.9L162.3 321.3L165.2 321.8\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M144.1 316.5L145.1 319.2L146.7 322L148.9 324.5L151.8 326.5L155 327.7L158.1 328.4L161.1 329L164 329.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M159 323.8L161.9 324.2L164.8 324.7L167.5 325.2L170 326L172.2 327.1L174.2 328.5L176.1 330.1L178 331.5\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M159 323.8L161.9 324.2L164.8 324.7L167.5 325.2L170 326L172.2 327.1L174.2 328.5L176.1 330.1L178 331.5\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M159.5 320.9L162.3 321.3L165.3 321.8L168.3 322.4L171.1 323.3L173.7 324.6L176 326.2L178 327.7L179.8 329.2\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M158.2 328.5L161.1 329L163.9 329.4L166.3 329.9L168.2 330.5L169.7 331.3L171.3 332.4L173.1 333.9L175 335.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M174.2 328.5L176.1 330.1L178 331.5L179.9 332.8L181.9 333.7L184 334L186.3 333.6L188.6 332.6L191 331.2\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174.2 328.5L176.1 330.1L178 331.5L179.9 332.8L181.9 333.7L184 334L186.3 333.6L188.6 332.6L191 331.2\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M176.1 326.2L178 327.7L179.7 329.1L181.3 330.2L182.7 330.8L184 331L185.4 330.8L187.2 330L189.5 328.7\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M171.2 332.3L173.1 333.9L175.2 335.5L177.6 337L180.5 338.3L184.1 338.8L187.7 338.2L190.8 336.9L193.4 335.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M186.3 333.6L188.6 332.6L191 331.2L193.4 329.6L195.9 328.1L198.4 326.8L201 326L203.7 325.6L206.6 325.3\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186.3 333.6L188.6 332.6L191 331.2L193.4 329.6L195.9 328.1L198.4 326.8L201 326L203.7 325.6L206.6 325.3\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185.1 330.9L187.2 330L189.4 328.7L191.8 327.1L194.5 325.5L197.3 324.1L200.3 323.1L203.3 322.6L206.3 322.4\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M188.2 338.1L190.8 336.9L193.5 335.3L196 333.7L198.3 332.3L200.3 331.3L202.1 330.7L204.3 330.4L207 330.2\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M201 326L203.7 325.6L206.6 325.3L209.5 325.3L212.5 325.4L215.2 325.7L217.8 326.3L220 327L222 328.1\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M201 326L203.7 325.6L206.6 325.3L209.5 325.3L212.5 325.4L215.2 325.7L217.8 326.3L220 327L222 328.1\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200.5 323.1L203.3 322.6L206.4 322.4L209.6 322.3L212.7 322.4L215.7 322.8L218.6 323.4L221.2 324.3L223.4 325.4\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M201.7 330.8L204.3 330.4L206.8 330.2L209.5 330.1L212.1 330.2L214.5 330.5L216.5 330.9L218.1 331.4L219.7 332.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M217.8 326.3L220 327L222 328.1L223.9 329.5L225.7 331.1L227.1 332.9L228.3 334.7L228.9 336.4L229 338\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M217.8 326.3L220 327L222 328.1L223.9 329.5L225.7 331.1L227.1 332.9L228.3 334.7L228.9 336.4L229 338\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M218.7 323.4L221.2 324.3L223.6 325.6L225.8 327.2L227.8 329.1L229.5 331.2L230.9 333.4L231.8 335.8L232 337.8\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M216.2 330.8L218.1 331.4L219.4 332.2L220.8 333.2L222.1 334.4L223.2 335.7L223.9 336.9L224.2 337.5L224.2 338.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M228.3 334.7L228.9 336.4L229 338L228.4 339.5L227.3 341.1L225.7 342.7L223.7 344.2L221.6 345.4L219.3 346.4\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M228.3 334.7L228.9 336.4L229 338L228.4 339.5L227.3 341.1L225.7 342.7L223.7 344.2L221.6 345.4L219.3 346.4\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M231 333.7L231.8 335.8L231.9 338.4L231 340.9L229.5 343L227.6 344.9L225.4 346.6L222.9 348.1L220.4 349.1\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M223.7 336.4L224.2 337.5L224.2 337.3L224.2 337.2L223.7 337.9L222.5 339L221.1 340.1L219.4 341.1L217.4 342\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M223.7 344.2L221.6 345.4L219.3 346.4L217 347L214.6 347L212.1 346.5L209.3 345.6L206.4 344.6L203.6 343.7\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M223.7 344.2L221.6 345.4L219.3 346.4L217 347L214.6 347L212.1 346.5L209.3 345.6L206.4 344.6L203.6 343.7\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M225.2 346.7L222.9 348.1L220.2 349.2L217.4 349.9L214.3 350L211.3 349.4L208.4 348.4L205.5 347.4L202.7 346.5\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M221.3 340L219.4 341.1L217.7 341.8L216.4 342.2L215.1 342.2L213.3 341.8L210.8 341L208 340L205 339.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M209.3 345.6L206.4 344.6L203.6 343.7L200.7 343.1L198 343L195.4 343.6L192.8 344.6L190.3 346L187.7 347.5\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M209.3 345.6L206.4 344.6L203.6 343.7L200.7 343.1L198 343L195.4 343.6L192.8 344.6L190.3 346L187.7 347.5\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M208.3 348.4L205.5 347.4L202.8 346.6L200.3 346L198.2 346L196.3 346.4L194.1 347.3L191.7 348.6L189.2 350\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M210.9 341L208 340L204.8 339L201.3 338.3L197.6 338.2L193.9 338.9L190.7 340.3L187.9 341.8L185.3 343.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M192.8 344.6L190.3 346L187.7 347.5L185.2 348.8L182.6 349.7L180 350L177.3 349.5L174.5 348.4L171.7 346.9\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M192.8 344.6L190.3 346L187.7 347.5L185.2 348.8L182.6 349.7L180 350L177.3 349.5L174.5 348.4L171.7 346.9\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194.2 347.2L191.7 348.6L189.1 350.1L186.4 351.5L183.3 352.6L179.9 353L176.5 352.4L173.3 351.1L170.3 349.6\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M190.5 340.4L187.9 341.8L185.4 343.2L183.3 344.3L181.5 345L180.1 345.2L178.6 344.9L176.6 344L174 342.7\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M177.3 349.5L174.5 348.4L171.7 346.9L168.9 345.3L166.2 343.8L163.5 342.6L161 342L158.5 342L156 342.2\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M177.3 349.5L174.5 348.4L171.7 346.9L168.9 345.3L166.2 343.8L163.5 342.6L161 342L158.5 342L156 342.2\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M176.2 352.3L173.3 351.1L170.3 349.5L167.4 347.9L164.8 346.4L162.5 345.4L160.6 344.9L158.6 344.9L156.3 345.2\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M179.1 345L176.6 344L174.1 342.7L171.3 341.1L168.3 339.5L165.1 338L161.6 337.2L158.3 337.1L155.5 337.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M161 342L158.5 342L156 342.2L153.5 342.8L151.1 343.5L149 344.5L147.3 345.7L146 347L145.2 348.6\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M161 342L158.5 342L156 342.2L153.5 342.8L151.1 343.5L149 344.5L147.3 345.7L146 347L145.2 348.6\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160.9 345L158.6 344.9L156.4 345.1L154.2 345.6L152.2 346.3L150.5 347.1L149.1 348L148.4 348.7L147.8 350\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M161.1 337.2L158.3 337.1L155.2 337.4L152.2 338.1L149.3 339.1L146.6 340.3L144.2 342L142.1 344.2L140.9 346.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M147.3 345.7L146 347L145.2 348.6L144.7 350.7L144.5 353.1L144.6 355.4L145.1 357.7L145.9 359.6L147 361\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M147.3 345.7L146 347L145.2 348.6L144.7 350.7L144.5 353.1L144.6 355.4L145.1 357.7L145.9 359.6L147 361\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M149.4 347.8L148.4 348.7L148 349.6L147.6 351.2L147.4 353.1L147.6 355L147.9 356.8L148.4 358.1L149.3 359.1\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M143.8 342.3L142.1 344.2L140.6 347L139.9 350L139.6 353L139.8 356.1L140.5 359.1L141.7 362L143.2 364\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M145.1 357.7L145.9 359.6L147 361L148.6 361.8L150.7 362.1L153.2 362.1L155.9 362L158.7 361.8L161.4 361.8\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M145.1 357.7L145.9 359.6L147 361L148.6 361.8L150.7 362.1L153.2 362.1L155.9 362L158.7 361.8L161.4 361.8\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M147.8 356.5L148.4 358.1L148.9 358.7L149.4 359L150.9 359.2L153.1 359.2L155.7 359L158.6 358.8L161.4 358.8\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M140.6 359.5L141.7 362L144 364.8L147.2 366.4L150.3 366.9L153.3 367L156.2 366.8L158.9 366.6L161.5 366.6\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M155.9 362L158.7 361.8L161.4 361.8L164 362L166.4 362.6L168.8 363.5L171.2 364.5L173.6 365.5L176 366.3\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M155.9 362L158.7 361.8L161.4 361.8L164 362L166.4 362.6L168.8 363.5L171.2 364.5L173.6 365.5L176 366.3\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M155.7 359L158.6 358.8L161.5 358.8L164.5 359.1L167.3 359.8L169.9 360.7L172.3 361.8L174.6 362.7L177 363.5\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M156.2 366.8L158.9 366.6L161.3 366.6L163.2 366.8L165 367.2L167 368L169.3 369L171.9 370L174.4 370.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M171.2 364.5L173.6 365.5L176 366.3L178.5 366.9L181 367L183.6 366.6L186.3 365.6L189 364.4L191.7 363.1\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M171.2 364.5L173.6 365.5L176 366.3L178.5 366.9L181 367L183.6 366.6L186.3 365.6L189 364.4L191.7 363.1\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172.3 361.8L174.6 362.7L176.8 363.5L178.9 363.9L180.8 364L182.9 363.7L185.2 362.9L187.7 361.7L190.4 360.4\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M169.3 369L171.9 370L174.7 371L177.8 371.7L181.3 371.8L184.8 371.2L188 370.1L191 368.8L193.8 367.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M186.3 365.6L189 364.4L191.7 363.1L194.4 361.8L197.2 360.7L200 360L202.9 359.6L206 359.4L209.1 359.3\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186.3 365.6L189 364.4L191.7 363.1L194.4 361.8L197.2 360.7L200 360L202.9 359.6L206 359.4L209.1 359.3\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185 362.9L187.7 361.7L190.4 360.4L193.3 359L196.3 357.9L199.5 357.1L202.6 356.7L205.8 356.4L209 356.3\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M188.2 370L191 368.8L193.8 367.4L196.4 366.2L198.7 365.3L200.9 364.8L203.4 364.4L206.3 364.2L209.3 364.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M202.9 359.6L206 359.4L209.1 359.3L212.2 359.4L215.1 359.7L217.8 360.2L220 361L222 362.2L223.8 363.7\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M202.9 359.6L206 359.4L209.1 359.3L212.2 359.4L215.1 359.7L217.8 360.2L220 361L222 362.2L223.8 363.7\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M202.7 356.7L205.8 356.4L209.1 356.3L212.4 356.4L215.6 356.7L218.5 357.3L221.3 358.3L223.7 359.8L225.7 361.5\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M203.3 364.4L206.3 364.2L209.1 364.1L211.9 364.2L214.4 364.5L216.5 364.9L218 365.4L219.2 366.1L220.7 367.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M220 361L222 362.2L223.8 363.7L225.5 365.6L226.8 367.6L227.7 369.5L228.2 371.4L228 373L227.1 374.5\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M220 361L222 362.2L223.8 363.7L225.5 365.6L226.8 367.6L227.7 369.5L228.2 371.4L228 373L227.1 374.5\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M221.5 358.5L223.7 359.8L225.9 361.6L227.8 363.8L229.4 366.1L230.5 368.6L231.1 371.2L230.8 374L229.6 376\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M217.5 365.2L219.2 366.1L220.5 367.2L221.7 368.6L222.6 370L223.2 371.2L223.3 371.8L223.4 371.4L223 371.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M228.2 371.4L228 373L227.1 374.5L225.5 375.9L223.4 377.3L220.9 378.6L218.2 379.7L215.6 380.5L213 381\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M228.2 371.4L228 373L227.1 374.5L225.5 375.9L223.4 377.3L220.9 378.6L218.2 379.7L215.6 380.5L213 381\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M231.1 371.7L230.8 374L229.4 376.4L227.3 378.3L224.9 379.9L222.2 381.3L219.2 382.5L216.3 383.4L213.5 383.9\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M223.4 370.9L223.4 371.4L223.4 371.3L222.5 372.1L220.9 373.2L218.9 374.2L216.6 375.1L214.4 375.8L212.1 376.2\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M218.2 379.7L215.6 380.5L213 381L210.5 381L207.9 380.4L205.2 379.6L202.4 378.6L199.6 377.8L196.8 377.2\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M218.2 379.7L215.6 380.5L213 381L210.5 381L207.9 380.4L205.2 379.6L202.4 378.6L199.6 377.8L196.8 377.2\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M219.1 382.5L216.3 383.4L213.3 384L210.2 383.9L207.2 383.3L204.3 382.4L201.5 381.5L198.9 380.6L196.2 380\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M216.8 375.1L214.4 375.8L212.6 376.2L211 376.2L209.1 375.8L206.7 375L203.9 374.1L200.9 373.1L197.8 372.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M202.4 378.6L199.6 377.8L196.8 377.2L194 377L191.2 377.4L188.3 378.4L185.4 379.6L182.5 380.8L179.6 381.9\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M202.4 378.6L199.6 377.8L196.8 377.2L194 377L191.2 377.4L188.3 378.4L185.4 379.6L182.5 380.8L179.6 381.9\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M201.5 381.5L198.9 380.6L196.4 380.1L194.2 380L191.9 380.3L189.3 381.2L186.5 382.3L183.6 383.6L180.7 384.7\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M203.9 374L200.9 373.1L197.5 372.4L193.7 372.2L190.1 372.7L186.6 373.8L183.5 375.1L180.6 376.3L177.8 377.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M185.4 379.6L182.5 380.8L179.6 381.9L176.8 382.7L174 383L171.3 382.6L168.7 381.7L166 380.4L163.5 379\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185.4 379.6L182.5 380.8L179.6 381.9L176.8 382.7L174 383L171.3 382.6L168.7 381.7L166 380.4L163.5 379\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186.6 382.3L183.6 383.6L180.5 384.8L177.3 385.7L173.9 386L170.6 385.5L167.5 384.4L164.7 383L162.1 381.6\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M183.5 375.1L180.6 376.3L178.1 377.3L175.9 378L174.1 378.2L172.5 377.9L170.5 377.2L168.2 376.1L165.8 374.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M168.7 381.7L166 380.4L163.5 379L160.9 377.7L158.4 376.6L156 376L153.5 375.9L150.8 376.2L148.2 376.7\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168.7 381.7L166 380.4L163.5 379L160.9 377.7L158.4 376.6L156 376L153.5 375.9L150.8 376.2L148.2 376.7\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M167.4 384.3L164.7 383L162.1 381.6L159.7 380.3L157.5 379.3L155.6 378.9L153.6 378.8L151.2 379L148.7 379.5\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M170.8 377.3L168.2 376.1L165.7 374.8L163 373.3L160 372.1L156.6 371.3L153.3 371.3L150.1 371.7L147.3 372.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M153.5 375.9L150.8 376.2L148.2 376.7L145.6 377.4L143.3 378.1L141.4 378.6L140 379\" fill=\"none\" stroke=\"#9E4F41\" stroke-width=\"17.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M153.5 375.9L150.8 376.2L148.2 376.7L145.6 377.4L143.3 378.1L141.4 378.6L140 379\" fill=\"none\" stroke=\"#EDA58F\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M153.8 378.8L151.2 379L148.8 379.5L146.4 380.1L144.1 380.7L142.1 381.2L140.6 381.6\" fill=\"none\" stroke=\"#FBD6C6\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".85\"/><path d=\"M153 371.3L150.1 371.7L147.2 372.3L144.4 373.1L142.1 373.8L140.3 374.4L138.9 374.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M159.8 291.2L156.9 287.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M155 297.1L150.5 294.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M152.9 305.1L147.7 305\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M154.8 314.6L150 316.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M160.2 317.7L159.2 323\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M175.4 321.8L172.6 326.5\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M183.6 327.7L182.1 332.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M190.1 324.4L193 329\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M206.2 319.1L206.5 324.6\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M222.5 321.3L220.3 326.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M233.8 331.9L228.9 334.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M229.8 347.4L226.2 343.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M214 353.2L214.6 347.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M199.9 349.3L200.6 343.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M190.7 353L188.1 348.2\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M171.9 354.1L174.2 349.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M160.2 348.2L160.9 342.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M152.1 350L149.4 345.2\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M150.7 353.1L145.2 353.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M150.4 355.8L148.8 361\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M161.7 355.5L161.5 361\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M175.8 359.7L173.9 364.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M183.9 359.8L186 364.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M198.9 353.9L199.9 359.2\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M216.1 353.5L215.2 358.9\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M230.4 361.7L226.1 365.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M231.8 378.5L227.7 375\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M217 386.6L215.7 381.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M200.5 384.6L202.2 379.4\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M190.4 384.2L188.6 379.1\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M173.8 389.2L174 383.8\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M158.3 383.2L160.6 378.3\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M149.5 382.5L148.3 377.5\" fill=\"none\" stroke=\"#C9705C\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/></g><g data-org=\"large\"><circle cx=\"127\" cy=\"397\" r=\"11.8\" fill=\"#74402B\"/><circle cx=\"124.9\" cy=\"383\" r=\"12.9\" fill=\"#74402B\"/><circle cx=\"123.3\" cy=\"368.9\" r=\"13.4\" fill=\"#74402B\"/><circle cx=\"122.5\" cy=\"357.6\" r=\"13.3\" fill=\"#74402B\"/><circle cx=\"121.7\" cy=\"346.2\" r=\"13.3\" fill=\"#74402B\"/><circle cx=\"120.7\" cy=\"334.5\" r=\"13.3\" fill=\"#74402B\"/><circle cx=\"121.5\" cy=\"320.9\" r=\"13.3\" fill=\"#74402B\"/><circle cx=\"125.2\" cy=\"310.3\" r=\"13.3\" fill=\"#74402B\"/><circle cx=\"138.2\" cy=\"305.9\" r=\"13.1\" fill=\"#74402B\"/><circle cx=\"149.9\" cy=\"307.4\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"162.6\" cy=\"309.7\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"176.5\" cy=\"312.9\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"190.8\" cy=\"313.9\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"205.9\" cy=\"312.1\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"220\" cy=\"309\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"232.6\" cy=\"303.6\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"243.2\" cy=\"299.1\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"252.6\" cy=\"306.4\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"255.6\" cy=\"319.6\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"256.2\" cy=\"332.6\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"256\" cy=\"346\" r=\"12.8\" fill=\"#74402B\"/><circle cx=\"255.8\" cy=\"358.6\" r=\"12.6\" fill=\"#74402B\"/><circle cx=\"254.8\" cy=\"370.4\" r=\"12.4\" fill=\"#74402B\"/><circle cx=\"250.4\" cy=\"384.1\" r=\"12.1\" fill=\"#74402B\"/><circle cx=\"243\" cy=\"394\" r=\"11.8\" fill=\"#74402B\"/><circle cx=\"231.4\" cy=\"396.2\" r=\"11.5\" fill=\"#74402B\"/><circle cx=\"219.1\" cy=\"396.1\" r=\"11.3\" fill=\"#74402B\"/><circle cx=\"207.7\" cy=\"395.9\" r=\"11.3\" fill=\"#74402B\"/><circle cx=\"197.7\" cy=\"401.5\" r=\"11.1\" fill=\"#74402B\"/><circle cx=\"192.2\" cy=\"412.5\" r=\"10.7\" fill=\"#74402B\"/><circle cx=\"190.4\" cy=\"424\" r=\"10\" fill=\"#74402B\"/><path d=\"M118.1 398.3L117.7 396.5L117.1 394.1L116.4 391.2L115.6 387.9L114.8 384.4L114.1 380.7L113.6 377.1L113.1 373.6L112.8 369.8L112.4 366L112.2 362.2L111.9 358.3L111.7 354.4L111.5 350.7L111.3 347.1L110.9 343.2L110.6 339.2L110.3 335.1L110.1 330.9L110.2 326.6L110.6 322.6L111.2 319L111.9 315.5L112.9 311.9L114.4 308L116.7 304.1L120 300.5L124.5 297.5L129.5 295.9L134.3 295.5L138.8 295.6L143.1 296.1L147.3 296.8L151.3 297.5L155.5 298.1L160.1 298.9L164.9 300L169.5 301.1L174 302.2L178.3 303.1L182.4 303.7L186.2 304L190.3 303.9L194.8 303.6L199.4 303L204.1 302.2L208.8 301.3L213.3 300.3L217.3 299.4L220.7 298.3L224.2 296.7L228 294.7L232.1 292.7L236.5 290.7L241.5 289.2L247.7 289.1L253.5 291.4L257.7 295.1L260.3 299.1L262 303L263.2 306.8L264 310.4L264.8 314.2L265.5 318.4L265.9 323L266.2 327.8L266.2 332.6L266.2 337.3L266.1 341.9L266 346.2L265.9 350.3L265.8 354.5L265.6 358.9L265.4 363.3L264.9 367.7L264.2 372.1L263.2 376.4L262 380.3L260.5 384.2L258.9 388L256.9 391.7L254.5 395.2L251.6 398.5L248 401.5L243.5 403.6L239 404.6L234.9 404.9L231.2 404.8L227.8 404.6L224.9 404.5L222.2 404.5L219.1 404.6L215.8 404.5L212.9 404.4L210.4 404.3L208.5 404.4L207.2 404.5L206.6 404.7L206 405L205.2 405.7L204.3 406.6L203.3 407.9L202.3 409.5L201.3 411.2L200.5 412.9L199.8 414.5L199.1 416.7L198.5 419.4L198 422.1L197.6 424.7L197.3 427.1L196.9 428.9A7 7 0 0 1 183.1 427.1L183.2 425.6L183.2 423.3L183.4 420.5L183.6 417.3L184 413.9L184.6 410.4L185.5 407.1L186.7 404.3L187.9 401.7L189.4 399L191.2 396.3L193.4 393.7L196.1 391.3L199.4 389.3L203.2 387.9L207 387.4L210.4 387.3L213.6 387.4L216.5 387.5L219.1 387.6L221.8 387.5L225 387.4L228.5 387.4L231.6 387.5L234.3 387.4L236.3 387.2L237.5 386.8L238 386.5L238.7 385.8L239.8 384.4L240.9 382.5L242 380.2L243.1 377.5L244 374.5L244.8 371.6L245.4 368.8L245.7 365.6L245.9 362.1L246 358.2L246 354.2L246 350.1L246 345.8L246.1 341.5L246.1 337.1L246.2 332.6L246.1 328.3L246 324.3L245.7 320.9L245.2 317.8L244.5 314.9L243.9 312L243.2 309.8L242.6 308.3L242.4 308L243 308.4L244.3 308.9L245 308.9L243.6 309.4L240.8 310.7L237.1 312.6L232.8 314.8L227.9 316.9L222.7 318.6L217.8 319.8L212.8 320.9L207.6 321.9L202.3 322.8L196.8 323.5L191.3 323.9L185.8 324L180.2 323.6L174.7 322.8L169.6 321.7L164.7 320.5L160.3 319.4L156.3 318.5L152.5 317.9L148.5 317.4L144.4 316.8L140.7 316.4L137.5 316.2L135.1 316.2L133.7 316.4L133.5 316.5L133.8 316.4L133.8 316.4L133.4 317.1L132.9 318.4L132.4 320.4L131.8 322.9L131.4 325.4L131.1 327.9L131.1 330.7L131.2 333.9L131.5 337.5L131.8 341.4L132.2 345.4L132.5 349.3L132.7 353.1L133 356.9L133.3 360.6L133.6 364.4L133.9 368L134.2 371.5L134.4 374.9L134.7 378.2L134.9 381.6L135.2 385L135.4 388.3L135.6 391.2L135.8 393.7L135.9 395.7A9 9 0 0 1 118.1 398.3Z\" fill=\"#74402B\"/><circle cx=\"127\" cy=\"397\" r=\"10.3\" fill=\"#CB8B66\"/><circle cx=\"124.9\" cy=\"383\" r=\"11.4\" fill=\"#CB8B66\"/><circle cx=\"123.3\" cy=\"368.9\" r=\"11.9\" fill=\"#CB8B66\"/><circle cx=\"122.5\" cy=\"357.6\" r=\"11.8\" fill=\"#CB8B66\"/><circle cx=\"121.7\" cy=\"346.2\" r=\"11.8\" fill=\"#CB8B66\"/><circle cx=\"120.7\" cy=\"334.5\" r=\"11.8\" fill=\"#CB8B66\"/><circle cx=\"121.5\" cy=\"320.9\" r=\"11.8\" fill=\"#CB8B66\"/><circle cx=\"125.2\" cy=\"310.3\" r=\"11.8\" fill=\"#CB8B66\"/><circle cx=\"138.2\" cy=\"305.9\" r=\"11.6\" fill=\"#CB8B66\"/><circle cx=\"149.9\" cy=\"307.4\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"162.6\" cy=\"309.7\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"176.5\" cy=\"312.9\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"190.8\" cy=\"313.9\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"205.9\" cy=\"312.1\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"220\" cy=\"309\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"232.6\" cy=\"303.6\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"243.2\" cy=\"299.1\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"252.6\" cy=\"306.4\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"255.6\" cy=\"319.6\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"256.2\" cy=\"332.6\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"256\" cy=\"346\" r=\"11.3\" fill=\"#CB8B66\"/><circle cx=\"255.8\" cy=\"358.6\" r=\"11.1\" fill=\"#CB8B66\"/><circle cx=\"254.8\" cy=\"370.4\" r=\"10.9\" fill=\"#CB8B66\"/><circle cx=\"250.4\" cy=\"384.1\" r=\"10.6\" fill=\"#CB8B66\"/><circle cx=\"243\" cy=\"394\" r=\"10.3\" fill=\"#CB8B66\"/><circle cx=\"231.4\" cy=\"396.2\" r=\"10\" fill=\"#CB8B66\"/><circle cx=\"219.1\" cy=\"396.1\" r=\"9.8\" fill=\"#CB8B66\"/><circle cx=\"207.7\" cy=\"395.9\" r=\"9.8\" fill=\"#CB8B66\"/><circle cx=\"197.7\" cy=\"401.5\" r=\"9.6\" fill=\"#CB8B66\"/><circle cx=\"192.2\" cy=\"412.5\" r=\"9.2\" fill=\"#CB8B66\"/><circle cx=\"190.4\" cy=\"424\" r=\"8.5\" fill=\"#CB8B66\"/><path d=\"M119.1 398.2L118.7 396.4L118.1 394L117.4 391L116.6 387.8L115.8 384.2L115.1 380.6L114.6 377L114.1 373.5L113.8 369.8L113.4 366L113.2 362.1L112.9 358.2L112.7 354.3L112.5 350.6L112.3 347L111.9 343.2L111.6 339.2L111.3 335L111.1 330.9L111.2 326.7L111.6 322.7L112.2 319.2L112.9 315.8L113.9 312.2L115.3 308.5L117.5 304.7L120.6 301.2L124.9 298.4L129.7 296.9L134.3 296.5L138.7 296.6L143 297.1L147.2 297.8L151.2 298.5L155.3 299.1L159.9 299.9L164.6 300.9L169.3 302.1L173.8 303.2L178.1 304.1L182.3 304.7L186.2 305L190.4 304.9L194.9 304.6L199.6 304L204.3 303.2L209 302.3L213.5 301.3L217.5 300.3L221 299.2L224.6 297.6L228.5 295.6L232.5 293.6L236.8 291.6L241.7 290.2L247.5 290.1L253 292.3L256.9 295.7L259.4 299.5L261.1 303.4L262.2 307.1L263.1 310.7L263.8 314.3L264.5 318.5L265 323.1L265.2 327.8L265.2 332.6L265.2 337.3L265.1 341.9L265 346.1L264.9 350.3L264.8 354.5L264.6 358.8L264.4 363.2L263.9 367.6L263.2 371.9L262.2 376.1L261 380L259.6 383.8L258 387.6L256 391.2L253.7 394.7L250.9 397.8L247.4 400.7L243.2 402.7L238.9 403.7L234.9 403.9L231.2 403.8L227.9 403.6L225 403.5L222.2 403.5L219.1 403.6L215.9 403.5L213 403.4L210.4 403.3L208.4 403.4L207 403.6L206.2 403.8L205.4 404.2L204.5 405L203.5 406L202.4 407.4L201.4 409L200.4 410.8L199.5 412.5L198.8 414.3L198.1 416.6L197.6 419.2L197.1 422L196.6 424.6L196.3 427L196 428.7A6 6 0 0 1 184 427.3L184.2 425.7L184.2 423.4L184.4 420.6L184.6 417.4L184.9 414L185.5 410.6L186.5 407.5L187.6 404.8L188.8 402.1L190.2 399.5L191.9 396.9L194.1 394.4L196.7 392.1L199.8 390.2L203.5 388.9L207.1 388.4L210.4 388.3L213.5 388.4L216.4 388.5L219.1 388.6L221.8 388.5L225 388.4L228.4 388.4L231.6 388.5L234.3 388.4L236.5 388.2L237.8 387.8L238.6 387.3L239.4 386.5L240.6 385L241.8 383L242.9 380.6L244 377.8L245 374.9L245.8 371.9L246.3 368.9L246.7 365.7L246.9 362.1L247 358.3L247 354.2L247 350.1L247 345.9L247.1 341.5L247.1 337.1L247.2 332.6L247.1 328.3L247 324.3L246.7 320.7L246.2 317.7L245.5 314.6L244.8 311.7L244.1 309.4L243.5 307.9L243.2 307.3L243.5 307.5L244.5 307.9L244.8 307.9L243.3 308.4L240.4 309.8L236.7 311.7L232.4 313.8L227.5 316L222.5 317.7L217.6 318.8L212.6 319.9L207.5 320.9L202.1 321.8L196.7 322.5L191.3 322.9L185.8 323L180.3 322.6L174.9 321.8L169.8 320.7L165 319.5L160.5 318.4L156.5 317.5L152.7 316.9L148.6 316.4L144.5 315.9L140.8 315.4L137.6 315.2L135.1 315.2L133.5 315.4L133.1 315.6L133.1 315.6L133 315.8L132.5 316.6L132 318.1L131.4 320.2L130.9 322.7L130.4 325.3L130.1 327.8L130.1 330.7L130.2 334L130.5 337.6L130.8 341.5L131.2 345.4L131.5 349.4L131.7 353.2L132 356.9L132.3 360.7L132.6 364.5L132.9 368.1L133.2 371.6L133.4 375L133.7 378.3L133.9 381.7L134.2 385.2L134.4 388.4L134.6 391.4L134.8 393.9L134.9 395.8A8 8 0 0 1 119.1 398.2Z\" fill=\"#CB8B66\"/><path d=\"M116.6 394.2Q126.7 395.1 136.1 391.2\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M113.7 380.8Q124.7 382.1 135.1 378.1\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M112.3 369.9Q123.5 371.8 134.3 368\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M111.5 358.3Q122.7 360.4 133.4 356.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M110.8 347.1Q122 349.1 132.6 345.3\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M109.7 330.9Q120.4 333.2 131.5 330.6\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M111.5 315.4Q121.4 319.9 132.8 320.5\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M124.3 297.1Q126.7 307.3 133.7 316.9\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M138.8 295.2Q135.2 305.5 137.5 316.6\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M151.4 297Q146.7 306.9 148.4 317.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M165 299.5Q159.1 308.9 160.2 319.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M178.4 302.7Q172.9 312.7 174.6 323.2\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M190.3 303.5Q187.1 314.4 191.3 324.3\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M204 301.8Q202.4 312.8 207.7 322.4\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M217.2 298.9Q216.9 310.3 222.8 319.1\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M227.8 294.3Q229.9 304.8 237.3 313\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M253.8 291Q247.2 298.3 242.7 308.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M263.6 306.7Q253 306.9 243.4 312.1\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M266 318.3Q255.4 316.4 245.2 320.9\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M266.7 332.6Q256.3 329.3 245.7 332.6\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M266.4 346.2Q256 342.9 245.6 345.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M266.1 358.9Q256.1 355.6 245.6 358.2\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M263.7 376.5Q254.9 371.5 244.3 371.5\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M257.3 391.9Q250.4 385.4 240.5 382.3\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M243.7 404.1Q242.8 395 237.3 386.4\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M227.8 405.1Q230.4 396 228.5 386.9\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M215.8 405Q218.3 396 216.5 387\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M206.8 405.2Q204.3 395.9 199.2 388.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M202.8 409.7Q195.8 403.8 187.4 401.4\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><path d=\"M199.7 416.9Q191.8 413.1 183.4 413.8\" fill=\"none\" stroke=\"#8A5036\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".75\"/><circle cx=\"122.6\" cy=\"397.7\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"119.9\" cy=\"383.7\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"118.1\" cy=\"369.4\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"117.3\" cy=\"357.9\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"116.6\" cy=\"346.6\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"115.6\" cy=\"334.8\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"116.4\" cy=\"320\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"121\" cy=\"307.3\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"138.5\" cy=\"300.8\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"150.6\" cy=\"302.5\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"163.7\" cy=\"304.9\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"177.4\" cy=\"308.1\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"190.6\" cy=\"309\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"205\" cy=\"307.2\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"218.7\" cy=\"304.2\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"230.3\" cy=\"299.2\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"242.4\" cy=\"294.2\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"257.3\" cy=\"304.7\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"260.5\" cy=\"319\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"261.2\" cy=\"332.6\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"260.9\" cy=\"346.1\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"260.7\" cy=\"358.7\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"259.5\" cy=\"371.3\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"254.6\" cy=\"386\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"245.5\" cy=\"397.8\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"231.3\" cy=\"400.5\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"219.1\" cy=\"400.4\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"208.1\" cy=\"400.1\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"201\" cy=\"404.1\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"196\" cy=\"413.5\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><circle cx=\"194.1\" cy=\"424.4\" r=\"2.9\" fill=\"#EFC3A2\" fill-opacity=\".85\"/><path d=\"M130.5 396.5L130.2 394.6L129.9 392.1L129.5 389.2L129.1 385.9L128.7 382.4L128.3 379L128 375.6L127.7 372.2L127.4 368.6L127.1 364.9L126.8 361.1L126.5 357.3L126.2 353.5L126 349.7L125.7 345.9L125.4 342L125 338.1L124.8 334.3L124.6 330.7L124.7 327.5L125 324.5L125.5 321.7L126.1 318.9L126.7 316.4L127.6 314.3L128.5 312.6L129.5 311.5L130.7 310.6L132.4 310.1L134.9 309.8L137.9 309.9L141.4 310.2L145.3 310.7L149.4 311.3L153.4 311.8L157.5 312.5L161.7 313.4L166.2 314.5L170.9 315.7L175.8 316.7L180.8 317.5L185.9 317.8L191 317.8L196.2 317.3L201.4 316.7L206.6 315.9L211.6 314.9L216.4 313.8L221 312.7L225.7 311.2L230.2 309.2L234.3 307.1L238.1 305.1L241.4 303.6L243.9 302.8L245.4 302.8L246.2 303.2L247.1 304L248.1 305.5L249 307.7L249.8 310.4L250.5 313.5L251.2 316.7L251.8 320.1L252.1 323.9L252.3 328.2L252.3 332.6L252.3 337.1L252.2 341.6L252.2 345.9L252.1 350.1L252.1 354.3L252 358.4L251.9 362.4L251.6 366.2L251.1 369.8L250.4 373.1L249.5 376.3L248.4 379.5L247.2 382.6L245.8 385.3L244.3 387.7L242.7 389.7L241.1 391.1L239.3 392L237.1 392.5L234.5 392.8L231.5 392.8L228.3 392.7L225 392.6L221.9 392.7L219.1 392.8L216.3 392.7L213.4 392.5L210.4 392.5L207.4 392.5L204.4 393L201.6 394L199.1 395.5L197 397.4L195.1 399.4L193.6 401.7L192.3 404L191.1 406.4L190.1 408.9L189.2 411.6L188.5 414.7L188.1 417.9L187.8 421L187.6 423.7L187.4 426L187.2 427.7\" fill=\"none\" stroke=\"#E6B48F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/></g><g data-org=\"stomach\"><path d=\"M193 231C197 236 203 239 207 236C208 221 216 211 228 212C247 214 255 236 253 257C251 281 235 297 212 299C197 300 187 294 177 291C170 289 164 292 160 292C154 288 153 277 158 273C166 269 178 274 188 271C200 267 203 257 201 247C199 242 194 240 190 234Z\" fill=\"url(#q3dgStom)\" stroke=\"#8E3A36\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M226 218C242 220 248 240 246 256C244 272 232 286 214 290\" fill=\"none\" stroke=\"#FBC9BC\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path d=\"M213 226C214 246 218 262 206 274C198 282 188 284 176 282M221 222C226 242 228 262 214 279C206 288 196 290 184 286M206 244C208 256 206 268 194 275\" fill=\"none\" stroke=\"#A8443E\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".6\"/><path d=\"M162 277C160 281 160 286 163 289\" fill=\"none\" stroke=\"#8E3A36\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-org=\"mouth\"><path d=\"M127 91.5C135 84 152 79 166 82C176 85 183 96 184 107L174 108C160 107 140 104 128 94Z\" fill=\"url(#q3dgCav)\" stroke=\"#8E2F38\" stroke-width=\"1\"/><path d=\"M136 101C140 94 154 91 164 95C172 99 175 105 175 109C160 110 144 107 136 101Z\" fill=\"url(#q3dgTong)\"/><rect x=\"131\" y=\"86.5\" width=\"4.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"136\" y=\"84.6\" width=\"4.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"141.4\" y=\"83.2\" width=\"5.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"147.4\" y=\"82.2\" width=\"5.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"131\" y=\"95.4\" width=\"4.6\" height=\"5.6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"136\" y=\"97.4\" width=\"4.6\" height=\"5.6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"141.4\" y=\"99.2\" width=\"5.6\" height=\"5.6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/><rect x=\"147.4\" y=\"100.4\" width=\"5.6\" height=\"5.6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#C9BFA8\" stroke-width=\".5\"/></g><path d=\"M20 98L134 94\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 98L134 94\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"134\" cy=\"94\" r=\"3.2\" fill=\"#0F172A\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"-19.2\" y=\"84\" width=\"58.5\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/><text x=\"10\" y=\"102\" text-anchor=\"middle\" style=\"font:700 14px system-ui,sans-serif;fill:#0F172A\">mouth</text><path d=\"M280 142L192 150\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M280 142L192 150\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"192\" cy=\"150\" r=\"3.2\" fill=\"#0F172A\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"266.9\" y=\"128\" width=\"66.2\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/><text x=\"300\" y=\"146\" text-anchor=\"middle\" style=\"font:700 14px system-ui,sans-serif;fill:#0F172A\">gullet</text><path d=\"M310 236L246 250\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 236L246 250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"246\" cy=\"250\" r=\"3.2\" fill=\"#0F172A\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"293.1\" y=\"222\" width=\"73.9\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/><text x=\"330\" y=\"240\" text-anchor=\"middle\" style=\"font:700 14px system-ui,sans-serif;fill:#0F172A\">stomach</text><path d=\"M326 398L256 352\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M326 398L256 352\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"256\" cy=\"352\" r=\"3.2\" fill=\"#0F172A\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"254.3\" y=\"384\" width=\"135.5\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/><text x=\"322\" y=\"402\" text-anchor=\"middle\" style=\"font:700 14px system-ui,sans-serif;fill:#0F172A\">small intestine</text><path d=\"M34 346L158 346\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 346L158 346\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"158\" cy=\"346\" r=\"3.2\" fill=\"#0F172A\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"-33.7\" y=\"332\" width=\"135.5\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/><text x=\"34\" y=\"350\" text-anchor=\"middle\" style=\"font:700 14px system-ui,sans-serif;fill:#0F172A\">large intestine</text></g></svg>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.q4",
+  "title": "Where next?",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Mia swallows a grape. Now the grape is in her gullet.</p><p class='q-ask'>Which two parts will it go to next, in order?</p>",
+  "key": "Mouth → gullet → stomach → small intestine → large intestine.",
+  "options": [
+   {
+    "text": "small intestine, then stomach",
+    "mis": "DIG-05",
+    "pick": "Both parts come after the gullet.",
+    "why": "The gullet is joined to the stomach. The stomach comes first."
+   },
+   {
+    "text": "stomach, then small intestine",
+    "correct": true,
+    "pick": "Start from the gullet and follow the tube.",
+    "why": "The gullet leads to the stomach. The stomach leads to the small intestine."
+   },
+   {
+    "text": "stomach, then large intestine",
+    "mis": "DIG-05",
+    "pick": "The stomach is right, and the large intestine is just below it.",
+    "why": "The stomach is joined to the small intestine, not the large intestine."
+   },
+   {
+    "text": "large intestine, then small intestine",
+    "mis": "DIG-05",
+    "pick": "Large sounds like it should come before small.",
+    "why": "The large intestine is the last part."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q5",
+  "title": "Chewing a biscuit",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Lin puts a biscuit in her mouth and chews it.</p><p class='q-ask'>What happens to the biscuit in her mouth?</p>",
+  "key": "Digestion begins in the mouth.",
+  "options": [
+   {
+    "text": "Teeth break it up, and saliva starts to digest it.",
+    "correct": true,
+    "pick": "Think of both the teeth and the saliva.",
+    "why": "Teeth cut and grind it into small pieces. Saliva is a digestive juice, so digestion starts here."
+   },
+   {
+    "text": "Teeth break it up, but digestion has not started.",
+    "mis": "DIG-10",
+    "pick": "Chewing is easy to see. The work of saliva is not.",
+    "why": "Saliva is a digestive juice. It starts to digest the biscuit in the mouth."
+   },
+   {
+    "text": "It is digested and passes into the blood.",
+    "mis": "DIG-03",
+    "pick": "Saliva does start to digest it.",
+    "why": "Digestion only starts here. Digested food passes into the blood in the small intestine."
+   },
+   {
+    "text": "It is mixed until it becomes a thick liquid.",
+    "mis": "DIG-02",
+    "pick": "Chewed food is soft and wet.",
+    "why": "Food becomes a thick liquid in the stomach."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q6",
+  "title": "Lunch in space",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>An astronaut floats upside down in space. She swallows some bread. The bread still reaches her stomach.</p><p class='q-ask'>Why does the bread reach her stomach?</p>",
+  "key": "The gullet pushes food. Food does not just fall down.",
+  "options": [
+   {
+    "text": "The stomach sucks the bread in.",
+    "mis": "DIG-02",
+    "pick": "The bread ends up in the stomach.",
+    "why": "The stomach does not pull food in. The gullet pushes it there."
+   },
+   {
+    "text": "Saliva pushes the bread along.",
+    "mis": "DIG-02",
+    "pick": "Saliva is mixed with the bread.",
+    "why": "Saliva makes the bread soft and wet and starts to digest it. It cannot push."
+   },
+   {
+    "text": "Muscles in the gullet squeeze the bread along.",
+    "correct": true,
+    "pick": "Which part is between the mouth and the stomach? What can it do?",
+    "why": "The muscles squeeze behind the bread and push it to the stomach, even upside down."
+   },
+   {
+    "text": "Her teeth and tongue push it all the way.",
+    "mis": "DIG-02",
+    "pick": "They push food to the back of the mouth.",
+    "why": "They work only in the mouth. After that, the gullet pushes the food."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q7",
+  "title": "Two bags of banana",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Sam uses two bags as models of the stomach. The table shows his test.</p><p class='q-ask'>What does his test show about the stomach?</p>",
+  "key": "Only one thing was changed: the squeezing.",
+  "options": [
+   {
+    "text": "Its wall takes in the water.",
+    "mis": "DIG-01",
+    "pick": "There is water in both bags.",
+    "why": "The test does not show water being taken in. Both bags have the same water."
+   },
+   {
+    "text": "Its squeezing helps to break up food.",
+    "correct": true,
+    "pick": "Find the one thing that is different: P is squeezed, Q is not.",
+    "why": "Only the squeezed banana broke into tiny bits. The muscles of the stomach do this to food."
+   },
+   {
+    "text": "It finishes digesting food.",
+    "mis": "DIG-04",
+    "pick": "The banana in P is in tiny bits.",
+    "why": "Tiny bits are not fully digested. Digestion is finished in the small intestine."
+   },
+   {
+    "text": "It cuts food like teeth do.",
+    "mis": "DIG-02",
+    "pick": "The banana is broken up.",
+    "why": "Nothing cut the banana. It was squeezed. Teeth are in the mouth."
+   }
+  ],
+  "figure": "<table class=\"data\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Bag P</th><th scope=\"col\">Bag Q</th></tr></thead><tbody><tr><th scope=\"row\">Banana</th><td>1 piece</td><td>1 piece</td></tr><tr><th scope=\"row\">Water</th><td>50 mL</td><td>50 mL</td></tr><tr><th scope=\"row\">Squeezed?</th><td>Yes</td><td>No</td></tr><tr><th scope=\"row\">After 2 minutes</th><td>tiny bits</td><td>1 piece</td></tr></tbody></table>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.q8",
+  "title": "Leaving the stomach",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>After three hours, the food leaves the stomach as a thick liquid.</p><p class='q-ask'>Which is true about this thick liquid?</p>",
+  "key": "The stomach only partly digests food.",
+  "options": [
+   {
+    "text": "It is fully digested.",
+    "mis": "DIG-04",
+    "pick": "It has no big pieces left.",
+    "why": "It is only partly digested. The small intestine finishes the job."
+   },
+   {
+    "text": "It goes straight into the blood from the stomach.",
+    "mis": "DIG-03",
+    "pick": "It is a liquid, and blood is a liquid.",
+    "why": "It goes to the small intestine first. Digested food passes into the blood there."
+   },
+   {
+    "text": "It is all waste and will become faeces.",
+    "mis": "DIG-06",
+    "pick": "Its next stop is an intestine.",
+    "why": "Most of it can still be digested and used. Only undigested food becomes faeces."
+   },
+   {
+    "text": "It is partly digested and goes to the small intestine.",
+    "correct": true,
+    "pick": "What is left to do after the stomach?",
+    "why": "The small intestine finishes digesting it."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q9",
+  "title": "Food in the blood",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Blood flows past each part of the digestive system. The table shows the amount of digested food in the blood before and after it passes three parts.</p><p class='q-ask'>Which part does the table show digested food passing into the blood from?</p>",
+  "key": "Look for the row where the number goes up.",
+  "options": [
+   {
+    "text": "Part X",
+    "mis": "DIG-03",
+    "pick": "It is the first row.",
+    "why": "The number stays at 5, so no digested food was added."
+   },
+   {
+    "text": "Part Y, the small intestine",
+    "correct": true,
+    "pick": "Find the row where the number changes.",
+    "why": "The number goes up from 5 to 30. Digested food passed into the blood here."
+   },
+   {
+    "text": "Part Z, the large intestine",
+    "mis": "DIG-03",
+    "pick": "It is the last part, so food should be ready.",
+    "why": "The number stays at 5. The large intestine takes in water from undigested food."
+   },
+   {
+    "text": "All three parts",
+    "mis": "DIG-03",
+    "pick": "Blood flows past all of them.",
+    "why": "The number goes up for Y only."
+   }
+  ],
+  "figure": "<table class=\"data\"><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Before (units)</th><th scope=\"col\">After (units)</th></tr></thead><tbody><tr><th scope=\"row\">X</th><td>5</td><td>5</td></tr><tr><th scope=\"row\">Y</th><td>5</td><td>30</td></tr><tr><th scope=\"row\">Z</th><td>5</td><td>5</td></tr></tbody></table>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.q10",
+  "title": "Two jobs",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>The small intestine has two jobs.</p><p class='q-ask'>What are they?</p>",
+  "key": "Finish digestion. Pass digested food into the blood.",
+  "options": [
+   {
+    "text": "finish digestion, and let digested food pass into the blood",
+    "correct": true,
+    "pick": "Think: what happens to food just before it enters the blood?",
+    "why": "Digestive juices finish digesting the food. Then it passes through the wall into the blood."
+   },
+   {
+    "text": "finish digestion, and turn digested food into faeces",
+    "mis": "DIG-06",
+    "pick": "The first job is right.",
+    "why": "Digested food goes into the blood. Faeces come from undigested food."
+   },
+   {
+    "text": "let digested food pass into the blood, and make faeces solid by taking in water",
+    "mis": "DIG-01",
+    "pick": "The first job is right.",
+    "why": "Taking in water from undigested food is the job of the large intestine."
+   },
+   {
+    "text": "grind food into small pieces, and mix it with saliva",
+    "mis": "DIG-02",
+    "pick": "These also help to digest food.",
+    "why": "These happen in the mouth."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.q11",
+  "title": "Losing water",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>The table shows the water in some undigested food as it goes through part R.</p><p class='q-ask'>What is part R?</p>",
+  "key": "The large intestine takes in water from undigested food.",
+  "options": [
+   {
+    "text": "The stomach",
+    "mis": "DIG-01",
+    "pick": "Food stays in the stomach for hours.",
+    "why": "The stomach adds digestive juice to food. It does not take water out of undigested food."
+   },
+   {
+    "text": "The gullet",
+    "mis": "DIG-01",
+    "pick": "Food goes through it.",
+    "why": "The gullet only pushes food to the stomach."
+   },
+   {
+    "text": "The small intestine",
+    "mis": "DIG-01",
+    "pick": "It is an intestine too.",
+    "why": "Digested food passes into the blood there. Undigested food loses its water in the next part."
+   },
+   {
+    "text": "The large intestine",
+    "correct": true,
+    "pick": "What was taken out? Which part takes that in?",
+    "why": "Most of the water was taken in, so the undigested food became solid. This happens in the large intestine."
+   }
+  ],
+  "figure": "<table class=\"data\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Going into R</th><th scope=\"col\">Leaving R</th></tr></thead><tbody><tr><th scope=\"row\">Water in undigested food</th><td>100 mL</td><td>10 mL</td></tr><tr><th scope=\"row\">What it looks like</th><td>watery</td><td>soft and solid</td></tr></tbody></table>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.q12",
+  "title": "A food case",
+  "kind": "diag",
+  "pool": "page",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>A doctor checks Ben. The table shows what she finds.</p><p class='q-ask'>Which part is not doing its job well?</p>",
+  "key": "Follow the food in order. Find the first thing that goes wrong.",
+  "options": [
+   {
+    "text": "The mouth",
+    "mis": "DIG-02",
+    "pick": "All food starts in the mouth.",
+    "why": "The food leaving his mouth is in small pieces, so his mouth is working well."
+   },
+   {
+    "text": "The stomach",
+    "mis": "DIG-04",
+    "pick": "It is a big part of digestion.",
+    "why": "The food becomes a thick liquid, so his stomach is working well."
+   },
+   {
+    "text": "The small intestine",
+    "correct": true,
+    "pick": "The food is fine until the stomach. What should happen next?",
+    "why": "Digested food should pass into the blood here, but very little did."
+   },
+   {
+    "text": "The large intestine",
+    "mis": "DIG-03",
+    "pick": "It comes after the stomach too.",
+    "why": "His faeces are solid, so water was taken in. Digested food does not enter the blood here."
+   }
+  ],
+  "figure": "<table class=\"data\"><thead><tr><th scope=\"col\">Place</th><th scope=\"col\">What she finds</th></tr></thead><tbody><tr><th scope=\"row\">Food leaving the mouth</th><td>small pieces</td></tr><tr><th scope=\"row\">Stomach</th><td>thick liquid</td></tr><tr><th scope=\"row\">Blood</th><td>very little digested food</td></tr><tr><th scope=\"row\">Faeces</th><td>solid</td></tr></tbody></table>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.r1",
+  "title": "Like a tent",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C1"
+  ],
+  "stem": "<p>Poles hold up a tent and give it its shape.</p><p class='q-ask'>Which system is like the poles of a tent?</p>",
+  "key": "Bones support the body and give it shape.",
+  "options": [
+   {
+    "text": "Muscular system",
+    "mis": "DIG-07",
+    "pick": "Muscles feel firm.",
+    "why": "Muscles work with the bones to move the body. The bones hold it up."
+   },
+   {
+    "text": "Skeletal system",
+    "correct": true,
+    "pick": "What inside you is hard and holds you up?",
+    "why": "Bones support the body and give it shape, like poles in a tent."
+   },
+   {
+    "text": "Circulatory system",
+    "mis": "DIG-07",
+    "pick": "It reaches every part of the body.",
+    "why": "It carries things around the body. It does not hold the body up."
+   },
+   {
+    "text": "Digestive system",
+    "mis": "DIG-07",
+    "pick": "It is in the middle of the body.",
+    "why": "It breaks down food. It does not hold the body up."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r2",
+  "title": "Odd one out",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C1"
+  ],
+  "stem": "<p>Joy writes a list for the circulatory system: heart, blood, blood vessels, lungs.</p><p class='q-ask'>Which one should she take out?</p>",
+  "key": "Circulatory system: heart, blood and blood vessels.",
+  "options": [
+   {
+    "text": "Heart",
+    "mis": "DIG-08",
+    "pick": "It is in the chest, like the lungs.",
+    "why": "The heart pumps the blood, so it is in the circulatory system."
+   },
+   {
+    "text": "Blood",
+    "mis": "DIG-08",
+    "pick": "It is a liquid, so it may not seem like a part.",
+    "why": "Blood is what carries food and oxygen around."
+   },
+   {
+    "text": "Blood vessels",
+    "mis": "DIG-08",
+    "pick": "They look like tubes in many places.",
+    "why": "Blood flows in the blood vessels, so they belong here."
+   },
+   {
+    "text": "Lungs",
+    "correct": true,
+    "pick": "Which one takes in air?",
+    "why": "The lungs are in the respiratory system."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r3",
+  "title": "Fix the sentence",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C1"
+  ],
+  "stem": "<p>Mia says, \"My digestive system carries food to my toes.\"</p><p class='q-ask'>What should Mia say?</p>",
+  "key": "Digestive system: breaks down. Circulatory system: carries.",
+  "options": [
+   {
+    "text": "\"My digestive system breaks down food. Then blood carries it to my toes.\"",
+    "correct": true,
+    "pick": "Two jobs: break down, then carry.",
+    "why": "The digestive system breaks down food. The circulatory system carries it."
+   },
+   {
+    "text": "\"My digestive system stores food. Then it slides down to my toes.\"",
+    "mis": "DIG-09",
+    "pick": "Food stays in the stomach for some time.",
+    "why": "The digestive system breaks down food. Digested food moves in the blood."
+   },
+   {
+    "text": "\"My digestive system turns all my food into faeces.\"",
+    "mis": "DIG-09",
+    "pick": "Faeces do come from food.",
+    "why": "Only undigested food becomes faeces. Digested food goes into the blood."
+   },
+   {
+    "text": "\"My digestive system takes in oxygen from my food.\"",
+    "mis": "DIG-09",
+    "pick": "Oxygen is something the body needs.",
+    "why": "The respiratory system takes in oxygen from the air."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r4",
+  "title": "Rice through the day",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>The table shows where some rice was at different times.</p><p class='q-ask'>When did digestion of the rice begin?</p>",
+  "key": "Saliva starts digestion in the mouth.",
+  "options": [
+   {
+    "text": "12.05 p.m.",
+    "mis": "DIG-10",
+    "pick": "The rice stayed in the stomach for a long time.",
+    "why": "Digestion had started earlier, in the mouth."
+   },
+   {
+    "text": "3.00 p.m.",
+    "mis": "DIG-10",
+    "pick": "Most digestion happens in the small intestine.",
+    "why": "Digestion is finished here. It began in the mouth."
+   },
+   {
+    "text": "12.00 noon",
+    "correct": true,
+    "pick": "Which digestive juice does the rice meet first?",
+    "why": "Saliva in the mouth started to digest the rice."
+   },
+   {
+    "text": "8.00 p.m.",
+    "mis": "DIG-10",
+    "pick": "It is the last part.",
+    "why": "No digestion happens in the large intestine."
+   }
+  ],
+  "figure": "<table class=\"data\"><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">Where the rice was</th></tr></thead><tbody><tr><th scope=\"row\">12.00 noon</th><td>mouth</td></tr><tr><th scope=\"row\">12.05 p.m.</th><td>stomach</td></tr><tr><th scope=\"row\">3.00 p.m.</th><td>small intestine</td></tr><tr><th scope=\"row\">8.00 p.m.</th><td>large intestine</td></tr></tbody></table>"
+ },
+ {
+  "id": "P4-digestive-system-first-look.r5",
+  "title": "Like a sponge",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>A dry sponge takes in water from a wet table.</p><p class='q-ask'>Which part of the digestive system takes in water from undigested food?</p>",
+  "key": "Large intestine: takes in water.",
+  "options": [
+   {
+    "text": "Stomach",
+    "mis": "DIG-01",
+    "pick": "It is soft and holds a lot.",
+    "why": "The stomach mixes food with digestive juice."
+   },
+   {
+    "text": "Large intestine",
+    "correct": true,
+    "pick": "Undigested food goes here last.",
+    "why": "It takes in water from undigested food, so the faeces become solid."
+   },
+   {
+    "text": "Gullet",
+    "mis": "DIG-01",
+    "pick": "Food and drinks go through it.",
+    "why": "The gullet only pushes food and drinks to the stomach."
+   },
+   {
+    "text": "Small intestine",
+    "mis": "DIG-01",
+    "pick": "Things do pass through its wall.",
+    "why": "There, digested food passes into the blood. Water is taken in from undigested food in the next part."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r6",
+  "title": "From chicken to arm",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Tom eats chicken. After it is digested, some of it is carried to his arm.</p><p class='q-ask'>Through the wall of which part did it get into his blood?</p>",
+  "key": "Digested food passes into the blood in the small intestine.",
+  "options": [
+   {
+    "text": "Mouth",
+    "mis": "DIG-03",
+    "pick": "Food enters the body here.",
+    "why": "Digestion only starts in the mouth."
+   },
+   {
+    "text": "Stomach",
+    "mis": "DIG-03",
+    "pick": "The chicken stays there for hours.",
+    "why": "It is only partly digested when it leaves the stomach."
+   },
+   {
+    "text": "Large intestine",
+    "mis": "DIG-03",
+    "pick": "It is the last part.",
+    "why": "Only undigested food goes there. The digested chicken is already in the blood."
+   },
+   {
+    "text": "Small intestine",
+    "correct": true,
+    "pick": "Where is digestion finished?",
+    "why": "Digestion is finished here, and digested food passes through the wall into the blood."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r7",
+  "title": "Match the job",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p class='q-ask'>Which part is matched to its correct job?</p>",
+  "key": "Mouth cuts and grinds. Gullet pushes. Stomach mixes.",
+  "options": [
+   {
+    "text": "Gullet: mixes food with digestive juice",
+    "mis": "DIG-02",
+    "pick": "Its muscles do squeeze food.",
+    "why": "The gullet only pushes food along. The stomach mixes it with juice."
+   },
+   {
+    "text": "Stomach: cuts and grinds food",
+    "mis": "DIG-02",
+    "pick": "Food is broken up there.",
+    "why": "Teeth cut and grind food, and they are in the mouth."
+   },
+   {
+    "text": "Gullet: pushes food to the stomach",
+    "correct": true,
+    "pick": "Check each part with its job.",
+    "why": "The muscles of the gullet squeeze food down to the stomach."
+   },
+   {
+    "text": "Mouth: turns food into a thick liquid",
+    "mis": "DIG-02",
+    "pick": "Saliva makes food wet.",
+    "why": "Food becomes a thick liquid in the stomach."
+   }
+  ]
+ },
+ {
+  "id": "P4-digestive-system-first-look.r8",
+  "title": "Before and after",
+  "kind": "variant",
+  "pool": "recap",
+  "lo": [
+   "P4.DIG.C2"
+  ],
+  "stem": "<p>Some food is being squeezed and mixed with digestive juice in the stomach.</p><p class='q-ask'>Where was it just before, and where will it go next?</p>",
+  "key": "Gullet → stomach → small intestine.",
+  "options": [
+   {
+    "text": "before: gullet; next: small intestine",
+    "correct": true,
+    "pick": "Think of the parts joined to each end of the stomach.",
+    "why": "The gullet brings food into the stomach. The small intestine is joined to the other end."
+   },
+   {
+    "text": "before: mouth; next: small intestine",
+    "mis": "DIG-05",
+    "pick": "Food does start in the mouth.",
+    "why": "Food must go through the gullet to get from the mouth to the stomach."
+   },
+   {
+    "text": "before: gullet; next: large intestine",
+    "mis": "DIG-05",
+    "pick": "The first part is right.",
+    "why": "The small intestine comes before the large intestine."
+   },
+   {
+    "text": "before: small intestine; next: gullet",
+    "mis": "DIG-05",
+    "pick": "These are the two parts joined to the stomach.",
+    "why": "This is the wrong way round. Food moves from the gullet to the small intestine."
+   }
+  ]
+ }
+]
